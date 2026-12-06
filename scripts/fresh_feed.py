@@ -188,8 +188,6 @@ def score(lead, f):
     lb = [x.lower() for x in lead["labels"]]
     parts["kind"] = 1.5 if any(k in lb for k in ("bug", "kind/bug")) else 1.5 if any(k in " ".join(lb) for k in ("enhancement", "feature")) else 0.0
     parts["wanted"] = 1.0 if lead["lane_hint"] == "wanted" else 0.0
-    langs = {x.lower() for x in f.get("_languages", [])}
-    parts["lang"] = 0.0 if (lead.get("lang") or "").lower() in langs else -4.0
     parts["repro"] = 1.0 if lead.get("has_repro") else 0.0
     parts["body"] = 0.5 if lead.get("body_len", 0) >= 200 else -1.0
     lead["score_parts"] = parts
@@ -206,7 +204,6 @@ def main():
     a = ap.parse_args()
     prof = json.loads(Path(a.profile).read_text())
     f = prof["filters"]
-    f["_languages"] = prof.get("languages", [])
     hours = a.hours or f["fresh_hours"]
     strict = set(prof.get("strict_policy_repos", []))
 

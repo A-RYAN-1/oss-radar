@@ -43,3 +43,7 @@ scripts/         the producer and its helpers
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Security reports go through [SECURITY.md](SECURITY.md).
+
+## License
+
+Copyright (c) 2026 Aryan Deshmukh. All rights reserved. The source is public so every developer can read it, learn from the feed and send improvements; using it any other way needs permission first. See [LICENSE](LICENSE).
