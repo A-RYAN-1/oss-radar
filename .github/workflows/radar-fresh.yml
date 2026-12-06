@@ -1,0 +1,55 @@
+name: radar-fresh
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar-fresh
+  cancel-in-progress: false
+jobs:
+  fresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the feed branch
+        run: |
+          git fetch origin feed || true
+          if git ls-remote --exit-code --heads origin feed >/dev/null 2>&1; then
+            git worktree add feed origin/feed
+            git -C feed checkout -B feed origin/feed
+          else
+            git worktree add --orphan -b feed feed
+          fi
+      - name: Build the feed
+        timeout-minutes: 15
+        run: |
+          for i in 1 2; do
+            python3 scripts/fresh_feed.py --out feed && ok=1 && break
+            sleep 60
+          done
+          test "${ok:-0}" = 1
+      - name: Publish (only on success)
+        run: |
+          cd feed
+          mkdir -p archive
+          cp latest.json "archive/$(date -u +%Y%m%dT%H%M)Z.json"
+          find archive -name '*.json' -mtime +14 -delete
+          git config user.name "radar"
+          git config user.email "radar@users.noreply.github.com"
+          git add -A
+          git commit -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push origin feed
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow enable radar-fresh.yml --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
