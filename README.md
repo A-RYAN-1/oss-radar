@@ -2,21 +2,33 @@
 
 A scheduled job that finds fresh, unclaimed work in popular open-source projects, so that time goes into doing the work and not into searching for it.
 
-It reads public GitHub data only. It runs on GitHub Actions in this repository, writes a small ranked feed to `feed/`, and a local tool pulls that feed at the start of a working session.
+It reads public GitHub data only. It runs on GitHub Actions in this repository, writes a small ranked feed to the `feed` branch, and a local tool pulls that feed at the start of a working session.
 
 ## Status
 
-Phase 0 of 6. The repository, the privacy rule and the profile export exist. The producer (`fresh_feed.py`) and the schedule come next. Until `feed/latest.json` exists there is nothing to read.
+Phases 0 to 2 of 6 are live. The fresh-lead producer (`scripts/fresh_feed.py`) runs every 3 hours on GitHub Actions and publishes the feed to the `feed` branch. The weekly trends job and the tuning job are not built yet.
 
-## How it will work
+## How it works
 
 | Piece | When | Output |
 |---|---|---|
-| `radar-fresh` | every 3 hours | `feed/latest.json` and `feed/latest.md`: open, unassigned issues opened or labeled in the last 72 hours, with no linked pull request |
-| `radar-trends` | weekly | the repository universe, ranked by star velocity and outside merges |
-| `radar-tune` | weekly and monthly | a funnel report and proposed parameter changes |
+| `radar-fresh` (live) | every 3 hours | `latest.json` and `latest.md` on the `feed` branch, plus a 14-day archive |
+| `radar-trends` (planned) | weekly | the repository universe, ranked by star velocity and outside merges |
+| `radar-tune` (planned) | weekly and monthly | a funnel report and proposed parameter changes |
 
-A lead passes only when every hard filter holds: open, no assignee, three comments or fewer, no open or merged linked pull request, author not a bot, repository not archived, an OSI license, and 5000 or more stars (2000 or more with a high share of merged pull requests from outside authors).
+The producer reads the public GitHub events dataset for issues opened, labeled or reopened in the last 72 hours, checks repository facts and linked pull requests through GraphQL, applies the hard filters, enriches the shortlist and scores it. A failed stage leaves the previous feed in place.
+
+### Hard filters
+
+A lead passes only when every filter holds: open, no assignee, five comments or fewer, no open or merged linked pull request, author not a bot, repository not archived, an OSI license, and 5000 or more stars (2000 or more with at least half of merged pull requests from outside authors; 1000 or more with at least 30 percent).
+
+### Scoring
+
+The score adds freshness, a quiet thread, star count, the share of merged pull requests from outside authors, a bug or feature label, a help-wanted label, a reproduction, and a useful body. It uses no language rule. Fit is judged by domain instead:
+
+- Up: repositories already on the known list (+3), developer-tool topics such as databases, observability, CLIs, SDKs and cloud-native (+2.5).
+- Down: consumer topics such as games, emulators and bots (-2.5), young repositories with inflated stars (-2), content-only issues such as "add a new fact" or translations (-3), dependency bump issues (-3), non-English titles (-3).
+- At most two leads per repository, and the feed keeps the top 60.
 
 ## Profile
 
@@ -35,10 +47,12 @@ This repository is public, so everything in it is public.
 
 ```
 profile.json     generated settings (seeds, filters, labels)
-feed/            latest.json, latest.md, archive/ (14 days)
-scripts/         the producer and its helpers
+scripts/         fresh_feed.py, the producer
+(feed branch)    latest.json, latest.md, archive/ (14 days)
 .github/         workflows, templates, rulesets
 ```
+
+Last updated: 2026-12-07
 
 ## Contributing
 
