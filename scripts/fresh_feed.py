@@ -189,8 +189,8 @@ DEV_TOPICS = {"kubernetes", "k8s", "cncf", "devops", "observability", "prometheu
 CONSUMER_TOPICS = {"game", "games", "emulator", "anime", "manga", "music", "music-player", "wallpaper", "dotfiles", "ricing", "hyprland",
                    "minecraft", "android-app", "media-player", "downloader", "youtube", "torrent", "self-hosted-media", "chatbot",
                    "android", "gnome", "kde", "waifu", "discord-bot", "telegram-bot", "launcher", "archlinux", "linux-distribution", "gamedev", "godot", "roguelike"}
-DEP_BUMP = re.compile(r"^(\[[^\]]*\]\s*)?(update|bump|upgrade).*from.*to", re.I)
-CONTENT = re.compile(r"add (a )?new|add more|translation|typo", re.I)
+DEP_BUMP = re.compile(r"^(\[[^\]]*\]\s*)?(update|bump|upgrade)\b.*\bfrom\b.*\bto\b", re.I)
+CONTENT = re.compile(r"\badd (a )?new\b|\badd more\b|\btranslation\b|\btypo\b", re.I)
 
 
 def non_english(title):
