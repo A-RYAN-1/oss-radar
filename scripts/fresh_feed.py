@@ -189,6 +189,7 @@ DEV_TOPICS = {"kubernetes", "k8s", "cncf", "devops", "observability", "prometheu
 CONSUMER_TOPICS = {"game", "games", "emulator", "anime", "manga", "music", "music-player", "wallpaper", "dotfiles", "ricing", "hyprland",
                    "minecraft", "android-app", "media-player", "downloader", "youtube", "torrent", "self-hosted-media", "chatbot",
                    "android", "gnome", "kde", "waifu", "discord-bot", "telegram-bot", "launcher", "archlinux", "linux-distribution", "gamedev", "godot", "roguelike"}
+DEP_BUMP = re.compile(r"^(\[[^\]]*\]\s*)?(update|bump|upgrade).*from.*to", re.I)
 CONTENT = re.compile(r"add (a )?new|add more|translation|typo", re.I)
 
 
@@ -229,8 +230,11 @@ def score(lead, f, known=frozenset()):
     age_d = repo_age_days(lead)
     if age_d is not None and age_d < 180 and lead["stars"] >= 5000 and (lead.get("outside_authors") or 0) < 8:
         parts["young_hype"] = -2.0
-    if CONTENT.search(lead["title"]) and (lead["lane_hint"] == "wanted" or "hacktoberfest" in " ".join(lb)):
+    if CONTENT.search(lead["title"]) and (lead["lane_hint"] == "wanted" or "hacktoberfest" in " ".join(lb)
+                                          or "good first issue" in lead["title"].lower()):
         parts["content_only"] = -3.0
+    if DEP_BUMP.search(lead["title"]):
+        parts["dep_bump"] = -3.0
     if non_english(lead["title"]):
         parts["non_english"] = -3.0
     lead["score_parts"] = parts
