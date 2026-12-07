@@ -72,6 +72,8 @@ HAVING argMax(state, created_at) = 'open' AND argMax(assignee, created_at) = ''
         age_h = (now - dt.datetime.fromisoformat(r["last_seen"])).total_seconds() / 3600
         is_wanted = any(w in labels for w in wanted)
         is_good = any(g in labels for g in good)
+        if not is_wanted and age_h > f["fresh_hours"]:
+            continue  # only help-wanted style issues keep the longer wanted_hours window
         unlabeled_fresh = not labels and age_h <= f["unlabeled_fresh_hours"]
         if not (is_wanted or is_good or unlabeled_fresh):
             continue
@@ -89,7 +91,8 @@ def repo_facts(repos, cache_path, ttl_days=7):
         except Exception:
             cache = {}
     now = time.time()
-    need = [r for r in repos if r not in cache or now - cache[r].get("at", 0) > ttl_days * 86400]
+    need = [r for r in repos if r not in cache or now - cache[r].get("at", 0) > ttl_days * 86400
+            or ("topics" not in cache[r] and cache[r].get("stars", 0) >= 1000)]  # refill entries from before createdAt was read
     log("repo facts: cached", len(repos) - len(need), "to fetch", len(need))
     for i in range(0, len(need), 40):
         chunk = need[i:i + 40]
@@ -97,7 +100,7 @@ def repo_facts(repos, cache_path, ttl_days=7):
         for j, r in enumerate(chunk):
             o, n = r.split("/", 1)
             parts.append(f"r{j}: repository(owner:{sq(o)}, name:{sq(n)}) {{ stargazerCount isArchived isFork "
-                         f"licenseInfo {{ spdxId }} primaryLanguage {{ name }} hasIssuesEnabled }}")
+                         f"licenseInfo {{ spdxId }} primaryLanguage {{ name }} hasIssuesEnabled createdAt repositoryTopics(first:12) {{ nodes {{ topic {{ name }} }} }} }}")
         try:
             d = gql("query{" + " ".join(parts) + "}")
         except Exception as e:
@@ -112,7 +115,8 @@ def repo_facts(repos, cache_path, ttl_days=7):
             lic = (x.get("licenseInfo") or {}).get("spdxId")
             cache[r] = {"at": now, "stars": x["stargazerCount"], "archived": x["isArchived"], "fork": x["isFork"],
                         "license": lic, "lang": (x.get("primaryLanguage") or {}).get("name"),
-                        "issues": x["hasIssuesEnabled"]}
+                        "issues": x["hasIssuesEnabled"], "created": x.get("createdAt"),
+                        "topics": [n["topic"]["name"] for n in (x.get("repositoryTopics") or {}).get("nodes", [])]}
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache_path.write_text(json.dumps(cache))
     return cache
@@ -176,11 +180,35 @@ def outside_share(repo):
 OSI_BAD = {None, "NOASSERTION", "OTHER"}
 
 
-def score(lead, f):
+# domain, not language (2026-12-07): the golden rule asks for tools everyday developers use
+DEV_TOPICS = {"kubernetes", "k8s", "cncf", "devops", "observability", "prometheus", "grafana", "opentelemetry", "database", "sql",
+              "postgresql", "mysql", "orm", "api", "rest-api", "graphql", "grpc", "sdk", "library", "framework", "web-framework",
+              "cli", "http", "security", "terraform", "docker", "helm", "ci-cd", "cloud-native", "microservices", "testing",
+              "payments", "fintech", "react", "nextjs", "rails", "golang", "go", "developer-tools", "devtools", "linter", "compiler",
+              "bundler", "package-manager", "gitops", "service-mesh", "message-queue", "kafka", "redis"}
+CONSUMER_TOPICS = {"game", "games", "emulator", "anime", "manga", "music", "music-player", "wallpaper", "dotfiles", "ricing", "hyprland",
+                   "minecraft", "android-app", "media-player", "downloader", "youtube", "torrent", "self-hosted-media", "chatbot",
+                   "android", "gnome", "kde", "waifu", "discord-bot", "telegram-bot", "launcher", "archlinux", "linux-distribution", "gamedev", "godot", "roguelike"}
+CONTENT = re.compile(r"add (a )?new|add more|translation|typo", re.I)
+
+
+def non_english(title):
+    letters = [ch for ch in title if ch.isalpha()]
+    return bool(letters) and sum(ord(ch) > 0x2E80 for ch in letters) / len(letters) > 0.3
+
+
+def repo_age_days(lead):
+    try:
+        return (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(lead["repo_created"].replace("Z", "+00:00"))).days
+    except Exception:
+        return None
+
+
+def score(lead, f, known=frozenset()):
     s = 0.0
     parts = {}
     age = lead["age_hours"]
-    parts["fresh"] = 4.0 if age <= 6 else 3.0 if age <= 24 else 2.0 if age <= 48 else 1.0
+    parts["fresh"] = 3.0 if age <= 6 else 2.5 if age <= 24 else 2.0 if age <= 72 else 1.5
     parts["quiet"] = {0: 2.0, 1: 1.0, 2: 0.5}.get(lead["comments"], 0.0)
     parts["stars"] = round(min(3.0, max(0.0, math.log10(max(lead["stars"], 1)) - 2.5)), 2)
     if lead.get("outside_share") is not None:
@@ -190,6 +218,21 @@ def score(lead, f):
     parts["wanted"] = 1.0 if lead["lane_hint"] == "wanted" else 0.0
     parts["repro"] = 1.0 if lead.get("has_repro") else 0.0
     parts["body"] = 0.5 if lead.get("body_len", 0) >= 200 else -1.0
+    # fit without any language rule (2026-12-07): known good repos up, star-inflated young repos, content-only
+    # issues and non-English titles down
+    parts["fit"] = 3.0 if lead["repo_name"].lower() in known else 0.0
+    tp = {t.lower() for t in lead.get("topics", [])}
+    if tp & DEV_TOPICS:
+        parts["dev_topic"] = 2.5
+    if tp & CONSUMER_TOPICS and not tp & DEV_TOPICS:
+        parts["consumer_topic"] = -2.5
+    age_d = repo_age_days(lead)
+    if age_d is not None and age_d < 180 and lead["stars"] >= 5000 and (lead.get("outside_authors") or 0) < 8:
+        parts["young_hype"] = -2.0
+    if CONTENT.search(lead["title"]) and (lead["lane_hint"] == "wanted" or "hacktoberfest" in " ".join(lb)):
+        parts["content_only"] = -3.0
+    if non_english(lead["title"]):
+        parts["non_english"] = -3.0
     lead["score_parts"] = parts
     return round(sum(parts.values()), 2)
 
@@ -206,8 +249,14 @@ def main():
     f = prof["filters"]
     hours = a.hours or f["fresh_hours"]
     strict = set(prof.get("strict_policy_repos", []))
+    known = set()
+    for a_ in prof.get("areas", {}).values():
+        known.update(x.lower() for x in a_.get("seeds", []))
+    for key in ("flagships", "anchors"):
+        v = prof.get(key) or []
+        known.update(x.lower() for x in (v if isinstance(v, list) else v.keys()))
 
-    cands = candidates(prof, hours)
+    cands = candidates(prof, max(hours, f.get("wanted_hours", hours)))
     repos = sorted({c["repo_name"] for c in cands})
     facts = repo_facts(repos, Path(a.out) / "cache" / "repo_facts.json")
     floor = f["min_stars_exception"]
@@ -220,6 +269,8 @@ def main():
         if x.get("stars", 0) < floor or x.get("license") in OSI_BAD:
             continue
         c["stars"], c["lang"], c["license"] = x["stars"], x.get("lang"), x["license"]
+        c["repo_created"] = x.get("created")
+        c["topics"] = x.get("topics") or []
         keep.append(c)
     funnel["repo_ok_stars_license"] = len(keep)
     log("after repo filters", len(keep))
@@ -252,17 +303,24 @@ def main():
     funnel["no_assignee_no_pr_quiet"] = len(leads)
     # enrichment for the top by pre-score
     for l in leads:
-        l["score"] = score(l, f)
+        l["score"] = score(l, f, known)
     leads.sort(key=lambda l: l["score"], reverse=True)
     for l in leads[: a.top]:
         sh, n = outside_share(l["repo_name"])
         l["outside_share"], l["outside_authors"] = sh, n
-        if sh is None or (n or 0) < 3 or sh < 0.15 or (l["stars"] < f["min_stars"] and sh < f["exception_min_outside_merge_share"]):
+        low = l["stars"] < f.get("low_floor_stars", 2000)
+        if sh is None or (n or 0) < 3 or sh < 0.15 or (l["stars"] < f["min_stars"] and sh < f["exception_min_outside_merge_share"])                 or (low and sh < f.get("low_floor_min_outside_share", 0.5)):
             l["drop"] = True
             continue
-        l["score"] = score(l, f)
+        l["score"] = score(l, f, known)
     leads = [l for l in leads if not l.get("drop") and l.get("outside_share") is not None]
     leads.sort(key=lambda l: l["score"], reverse=True)
+    per, capped = {}, []
+    for l in leads:
+        per[l["repo_name"]] = per.get(l["repo_name"], 0) + 1
+        if per[l["repo_name"]] <= 2:
+            capped.append(l)
+    leads = capped
     funnel["final"] = len(leads)
     feed = {
         "schema": 1, "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "params_version": prof.get("generated_on"),
@@ -270,12 +328,13 @@ def main():
         "funnel": funnel,
         "leads": [{k: l[k] for k in ("repo_name", "number", "title", "labels", "comments", "age_hours", "stars", "lang",
                                       "license", "author", "author_assoc", "lane_hint", "has_repro", "body_len", "strict",
-                                      "outside_share", "outside_authors", "score", "score_parts") if k in l} for l in leads[:60]],
+                                      "outside_share", "outside_authors", "score", "score_parts", "topics") if k in l} for l in leads[:60]],
     }
     print(json.dumps(funnel), file=sys.stderr)
     if a.dry:
-        for l in feed["leads"][:15]:
-            print(f"{l['score']:5} {l['stars']:>7} {l['age_hours']:>5}h c{l['comments']} {l['repo_name']}#{l['number']} {l['title'][:60]}")
+        for i, l in enumerate(feed["leads"][:40], 1):
+            neg = ",".join(k for k, v in l["score_parts"].items() if v < 0)
+            print(f"{i:2} {l['score']:5} {l['stars']:>7} {l['age_hours']:>5}h c{l['comments']} {l['repo_name']}#{l['number']} {l['title'][:50]} [{neg}]")
         return
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
