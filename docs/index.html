@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>oss-radar</title>
+<meta name="description" content="Free, typed issues in the most-starred open-source repositories, ranked by stars, with each repository's contribution rules.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2311141b' stroke='%237c8cff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%237c8cff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%2334d399'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#" aria-label="oss-radar home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="14" class="b-ring"/><circle cx="16" cy="16" r="8" class="b-ring2"/><path d="M16 16 L26 8" class="b-sweep"/><circle cx="16" cy="16" r="2.6" class="b-dot"/></svg>
+      <span>oss-radar</span>
+    </a>
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button role="tab" id="tab-backlog" data-tab="backlog" aria-selected="true">Backlog</button>
+      <button role="tab" id="tab-universe" data-tab="universe" aria-selected="false">Universe</button>
+    </nav>
+    <button class="icon-btn" id="theme" aria-label="Switch theme" title="Switch theme">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Open-source work, ranked by stars</p>
+    <h1>The most-starred repositories, and the free work waiting in them.</h1>
+    <p class="lede">Every active, open-license code repository with 20,000 or more stars. Open issues with no assignee and no pull request, typed and ranked, with each project's contribution rules beside them.</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </section>
+
+  <section id="view-backlog" class="view">
+    <div class="filters" id="filters">
+      <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="q" type="search" placeholder="Search issues and repositories" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+      <div class="chips" id="types" role="group" aria-label="Issue type"></div>
+      <div class="selects">
+        <label class="sel"><span>Lane</span><select id="lane"></select></label>
+        <label class="sel"><span>Rules</span><select id="gate"></select></label>
+        <label class="sel"><span>Language</span><select id="lang"></select></label>
+        <label class="sel"><span>Sort</span><select id="sort"></select></label>
+        <label class="toggle"><input id="per" type="checkbox"><i></i><span>One per repo</span></label>
+      </div>
+    </div>
+    <div class="count" id="count" aria-live="polite"></div>
+    <div id="list" class="list"></div>
+    <button class="more" id="more" hidden>Show more</button>
+  </section>
+
+  <section id="view-universe" class="view" hidden>
+    <div class="filters">
+      <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="uq" type="search" placeholder="Search repositories" autocomplete="off" spellcheck="false"></label>
+      <div class="selects">
+        <label class="sel"><span>Language</span><select id="ulang"></select></label>
+        <label class="sel"><span>Rules</span><select id="ugate"></select></label>
+      </div>
+    </div>
+    <div class="count" id="ucount"></div>
+    <div id="ulist" class="ulist"></div>
+    <button class="more" id="umore" hidden>Show more</button>
+  </section>
+</main>
+
+<aside id="drawer" class="drawer" hidden aria-label="Repository details" role="dialog" aria-modal="true">
+  <div class="scrim" data-close></div>
+  <div class="sheet" tabindex="-1">
+    <button class="icon-btn close" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div id="sheet-body"></div>
+  </div>
+</aside>
+
+<footer class="wrap foot">
+  <p>Public data only: repository names, issue numbers, titles, counts and timestamps from GitHub. Rebuilt by <a href="https://github.com/A-RYAN-1/oss-radar" rel="noopener">GitHub Actions</a>: the backlog four times a day, the universe and the rules weekly.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
