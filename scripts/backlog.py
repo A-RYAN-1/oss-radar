@@ -29,7 +29,7 @@ WANTED = re.compile(r"help.?wanted|good.?first|contributions?.?welcome|up.?for.?
 CONFIRMED = re.compile(r"confirmed|accepted|reproduced|verified|triaged|priority|\bp[0-2]\b|severity", re.I)
 CLAIM = re.compile(r"i('| wi)?ll (fix|take|work|do|try|submit|open|send)|can i (work|take|pick|fix)|working on (this|it)|"
                    r"i('| a)m on it|i would like to (fix|work|take)|assign (this )?to me|i can (fix|take|work)", re.I)
-META = re.compile(r"roadmap|tracking|meta[- ]?issue|megathread|discussion area|development plan|\bplan\b|\bepic\b|release notes|weekly|\[?rfc\]?", re.I)
+META = re.compile(r"roadmap|tracking|meta[- ]?issue|megathread|discussion area|development plan|\bplan\b|\bepic\b|release notes|weekly|\\bmeta\\b|looking for (maintainers?|contributors?|help)|showcase|feature requests?$|wish ?list|\[?rfc\]?", re.I)
 MAINT = {"OWNER", "MEMBER", "COLLABORATOR"}
 
 
@@ -128,8 +128,9 @@ def evaluate(repo, stars, it, now):
         lane = "CONFIRMED-BUG"
     elif typ == "feature" and (confirmed or maint_reply):
         lane = "FEATURE"
-    elif age >= 30 and typ in ("bug", "feature") and (now - updated).days <= 180:
-        lane = "AGED"
+    elif age >= 30 and (now - updated).days <= 180 and (typ == "bug" or (
+            typ == "feature" and (it["reactions"]["totalCount"] >= 3 or it["comments"]["totalCount"] >= 3))):
+        lane = "AGED"  # an old feature nobody reacted to or discussed is a wish, not a lead
     else:
         lane = "OPEN"
     tw = {"feature": 3.0, "bug": 3.0, "chore": 1.0, "docs": 0.5, "other": 1.0}[typ]
