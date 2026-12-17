@@ -23,8 +23,7 @@ TYPES = [
 ]
 TITLE_BUG = re.compile(r"^\s*(\[?bug\]?|fix|crash|error|fails?|regression)\b|doesn'?t work|not working|throws|panic|segfault", re.I)
 TITLE_FEAT = re.compile(r"^\s*(\[?(feat|feature|request|enhancement)\]?|add|support|allow|implement)\b", re.I)
-BLOCK = re.compile(r"needs.?(info|repro|triage)|waiting|blocked|wontfix|invalid|duplicate|stale|rfc|design|discussion|"
-                   r"won'?t.?fix|on.?hold|upstream|external", re.I)
+BLOCK = re.compile(r"needs.?(info|repro)|waiting.?(for)?.?(info|reporter|author|response)|blocked|wontfix|won'?t.?fix|invalid|duplicate", re.I)
 WANTED = re.compile(r"help.?wanted|good.?first|contributions?.?welcome|up.?for.?grabs|accepting.?prs?|pr.?welcome", re.I)
 CONFIRMED = re.compile(r"confirmed|accepted|reproduced|verified|triaged|priority|\bp[0-2]\b|severity", re.I)
 CLAIM = re.compile(r"i('| wi)?ll (fix|take|work|do|try|submit|open|send)|can i (work|take|pick|fix)|working on (this|it)|"

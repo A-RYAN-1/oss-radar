@@ -1,0 +1,35 @@
+name: radar-gates
+on:
+  schedule:
+    - cron: "10 4 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar-gates
+  cancel-in-progress: false
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the feed branch
+        run: |
+          git fetch origin feed
+          git worktree add feed origin/feed
+          git -C feed checkout -B feed origin/feed
+          test -f feed/universe.tsv
+      - name: Compute the gates
+        timeout-minutes: 35
+        run: python3 scripts/gates.py --feed feed
+      - name: Publish (only on success)
+        run: |
+          cd feed
+          git config user.name "radar"
+          git config user.email "radar@users.noreply.github.com"
+          git add gates.tsv
+          git commit -m "gates: $(date -u +%Y-%m-%d)" || exit 0
+          for i in 1 2 3; do git pull --rebase origin feed && git push origin feed && break; sleep 5; done
