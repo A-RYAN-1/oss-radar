@@ -1,0 +1,1387 @@
+repo	stars	language	issues	open_issues	license	pushed	class	reason	topics
+public-apis/public-apis	505246	Python	yes	3685	MIT	2026-12-13	exclude	auto: list, tutorial or non-code	api,apis,dataset,development,free,list
+morluto/rea	502470	TypeScript	yes	1030	MIT	2026-12-17	exclude	list or inflated	agent-skills,ai,android,claude-code,cli,cpp
+freeCodeCamp/freeCodeCamp	460325	TypeScript	yes	139	BSD-3-Clause	2026-12-17	exclude	auto: list, tutorial or non-code	careers,certification,community,curriculum,d3,education
+openclaw/openclaw	396347	TypeScript	yes	10569	MIT	2026-12-17	exclude	unverified	ai,assistant,crustacean,molty,openclaw,own-your-data
+mattpocock/skills	350351	Shell	yes	228	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	
+obra/superpowers	339507	Shell	yes	238	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	ai,brainstorming,coding,obra,sdlc,skills
+affaan-m/ECC	324167	JavaScript	yes	279	MIT	2026-12-17	exclude	inflated agent-skill	ai-agents,anthropic,claude,claude-code,developer-tools,llm
+deepseek-ai/deepseek-harness	296497	TypeScript	no	0	MIT	2026-12-17	exclude	inflated agent-skill	ai-agents,cordis,dsh,dsh-plugin
+practical-tutorials/project-based-learning	291750	Python	yes	222	MIT	2026-12-14	exclude	auto: list, tutorial or non-code	beginner-project,cpp,golang,javascript,project,python
+react/react	251457	JavaScript	yes	1733	MIT	2026-12-17	code		declarative,frontend,javascript,library,react,ui
+anomalyco/opencode	233746	Rust	yes	4666	MIT	2026-12-17	code		
+TheAlgorithms/Python	226845	Python	yes	207	MIT	2026-12-08	exclude	study repo	algorithm,algorithm-competitions,algorithms-implemented,algos,community-driven,education
+firecrawl/firecrawl	221265	TypeScript	yes	969	AGPL-3.0	2026-12-17	code		ai,ai-agents,ai-crawler,ai-scraping,ai-search,crawler
+yt-dlp/yt-dlp	216191	Python	yes	2741	Unlicense	2026-12-14	code		cli,downloader,python,sponsorblock,youtube-dl,youtube-downloader
+DietrichGebert/ponytail	215132	JavaScript	yes	412	MIT	2026-12-14	exclude	inflated agent-skill	agent-skills,ai-agents,claude,claude-code,claude-code-plugin,cursor-rules
+ossu/computer-science	213648	HTML	yes	35	MIT	2026-12-09	exclude	auto: list, tutorial or non-code	awesome-list,computer-science,courses,curriculum
+massgravel/Microsoft-Activation-Scripts	203630	Batchfile	yes	15	GPL-3.0	2026-11-11	exclude	auto: list, tutorial or non-code	activator,hwid,kms,kms38,massgrave,massgravel
+microsoft/markitdown	202436	Python	yes	959	MIT	2026-12-14	code		autogen,autogen-extension,langchain,markdown,microsoft-office,openai
+tensorflow/tensorflow	200200	C++	yes	3467	Apache-2.0	2026-12-17	code		deep-learning,deep-neural-networks,distributed,machine-learning,ml,neural-network
+avelino/awesome-go	200051	Go	yes	78	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	awesome,awesome-list,go,golang,golang-library,hacktoberfest
+microsoft/vscode	194448	TypeScript	yes	21565	MIT	2026-12-17	code		editor,electron,microsoft,typescript,visual-studio-code
+ultraworkers/claw-code	194385	Rust	yes	2	MIT	2026-12-17	exclude	inflated agent-skill	
+ohmyzsh/ohmyzsh	191294	Shell	yes	76	MIT	2026-12-16	code		cli,cli-app,oh-my-zsh,oh-my-zsh-plugin,oh-my-zsh-theme,ohmyzsh
+stablyai/orca	190991	TypeScript	yes	14108	MIT	2026-12-17	exclude	unverified	agent-ide,ai-agents,automation,bot,claude-code,codex
+ollama/ollama	190471	Go	yes	5226	MIT	2026-12-17	code		deepseek,gemma,glm,go,golang,gpt-oss
+flutter/flutter	181660	Dart	yes	13712	BSD-3-Clause	2026-12-17	code		android,app-framework,cross-platform,dart,dart-platform,desktop
+msitarzewski/agency-agents	176603	Shell	yes	302	MIT	2026-12-03	exclude	inflated agent-skill	
+github/gitignore	176558		no	26	CC0-1.0	2026-12-11	exclude	auto: list, tutorial or non-code	git,gitignore
+twbs/bootstrap	175209	JavaScript	yes	329	MIT	2026-12-17	code		bootstrap,css,css-framework,html,javascript,sass
+huggingface/transformers	169947	Python	yes	1204	Apache-2.0	2026-12-17	code		audio,deep-learning,deepseek,gemma,glm,hacktoberfest
+clash-verge-rev/clash-verge-rev	165376	TypeScript	yes	601	GPL-3.0	2026-12-17	code		clash,clash-meta,clash-verge,linux,mac,mihomo
+nextlevelbuilder/ui-ux-pro-max-skill	164822	Python	yes	91	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	ai-skills,antigravity,claude,claude-code,codex,command-line
+farion1231/cc-switch	162068	Rust	yes	794	MIT	2026-12-17	exclude	inflated agent-skill	ai-tools,claude-code,codex,deepseek-harness,desktop-app,grok
+Graphify-Labs/graphify	161985	Python	yes	2034	Apache-2.0	2026-12-16	exclude	inflated agent-skill	ai-agents,antigravity,ast,claude-code,code-analysis,code-search
+Snailclimb/JavaGuide	159907	JavaScript	yes	22	Apache-2.0	2026-12-17	exclude	auto: list, tutorial or non-code	agent,ai,context-engineering,deepseek,interview,java
+Genymobile/scrcpy	158370	C	yes	2980	Apache-2.0	2026-12-16	code		android,c,camera,ffmpeg,libav,mirroring
+langflow-ai/langflow	157347	Python	yes	1517	MIT	2026-12-17	code		agents,chatgpt,generative-ai,large-language-models,multiagent,react-flow
+github/spec-kit	156007	Python	yes	285	MIT	2026-12-16	exclude	inflated agent-skill	ai,copilot,development,engineering,prd,spec
+Comfy-Org/ComfyUI	151726	Python	yes	5899	GPL-3.0	2026-12-17	code		ai,comfy,comfyui,python,pytorch,stable-diffusion
+langchain-ai/langchain	150903	Python	yes	846	MIT	2026-12-17	code		agents,ai,ai-agents,anthropic,chatgpt,deepagents
+harry0703/MoneyPrinterTurbo	149522	Python	yes	104	MIT	2026-12-17	exclude	inflated	ai-video-generator,content-creation,ffmpeg,instagram-reels,llm,python
+Shubhamsaboo/awesome-llm-apps	148337	Python	yes	53	Apache-2.0	2026-12-11	exclude	auto: list, tutorial or non-code	agents,llms,python,rag
+iptv-org/iptv	146982	TypeScript	yes	48	Unlicense	2026-12-17	exclude	data list	iptv,m3u,playlist,streams,tv
+garrytan/gstack	144553	TypeScript	yes	69	MIT	2026-12-17	exclude	inflated agent-skill	agent-skills,ai-agents,claude-code,code-review,codex
+vercel/next.js	144069	JavaScript	yes	4250	MIT	2026-12-17	code		blog,browser,compiler,components,hybrid,nextjs
+yangshun/tech-interview-handbook	144005	TypeScript	yes	39	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	algorithm,algorithm-interview,algorithm-interview-questions,algorithms,behavioral-interviews,coding-interviews
+microsoft/PowerToys	142458	C	yes	6636	MIT	2026-12-17	code		advanced-paste,color-picker,command-palette,desktop,fancyzones,keyboard-manager
+VoltAgent/awesome-design-md	141818		yes	310	MIT	2026-12-11	exclude	auto: list, tutorial or non-code	awesome-list,design-md,design-system,design-tokens,figma,landing-page
+ytdl-org/youtube-dl	141791	Python	yes	4091	Unlicense	2026-11-28	code		
+ggml-org/llama.cpp	139531	C++	yes	3175	MIT	2026-12-17	code		ggml
+openai/codex	138901	Rust	yes	31378	Apache-2.0	2026-12-17	code		
+golang/go	138314	Go	yes	10168	BSD-3-Clause	2026-12-16	code		go,golang,language,programming-language
+excalidraw/excalidraw	137580	TypeScript	yes	3890	MIT	2026-12-17	code		canvas,collaboration,diagrams,drawing,hacktoberfest,productivity
+rustdesk/rustdesk	135980	Rust	yes	274	AGPL-3.0	2026-12-17	code		android,anydesk,dart,flatpak,flutter,flutter-apps
+shadcn-ui/ui	130863	TypeScript	yes	1804	MIT	2026-12-16	code		ai,base-ui,components,gen-ui,generative-ai,generative-ui
+Leonxlnx/taste-skill	130213	JavaScript	yes	40	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	agent-skills,ai-agents,anti-slop,claude-code,codex,cursor
+debpalash/VoiceStudio	129322	Python	yes	75	AGPL-3.0	2026-12-17	exclude	unverified	ai,audiobook,cuda,dubbing,elevenlabs-alternative,huggingface
+Hack-with-Github/Awesome-Hacking	128434		no	55	CC0-1.0	2026-10-27	exclude	auto: list, tutorial or non-code	android,awesome,bug-bounty,fuzzing,hacking,penetration-testing
+kubernetes/kubernetes	127759	Go	yes	3416	Apache-2.0	2026-12-17	code		cncf,containers,go,kubernetes
+pbakaus/impeccable	127587	Rust	yes	71	Apache-2.0	2026-12-17	exclude	inflated agent-skill	agent-skills,ai,anti-slop,design,slop
+earendil-works/pi	127506	TypeScript	yes	323	MIT	2026-12-17	exclude	unverified	
+JuliusBrussee/caveman	127209	Go	yes	176	Apache-2.0	2026-12-16	exclude	inflated agent-skill	ai,anthropic,caveman,claude,claude-code,llm
+react/react-native	127147	C++	yes	1723	MIT	2026-12-17	code		android,app-framework,cross-platform,ios,mobile,mobile-development
+TauricResearch/TradingAgents	126553	TypeScript	yes	175	Apache-2.0	2026-12-15	exclude	unverified	agent,finance,investment,llm,multiagent,trading
+microsoft/generative-ai-for-beginners	125573	Jupyter Notebook	yes	14	MIT	2026-12-17	exclude	tutorial	ai,azure,chatgpt,dall-e,generative-ai,generativeai
+addyosmani/agent-skills	125409	JavaScript	yes	136	MIT	2026-12-03	exclude	auto: list, tutorial or non-code	agent-skills,antigravity,claude-code,codex,cursor,skills
+electron/electron	124386	C++	yes	825	MIT	2026-12-17	code		c-plus-plus,chrome,css,electron,html,javascript
+browser-use/browser-use	123743	Python	yes	582	MIT	2026-12-16	code		ai-agents,ai-tools,browser-agent,browser-automation,browser-infrastructure,browser-use
+sherlock-project/sherlock	123233	Python	yes	458	MIT	2026-12-17	code		cli,cti,cybersecurity,forensics,hacktoberfest,information-gathering
+thedotmack/claude-mem	123200	TypeScript	yes	100	Apache-2.0	2026-12-17	exclude	inflated agent-skill	ai,ai-agents,ai-memory,anthropic,artificial-intelligence,chromadb
+2dust/v2rayN	123039	C#	yes	15	GPL-3.0	2026-12-17	code		proxy,shadowsocks,socks5,trojan,v2fly,v2ray
+paperclipai/paperclip	122587	TypeScript	yes	6808	MIT	2026-12-17	exclude	unverified	acpx,agent-orchestration,agent-skills,agentic-ai,ai-agents,ai-engineering
+godotengine/godot	122327	C++	yes	19225	MIT	2026-12-17	code		game-development,game-engine,gamedev,godot,godotengine,multi-platform
+immich-app/immich	121686	TypeScript	yes	660	AGPL-3.0	2026-12-17	code		backup-tool,flutter,google-photos,google-photos-alternative,javascript,mobile-app
+rust-lang/rust	121618	Rust	yes	12757	Apache-2.0	2026-12-17	code		compiler,language,rust
+Panniantong/Agent-Reach	121612	Python	yes	241	MIT	2026-12-12	exclude	inflated agent-skill	agent-infrastructure,ai-agent,ai-search,automation,bilibili,claude-code
+mrdoob/three.js	121468	JavaScript	yes	405	MIT	2026-12-17	code		3d,augmented-reality,canvas,html5,javascript,svg
+jaywcjlove/awesome-mac	121147	Swift	yes	3146	CC0-1.0	2026-12-17	exclude	auto: list, tutorial or non-code	app,apple,application,apps,awesome,awesome-list
+supabase/supabase	116082	TypeScript	yes	1509	Apache-2.0	2026-12-17	code		ai,alternative,auth,database,deno,embeddings
+d3/d3	114147	Shell	yes	31	ISC	2026-12-12	code		chart,charts,d3,data-visualization,svg,visualization
+tauri-apps/tauri	113755	Rust	yes	1505	Apache-2.0	2026-12-17	code		app-framework,cross-platform,desktop,gui,high-performance,mobile
+nexu-io/open-design	112565	TypeScript	yes	1629	Apache-2.0	2026-12-17	code		agent-skills,ai-design,byok,claude-code-for-design,claude-design,codex-design
+microsoft/TypeScript	112069	Go	yes	5367	Apache-2.0	2026-12-17	code		javascript,language,typechecker,typescript
+tt-a1i/archify	111728	JavaScript	yes	384	Apache-2.0	2026-12-17	code		agent-skills,ai-agents,architecture-diagram,claude-code,claude-skills,code-analysis
+fatedier/frp	111188	Go	yes	39	Apache-2.0	2026-12-15	code		expose,firewall,frp,go,http-proxy,nat
+google-gemini/gemini-cli	110035	TypeScript	yes	859	Apache-2.0	2026-12-17	code		ai,ai-agents,cli,gemini,gemini-api,mcp-client
+D4Vinci/Scrapling	109726	Python	yes	7	BSD-3-Clause	2026-12-13	code		ai,ai-scraping,automation,crawler,crawling,crawling-python
+axios/axios	109452	JavaScript	yes	160	MIT	2026-12-16	code		hacktoberfest,http-client,javascript,nodejs,promise
+heygen-com/hyperframes	109414	TypeScript	yes	323	Apache-2.0	2026-12-17	code		agent-skills,ai,ai-agents,ai-video,ai-video-editor,animation
+denoland/deno	109141	Rust	yes	1859	MIT	2026-12-15	code		deno,javascript,rust,typescript
+ruvnet/RuView	107617	Rust	yes	429	MIT	2026-12-17	code		claude,claude-code,esp32,firmware,home-assistant,home-automation
+microsoft/terminal	105678	C++	yes	1789	MIT	2026-12-16	code		cmd,command-line,console,contributions-welcome,good-first-issue,hacktoberfest
+fastapi/fastapi	105491	Python	yes	43	MIT	2026-12-15	code		api,async,fastapi,framework,json,json-schema
+Anduin2017/HowToCook	104894		yes	469	Unlicense	2026-12-14	exclude	auto: list, tutorial or non-code	chinese,cookbook,cooking,dishes,recipes
+localsend/localsend	104484	Dart	yes	1105	Apache-2.0	2026-12-14	code		dart,file-sharing,flutter,flutter-apps
+pingdotgg/t3code	103518	TypeScript	yes	5466	MIT	2026-12-17	code		agent-orchestration,agents,ai,chatgpt,claude,claude-code
+NationalSecurityAgency/ghidra	103268	Java	yes	2289	Apache-2.0	2026-12-17	code		disassembler,reverse-engineering,software-analysis
+microsoft/playwright	102740	TypeScript	yes	31	Apache-2.0	2026-12-17	code		automation,chrome,chromium,e2e-testing,electron,end-to-end-testing
+angular/angular	101569	TypeScript	yes	821	MIT	2026-12-17	code		angular,javascript,pwa,typescript,web,web-framework
+ant-design/ant-design	100623	TypeScript	yes	1170	MIT	2026-12-17	code		ant-design,antd,design-systems,react,typescript,ui-kit
+hacksider/Deep-Live-Cam	99620	Python	yes	61	AGPL-3.0	2026-12-14	code		ai,ai-deep-fake,ai-face,ai-webcam,artificial-intelligence,deep-fake
+mui/material-ui	99500	JavaScript	yes	1518	MIT	2026-12-17	code		design-system,material-design,material-ui,react,react-components
+punkpeye/awesome-mcp-servers	99301		no	7713	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	ai,mcp
+tailwindlabs/tailwindcss	99214	TypeScript	yes	154	MIT	2026-12-09	code		css,css-framework,functional-css,postcss,responsive,tailwindcss
+vllm-project/vllm	99018	Python	yes	12881	Apache-2.0	2026-12-17	code		amd,blackwell,cuda,deepseek,deepseek-v3,gpt
+microsoft/Web-Dev-For-Beginners	97346	JavaScript	yes	36	MIT	2026-12-11	exclude	auto: list, tutorial or non-code	css,curriculum,education,html,javascript,learning
+KnowifyLab/Understand-Anything	96759	TypeScript	yes	368	MIT	2026-12-17	code		antigravity-skills,business-knowledge,claude-code,claude-skills,codebase-analysis,codex
+odysseus-dev/odysseus	96464	Python	yes	1646	AGPL-3.0	2026-12-16	code		
+nvm-sh/nvm	96394	Shell	yes	345	MIT	2026-12-12	code		bash,install,lts,node,node-js,nodejs
+puppeteer/puppeteer	95959	TypeScript	yes	195	Apache-2.0	2026-12-17	code		automation,chrome,chromium,developer-tools,firefox,headless-chrome
+OpenHands/OpenHands	95758	TypeScript	yes	1446	MIT	2026-12-17	code		agent,artificial-intelligence,chatgpt,claude-ai,cli,developer-tools
+louislam/uptime-kuma	95656	JavaScript	yes	891	MIT	2026-12-17	code		docker,monitor,monitoring,responsive,self-hosted,selfhosted
+infiniflow/ragflow	95641	Go	yes	1293	Apache-2.0	2026-12-17	code		agent-harness,agent-native-database,agentic-ai,agentic-retrieval,agentic-search,ai
+koala73/worldmonitor	95341	TypeScript	yes	378	AGPL-3.0	2026-12-17	code		agent,ai,dashboard,gemini-cli-extension,geopolitics,mcp
+cheaper-inference/OmniRoute	94612	TypeScript	yes	883	MIT	2026-12-17	code		a2a,ai-agents,ai-gateway,anthropic,claude,claude-code
+PaddlePaddle/PaddleOCR	94586	Python	yes	329	Apache-2.0	2026-12-03	code		ai4science,chineseocr,document-parsing,document-translation,kie,ocr
+astral-sh/uv	93364	Rust	yes	3198	Apache-2.0	2026-12-17	code		packaging,python,resolver,uv
+home-assistant/core	92957	Python	yes	4071	Apache-2.0	2026-12-17	code		asyncio,hacktoberfest,home-automation,internet-of-things,iot,mqtt
+microsoft/ML-For-Beginners	92871	Jupyter Notebook	yes	17	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	data-science,education,machine-learning,machine-learning-algorithms,machinelearning,machinelearning-python
+bitcoin/bitcoin	92471	C++	yes	889	MIT	2026-12-16	code		bitcoin,c-plus-plus,cryptocurrency,cryptography,p2p
+opencv/opencv	92077	C++	yes	3001	Apache-2.0	2026-12-17	code		c-plus-plus,computer-vision,deep-learning,image-processing,opencv
+storybookjs/storybook	91980	TypeScript	yes	1840	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	angular,components,design-systems,documentation,html,javascript
+syncthing/syncthing	91788	Go	yes	418	MPL-2.0	2026-12-15	code		go,p2p,peer-to-peer,synchronization
+mermaid-js/mermaid	91551	TypeScript	yes	1900	MIT	2026-12-17	code		diagrams,diagrams-as-code,documentation,flowchart,javascript,mindmap
+gohugoio/hugo	90754	Go	yes	246	Apache-2.0	2026-12-17	code		blog-engine,cms,content-management-system,documentation-tool,go,hugo
+sveltejs/svelte	90200	JavaScript	yes	944	MIT	2026-12-17	code		compiler,template,ui
+django/django	90171	Python	no	558	BSD-3-Clause	2026-12-16	code		apps,django,framework,models,orm,python
+rtk-ai/rtk	90161	Rust	yes	1759	Apache-2.0	2026-12-17	code		agentic-coding,ai-coding,anthropic,claude-code,cli,command-line-tool
+gin-gonic/gin	89732	Go	yes	855	MIT	2026-12-14	code		framework,gin,go,middleware,performance,router
+OpenMontageInc/OpenMontage	89205	Python	yes	377	AGPL-3.0	2026-12-16	code		agent,agentic-ai,ai,claude,copilot,cursor
+unclecode/crawl4ai	89104	Python	yes	425	Apache-2.0	2026-12-16	code		ai,ai-agents,crawl4ai-cloud,crawler,data-extraction,llm
+career-ops-hq/career-ops	89100	JavaScript	yes	781	MIT	2026-12-16	code		agent-skills,ai-agent,ai-job-search,ats,career-ops,claude-code
+ChatGPTNextWeb/NextChat	88969	TypeScript	yes	892	MIT	2026-10-20	code		calclaude,claude,cross-platform,desktop,fe,gemini
+cloudflare/security-audit-skill	88446	JavaScript	yes	28	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	
+bytedance/deer-flow	86570	Python	yes	1073	MIT	2026-12-17	code		agent,agentic,agentic-framework,agentic-workflow,ai,ai-agents
+mvanhorn/last30days-skill	85267	Python	yes	63	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	agent-skills,artificial-intelligence,automation,bot,codex,command-line
+hugohe3/ppt-master	85266	Python	yes	1	MIT	2026-12-17	code		ai-agent,aippt,office,powerpoint,powerpoint-generation,ppt
+junegunn/fzf	84930	Go	yes	336	MIT	2026-12-17	code		bash,cli,fish,fzf,go,neovim
+storytold/photocraft	84894	Rust	yes	6013	Apache-2.0	2026-12-17	code		art,image-editing,image-editing-software,image-editor,images,photo-editing
+ruvnet/ruflo	84555	TypeScript	yes	649	MIT	2026-12-17	code		agent-memory,agent-orchestration,agentic-ai,agentic-workflow,ai-agents,autonomous-agents
+vitejs/vite	84525	TypeScript	yes	879	MIT	2026-12-17	code		build-tool,dev-server,frontend,hmr,vite
+jesseduffield/lazygit	84493	Go	yes	1063	MIT	2026-12-16	code		cli,git,terminal
+unslothai/unsloth	84425	Python	yes	909	Apache-2.0	2026-12-17	code		agent,ai,chatgpt,deepseek,fine-tuning,gemma
+swisskyrepo/PayloadsAllTheThings	83606	Python	no	35	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	bounty,bugbounty,bypass,cheatsheet,enumeration,hacking
+rohitg00/ai-engineering-from-scratch	83453	Python	yes	81	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	agents,ai,ai-agents,ai-engineering,computer-vision,course
+microsoft/ai-agents-for-beginners	83398	Jupyter Notebook	yes	1	MIT	2026-12-13	code		agentic-ai,agentic-framework,agentic-rag,ai-agents,ai-agents-framework,autogen
+Z4nzu/hackingtool	82748	Python	yes	121	MIT	2026-12-08	code		ai-all-in-one-hackingtool,ai-hacking,ai-security-tool,ai-security-tools,allinonehackingtool,besthackingtool
+cathrynlavery/diagram-design	82620	HTML	yes	33	MIT	2026-12-16	code		agent-skills,claude-code,codex,data-visualization,diagrams,drawio
+tonsky/FiraCode	82247	Clojure	yes	426	OFL-1.1	2026-11-30	code		font,ligatures,programming-ligatures
+headroomlabs-ai/headroom	82213	Python	yes	379	Apache-2.0	2026-12-17	code		agent,ai,anthropic,claude-code,compression,context-engineering
+ventoy/Ventoy	82027	C	yes	1031	GPL-3.0	2026-12-07	code		arm64,auto-install,bootable-usb,bsd,chromeos,iso-files
+spring-projects/spring-boot	81951	Java	yes	515	Apache-2.0	2026-12-17	code		framework,java,spring,spring-boot
+netdata/netdata	81942	Go	yes	479	GPL-3.0	2026-12-17	code		ai,anomaly-detection,dashboard,data-visualization,database,devops
+abi/screenshot-to-code	81823	Python	yes	152	MIT	2026-11-15	code		
+shareAI-lab/learn-claude-code	81770	Python	yes	120	MIT	2026-11-15	exclude	auto: list, tutorial or non-code	agent,agent-development,ai-agent,claude,claude-code,educational
+blader/humanizer	81711	Python	yes	6	MIT	2026-12-13	code		agent-skills,ai-humanizer,ai-writing,chatgpt,claude,claude-code
+hoppscotch/hoppscotch	81131	TypeScript	yes	971	MIT	2026-12-14	code		api,api-client,api-rest,api-testing,developer-tools,graphql
+obsproject/obs-studio	81106	C	yes	1219	GPL-2.0	2026-12-17	code		c,c-plus-plus,directshow,facebook-live,ffmpeg,game-capture
+awesomedata/awesome-public-datasets	81014		yes	138	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	aaron-swartz,awesome-public-datasets,datasets,opendata
+usestrix/strix	80833	Python	yes	752	Apache-2.0	2026-12-16	code		agents,ai-hacking,ai-penetration-testing,ai-pentesting,ai-security,artificial-intelligence
+AppFlowy-IO/AppFlowy	80589	Dart	yes	812	AGPL-3.0	2026-12-11	code		blog,confluence-alternative,content-management,content-services,documentation,flutter
+colbymchenry/codegraph	80353	TypeScript	yes	370	MIT	2026-12-13	code		
+caddyserver/caddy	80195	Go	yes	380	Apache-2.0	2026-12-02	code		acme,automatic-https,caddy,caddyfile,go,golang
+coder/code-server	80097	TypeScript	yes	155	MIT	2026-12-17	code		browser-ide,dev-tools,development-environment,ide,remote-work,vscode
+anuraghazra/github-readme-stats	79844	JavaScript	yes	299	MIT	2026-12-11	code		dynamic,profile-readme,readme-generator,readme-stats,serverless
+grafana/grafana	78587	Go	yes	3134	AGPL-3.0	2026-12-17	code		alerting,analytics,business-intelligence,dashboard,data-visualization,elasticsearch
+openai/openai-cookbook	78406	Jupyter Notebook	yes	455	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	chatgpt,gpt-4,openai,openai-api
+tw93/Mole	78341	Shell	yes	13	GPL-3.0	2026-12-17	code		analyzer,appcleaner,clean,cleaner,cleanmymac,command-line
+tesseract-ocr/tesseract	77957	C++	yes	510	Apache-2.0	2026-12-16	code		hacktoberfest,lstm,machine-learning,ocr,ocr-engine,tesseract
+ocornut/imgui	77513	C++	yes	1195	MIT	2026-12-16	code		api,cplusplus,framework,game-development,game-engine,gamedev
+ZhuLinsen/daily_stock_analysis	77475	Python	yes	51	MIT	2026-12-17	code		a-stock,ai-agent,aigc,llm,quant,quantitative-finance
+jingyaogong/minimind	77303	Python	yes	83	Apache-2.0	2026-12-17	code		artificial-intelligence,large-language-model
+Fission-AI/OpenSpec	77286	TypeScript	yes	258	MIT	2026-12-16	code		ai,context-engineering,engineering,planning,prd,sdd
+nestjs/nest	77225	TypeScript	yes	51	MIT	2026-12-17	code		framework,hacktoberfest,javascript,javascript-framework,microservices,nest
+PKUFlyingPig/cs-self-learning	77092	HTML	yes	169	MIT	2026-12-09	exclude	auto: list, tutorial or non-code	
+hiyouga/LlamaFactory	76597	Python	yes	1340	Apache-2.0	2026-12-17	code		agent,ai,deepseek,fine-tuning,gemma,gpt
+ai-job-search-dev/ai-job-search	76380	Python	yes	11	MIT	2026-12-16	code		ai,ai-agents,career,claude-code,cover-letter,cv
+juliangarnier/anime	76008	JavaScript	yes	135	MIT	2026-12-16	code		animation,anime,canvas,css,javascript,javascript-library
+apache/superset	75995	Python	yes	632	Apache-2.0	2026-12-17	code		analytics,apache,apache-superset,asf,bi,business-analytics
+Eugeny/tabby	75893	TypeScript	yes	2769	MIT	2026-12-14	code		serial,ssh-client,telnet-client,terminal,terminal-emulators
+typicode/json-server	75751	JavaScript	yes	730	MIT	2026-12-17	code		api,fake,frontend,json,mock,rest
+danielmiessler/SecLists	75373	PHP	yes	14	MIT	2026-12-17	code		
+thedaviddias/Front-End-Checklist	75036	MDX	yes	27	MIT	2026-12-06	code		ai-agent,ai-agents,checklist,css,front-end-developer-tool,front-end-development
+fffaraz/awesome-cpp	74952		yes	285	MIT	2026-12-12	exclude	auto: list, tutorial or non-code	awesome,awesome-list,c,c-plus-plus,cpp,cpp-library
+asgeirtj/system_prompts_leaks	74806	JavaScript	yes	22	CC0-1.0	2026-12-15	code		ai,ai-agents,ai-prompts,anthropic,chatbot,chatgpt
+hindsightai/hindsight	74353	Python	yes	197	MIT	2026-12-17	code		agentic-ai,agents,ai-memory,memory
+HKUDS/CLI-Anything	74298	Python	yes	442	Apache-2.0	2026-11-20	code		
+pallets/flask	73596	Python	yes	5	BSD-3-Clause	2026-10-30	code		flask,jinja,pallets,python,web-framework,werkzeug
+vuejs/awesome-vue	73418		yes	139	MIT	2026-11-03	exclude	auto: list, tutorial or non-code	
+nektos/act	72955	Go	yes	311	MIT	2026-12-01	code		ci,devops,github-actions,golang
+dani-garcia/vaultwarden	72781	Rust	yes	54	AGPL-3.0	2026-12-13	code		bitwarden,bitwarden-rs,docker,rocket,rust,vaultwarden
+moby/moby	72391	Go	yes	4024	Apache-2.0	2026-12-16	code		containers,docker,go,golang
+cline/cline	72223	TypeScript	yes	1906	Apache-2.0	2026-12-16	code		
+docling-project/docling	72094	Python	yes	1337	MIT	2026-12-16	code		ai,convert,document-parser,document-parsing,documents,docx
+LadybirdBrowser/ladybird	72043	Rust	yes	892	BSD-2-Clause	2026-12-17	code		browser,browser-engine
+shanraisshan/claude-code-best-practice	72011	HTML	yes	65	MIT	2026-12-17	code		agentic-ai,agentic-coding,agentic-engineering,agentic-workflow,ai,ai-agents
+microsoft/AI-For-Beginners	71969	Jupyter Notebook	yes	9	MIT	2026-12-16	code		ai,artificial-intelligence,cnn,computer-vision,deep-learning,gan
+ansible/ansible	71775	Python	yes	920	GPL-3.0	2026-12-15	code		ansible,python
+BurntSushi/ripgrep	71063	Rust	yes	107	Unlicense	2026-11-24	code		cli,command-line,command-line-tool,gitignore,grep,recursively-search
+Nutlope/hallmark	70992	CSS	yes	92	MIT	2026-11-11	code		
+swiftlang/swift	70717	Swift	yes	9739	Apache-2.0	2026-12-17	code		
+mem0ai/mem0	70622	Python	yes	1206	Apache-2.0	2026-12-16	code		agentic-memory,agentic-memory-system,agents,ai,ai-agents,chatgpt
+concord-net/FlClash	70485	Dart	yes	201	GPL-3.0	2026-12-17	code		clash,clash-meta,flutter,hysteria,multi-platform,proxy
+gorhill/uBlock	70316	JavaScript	yes	17	GPL-3.0	2026-12-15	code		blocker,browser-extension,chromium,firefox,javascript,ublock
+expressjs/express	69745	JavaScript	yes	268	MIT	2026-12-01	code		express,javascript,nodejs,server
+Mintplex-Labs/anything-llm	69335	JavaScript	yes	306	MIT	2026-12-17	code		agent-computer,agent-harness,agent-orchestration,agentic-ai,agentic-workflow,ai-agents
+openinterpreter/openinterpreter	69084	Rust	yes	36	Apache-2.0	2026-12-14	code		acp,coding-agent,deepseek,kimi,python,qwen
+scikit-learn/scikit-learn	68559	Python	yes	2198	BSD-3-Clause	2026-12-17	code		data-analysis,data-science,machine-learning,python,statistics
+prometheus/prometheus	68414	Go	yes	1252	Apache-2.0	2026-12-17	code		alerting,graphing,hacktoberfest,metrics,monitoring,prometheus
+coollabsio/coolify	68405	PHP	yes	33	Apache-2.0	2026-12-17	code		coolify,databases,deployment,docker,docker-compose,inertiajs
+HKUDS/DeepTutor	68004	Python	yes	491	Apache-2.0	2026-12-17	exclude	auto: list, tutorial or non-code	ai-agents,ai-tutor,clawbot,cli-tool,deepresearch,interactive-learning
+apache/echarts	67972	TypeScript	yes	1508	Apache-2.0	2026-12-15	code		apache,canvas,charting-library,charts,data-visualization,data-viz
+2dust/v2rayNG	67920	Kotlin	yes	29	GPL-3.0	2026-12-17	code		android,proxy,shadowsocks,socks5,trojan,v2fly
+ChrisTitusTech/winutil	67902	PowerShell	yes	16	MIT	2026-12-16	code		
+chartjs/Chart.js	67869	JavaScript	yes	536	MIT	2026-12-12	code		canvas,chart,graph,html5,html5-charts,javascript
+labmlai/annotated_deep_learning_paper_implementations	67862	Python	yes	51	MIT	2026-11-02	exclude	auto: list, tutorial or non-code	attention,deep-learning,deep-learning-tutorial,gan,literate-programming,lora
+bradtraversy/design-resources-for-developers	67602		no	5	MIT	2026-11-26	exclude	auto: list, tutorial or non-code	
+TheAlgorithms/Java	67546	Java	yes	21	MIT	2026-12-17	code		algorithm,algorithm-challenges,algorithms,algorithms-datastructures,data-structures,hacktoberfest
+xtekky/gpt4free	67225	Python	yes	8	GPL-3.0	2026-12-17	code		chatbot,chatbots,chatgpt,chatgpt-4,chatgpt-api,chatgpt-free
+meta/docusaurus	66932	TypeScript	yes	475	MIT	2026-12-17	code		documentation,hacktoberfest,javascript,open-source,react,website
+ayghri/i-have-adhd	66858	Python	yes	47	MIT	2026-12-10	code		adhd,claude-,claude-code-plugin,claude-skills,developer-tools,productivity
+coreyhaines31/marketingskills	66841	JavaScript	yes	42	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	agent-skills,ai-agents,ai-seo,claude,claude-code,claude-code-plugin
+upstash/context7	66542	TypeScript	yes	142	MIT	2026-12-17	code		llm,mcp,mcp-server,vibe-coding
+leonardomso/33-js-concepts	66530	JavaScript	yes	9	MIT	2026-10-21	code		angular,concepts,es6,es6-javascript,hacktoberfest,javascript
+alacritty/alacritty	66488	Rust	yes	346	Apache-2.0	2026-12-10	code		bsd,gpu,linux,macos,opengl,rust
+tashfeenahmed/freellmapi	66386	TypeScript	yes	64	MIT	2026-12-17	code		
+warpdotdev/warp	66344	Rust	yes	5695	AGPL-3.0	2026-12-16	code		bash,linux,macos,rust,shell,terminal
+emilkowalski/skills	66248	Markdown	yes	6	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	agent-skills,animation,claude-code,codex,cursor,design-engineering
+webpack/webpack	66006	JavaScript	yes	94	MIT	2026-12-17	code		amd,build-tool,commonjs,compiler,es2015,es6
+traefik/traefik	65997	Go	yes	1075	MIT	2026-12-17	code		consul,docker,gateway,gatewayapi,go,golang
+scrapy/scrapy	65919	Python	yes	175	BSD-3-Clause	2026-12-16	code		crawler,crawling,framework,hacktoberfest,python,scraping
+Raphire/Win11Debloat	65735	PowerShell	yes	34	MIT	2026-12-12	code		automated,bloatware,bloatware-removal,cleanup,cli,debloat
+ghostty-org/ghostty	65247	Zig	yes	286	MIT	2026-12-17	code		
+Niko1221/Strata	65218	C++	yes	2856	MIT	2026-12-16	code		
+usememos/memos	65145	Go	yes	80	MIT	2026-12-17	code		docker,foss,go,markdown,memo,microblog
+virattt/ai-hedge-fund	65138	Python	yes	197	MIT	2026-12-08	code		
+rust-lang/rustlings	65070	Rust	yes	38	MIT	2026-12-07	code		beginner-friendly,exercises,rust,rustlings
+marktext/marktext	65034	TypeScript	yes	390	MIT	2026-12-16	code		editor,electron,focus-mode,latex,linux,mac
+commaai/openpilot	64978	Python	yes	210	MIT	2026-12-17	code		advanced-driver-assistance-systems,driver-assistance-systems,robotics
+topjohnwu/Magisk	64879	Kotlin	yes	64	GPL-3.0	2026-12-15	code		
+bilibili/GPT-SoVITS	64656	Python	yes	921	MIT	2026-11-11	code		text-to-speech,tts,vits,voice-clone,voice-cloneai,voice-cloning
+tw93/Pake	64532	Rust	yes	3	GPL-3.0	2026-12-17	code		chatgpt,claude,cli,desktop,desktop-app,electron-alternative
+keras-team/keras	64492	Python	yes	444	Apache-2.0	2026-12-17	code		data-science,deep-learning,jax,machine-learning,neural-networks,python
+jgraph/drawio-desktop	64484	JavaScript	yes	6	GPL-3.0	2026-12-15	code		diagram-editor,electron-app,graphics,javascript-applications
+sansan0/TrendRadar	64457	TypeScript	yes	45	GPL-3.0	2026-12-06	code		ai,bark,data-analysis,deepseek,dingding,docker
+makeplane/plane	64355	TypeScript	yes	1316	AGPL-3.0	2026-12-17	code		boards,bug-tracker,django,docker,gantt,issue-tracker
+ultralytics/ultralytics	64332	Python	yes	50	AGPL-3.0	2026-12-17	code		computer-vision,deep-learning,image-classification,instance-segmentation,machine-learning,object-detection
+boykopovar/AnyPS5	63964	C++	yes	1324	GPL-2.0	2026-12-17	code		anyps5,dynamic-library,game-porting,ps5,ps5-tools,spir-v
+ChromeDevTools/chrome-devtools-mcp	63851	TypeScript	yes	0	BSD-3-Clause	2026-12-17	code		browser,chrome,chrome-devtools,debugging,devtools,mcp
+penpot/penpot	63573	Clojure	yes	901	MPL-2.0	2026-12-17	code		clojure,clojurescript,design,prototyping,ui,ux-design
+socketio/socket.io	63286	TypeScript	yes	226	MIT	2026-12-15	code		javascript,nodejs,socket-io,websocket
+jamiepine/voicebox	63067	Python	yes	522	MIT	2026-12-16	code		ai,cuda,mlx,qwen3-tts,qwen3-tts-ui,voice-ai
+crewAIInc/crewAI	61986	Python	yes	1314	MIT	2026-12-17	code		agents,ai,ai-agents,aiagentframework,llms
+sharkdp/bat	61819	Rust	yes	596	Apache-2.0	2026-12-16	code		cli,command-line,git,hacktoberfest,rust,syntax-highlighting
+rclone/rclone	61751	Go	yes	1529	MIT	2026-12-11	code		azure-blob,azure-blob-storage,azure-files,backblaze-b2,cloud-storage,dropbox
+bojieli/ai-agent-book	61680	Python	yes	23	Apache-2.0	2026-12-16	exclude	auto: list, tutorial or non-code	agent,agent-memory,ai-agent,book,coding-agent,context-engineering
+rust-unofficial/awesome-rust	61554	Rust	yes	28	CC0-1.0	2026-12-15	exclude	auto: list, tutorial or non-code	awesome,rust
+reduxjs/redux	61397	TypeScript	yes	23	MIT	2026-12-14	code		redux
+FuelLabs/sway	61292	Rust	yes	972	Apache-2.0	2026-12-17	code		compiler,fuel,language,sway
+starship/starship	61188	Rust	yes	1069	ISC	2026-12-17	code		bash,fish,fish-prompt,fish-theme,oh-my-zsh,powershell
+nuxt/nuxt	61135	TypeScript	yes	518	MIT	2026-12-17	code		csr,framework,full-stack,hacktoberfest,hybrid,node
+MemPalace/mempalace	60976	Python	yes	754	MIT	2026-12-16	code		ai,chromadb,llm,mcp,memory,python
+router-for-me/CLIProxyAPI	60835	Go	yes	221	MIT	2026-12-17	code		antigravity,claude,claude-code,codex,devin,gemini
+K-Dense-AI/scientific-agent-skills	60831	Python	yes	109	MIT	2026-12-14	exclude	auto: list, tutorial or non-code	agent-skills,ai-scientist,bioinformatics,chemoinformatics,claude,claude-skills
+h5bp/Front-end-Developer-Interview-Questions	60816	Nunjucks	yes	50	MIT	2026-12-04	exclude	auto: list, tutorial or non-code	css-questions,front-end,html-questions,interview-questions,interview-test,js-questions
+ccch1mneyyy/dsh-Go	60797	Dart	yes	1707	AGPL-3.0	2026-12-17	code		ai-agent,android,android-app,coding-agent,deepseek,deepseek-harness
+jellyfin/jellyfin	60606	C#	yes	1074	GPL-2.0	2026-12-15	code		csharp,dotnet,hacktoberfest,jellyfin
+spring-projects/spring-framework	60361	Java	yes	519	Apache-2.0	2026-12-17	code		spring,spring-framework,spring-mvc
+jquery/jquery	60079	JavaScript	yes	101	MIT	2026-12-07	code		jquery
+go-gitea/gitea	59683	Go	yes	2305	MIT	2026-12-17	code		bitbucket,cicd,devops,docker-registry-v2,git,git-gui
+alibaba/open-code-review	59572	Go	yes	301	Apache-2.0	2026-12-17	code		agent,agent-skills,code-review,code-review-assistant,harness,repository-level-context
+pmndrs/zustand	59134	TypeScript	yes	3	MIT	2026-12-14	code		hacktoberfest,hooks,react,react-context,reactjs,redux
+obsidianmd/obsidian-skills	59127	Shell	yes	0	MIT	2026-12-14	exclude	auto: list, tutorial or non-code	agents,agentskills,bases,chatgpt,claude,claude-code
+FoundationAgents/OpenManus	59110	Python	yes	447	MIT	2026-11-02	code		
+rails/rails	59096	Ruby	yes	1723	MIT	2026-12-17	code		activejob,activerecord,framework,html,mvc,rails
+appwrite/appwrite	58998	TypeScript	yes	488	BSD-3-Clause	2026-12-17	code		android,appwrite,backend,backend-as-a-service,docker,firebase
+pathwaycom/serviette	58581	Python	yes	9	MIT	2026-11-10	code		chromadb,document-qa,document-search,duckdb,live-data,llm
+ultralytics/yolov5	58377	Python	yes	18	AGPL-3.0	2026-12-17	code		computer-vision,coreml,deep-learning,image-classification,inference,instance-segmentation
+Textualize/rich	58074	Python	yes	420	MIT	2026-12-14	code		ansi-colors,emoji,markdown,progress-bar,progress-bar-python,python
+freqtrade/freqtrade	58025	Python	yes	26	GPL-3.0	2026-12-17	code		algorithmic-trading,bitcoin,cryptocurrencies,cryptocurrency,freqtrade,python
+typst/typst	57914	Rust	yes	1389	Apache-2.0	2026-12-14	code		compiler,markup,typesetting,typst
+aaif-goose/goose	57801	Rust	yes	623	Apache-2.0	2026-12-17	code		acp,ai,ai-agents,mcp
+h5bp/html5-boilerplate	57721	JavaScript	yes	17	MIT	2026-12-02	code		best-practices,css,html,html5,html5-boilerplate,javascript
+zylon-ai/private-gpt	57684	Python	yes	48	Apache-2.0	2026-12-17	code		ai,ai-tools,on-premise
+Yuan1z0825/nature-skills	57494	Python	yes	0	Apache-2.0	2026-12-17	exclude	auto: list, tutorial or non-code	codex-skills,nature,nature-skills
+firstcontributions/first-contributions	57190		yes	1216	MIT	2026-12-03	exclude	auto: list, tutorial or non-code	beginner,beginner-friendly,contribute,contribution,contributions-welcome,good-first-contribution
+JustVugg/colibri	56916	C	yes	284	Apache-2.0	2026-12-15	code		
+FuelLabs/fuel-core	56707	Rust	yes	224	Apache-2.0	2026-12-14	code		blockchain,fuel
+remix-run/react-router	56670	TypeScript	yes	181	MIT	2026-12-16	code		
+PowerShell/PowerShell	56561	C#	yes	1776	MIT	2026-12-17	code		command-line,hacktoberfest,linux,macos,netcore,powershell
+lyswhut/lx-music-desktop	56474	TypeScript	yes	1337	Apache-2.0	2026-12-12	code		electron,javascript,music-player,vue
+vercel-labs/agent-browser	56438	Rust	yes	463	Apache-2.0	2026-12-17	code		
+anthropics/claude-cookbooks	56414	Jupyter Notebook	yes	440	MIT	2026-12-15	exclude	auto: list, tutorial or non-code	
+WerWolv/ImHex	56362	C++	yes	405	GPL-2.0	2026-12-14	code		analyzer,binary-analysis,c-plus-plus,cpp,cybersecurity,dark-mode
+ggml-org/whisper.cpp	56194	C++	yes	390	MIT	2026-12-11	code		inference,openai,speech-recognition,speech-to-text,transformer,whisper
+TryGhost/Ghost	56051	TypeScript	yes	362	MIT	2026-12-17	code		blogging,cms,ghost,javascript,journalism,nodejs
+ngosang/trackerslist	56028		yes	8	GPL-2.0	2026-12-16	exclude	auto: list, tutorial or non-code	bittorrent,bittorrent-tracker,bittorrent-trackers,http,list,lists
+gatsbyjs/gatsby	55907	JavaScript	yes	464	MIT	2026-12-17	code		blog,compiler,gatsby,graphql,react,static-site-generator
+herdrdev/herdr	55718	Rust	yes	608	Apache-2.0	2026-12-05	code		agent,agent-orchestration,ai,ai-agents,claude-code,cli
+romkatv/powerlevel10k	55460	Shell	yes	154	MIT	2026-12-09	code		zsh
+vuejs/core	55213	TypeScript	yes	965	MIT	2026-12-17	code		
+psf/requests	54869	Python	yes	264	Apache-2.0	2026-12-07	code		client,cookies,forhumans,http,humans,python
+wagoodman/dive	54815	Go	yes	165	MIT	2026-12-07	code		cli,docker,docker-image,explorer,inspector,tui
+KeygraphHQ/shannon	54697	TypeScript	yes	30	AGPL-3.0	2026-12-02	code		ai-penetration-testing,ai-security,api-security,appsec,ci-cd,cybersecurity
+dockur/windows	54582	Shell	yes	27	MIT	2026-11-13	code		docker,docker-container,virtualization,windows,windows-virtual-desktop,windows-virtual-machine
+google/material-design-icons	54518		yes	431	Apache-2.0	2026-10-23	exclude	auto: list, tutorial or non-code	android,icons,ios,material,material-design,sprites
+CherryHQ/cherry-studio	54505	TypeScript	yes	3968	AGPL-3.0	2026-12-17	code		agent-skills,agent-workspace,agentic-workspace,ai-agents,ai-models,ai-productivity
+upscayl/upscayl	54468	TypeScript	yes	64	AGPL-3.0	2026-12-14	code		ai,electron,esrgan,gigapixel,gigapixel-images,image
+poteto/hiring-without-whiteboards	54350	JavaScript	no	17	MIT	2026-11-30	exclude	auto: list, tutorial or non-code	airtable,hiring,hiring-without-whiteboards,interview,jobs,tech
+VoltAgent/awesome-openclaw-skills	54296		yes	7	MIT	2026-12-13	exclude	auto: list, tutorial or non-code	agent-skills,awesome,awesome-list,awesome-lists,clawd,clawdbot
+mozilla/pdf.js	54292	JavaScript	yes	439	Apache-2.0	2026-12-16	code		
+expo/expo	54135	TypeScript	yes	1007	MIT	2026-12-17	code		android,app-framework,expo,framework,frontend,ios
+elder-plinius/CL4R1T4S	54112		yes	122	AGPL-3.0	2026-11-09	exclude	auto: list, tutorial or non-code	agents,ai,chatgpt,gemini,google,grok
+dkhamsing/open-source-ios-apps	53875		yes	8	CC0-1.0	2026-12-17	exclude	auto: list, tutorial or non-code	app,apple,apple-tv,apple-vision-pro,awesome,cocoapods
+QuantumNous/new-api	53672	Go	yes	1266	AGPL-3.0	2026-12-14	code		ai-gateway,api-management,claude,deepseek,gemini,llm-gateway
+jesseduffield/lazydocker	53624	Go	yes	322	MIT	2026-11-15	code		
+storytold/craft-anything	53537	Rust	yes	632	Apache-2.0	2026-12-17	code		
+run-llama/llama_index	53274	Python	yes	1767	MIT	2026-12-16	code		agents,application,data,fine-tuning,framework,llamaindex
+ionic-team/ionic-framework	52818	TypeScript	yes	458	MIT	2026-12-16	code		angular,capacitor,framework,frontend,ionic,ios
+prettier/prettier	52818	JavaScript	yes	1525	MIT	2026-12-17	code		angular,ast,css,flow,formatter,graphql
+etcd-io/etcd	52748	Go	yes	624	Apache-2.0	2026-12-17	code		cncf,consensus,database,distributed-database,distributed-systems,etcd
+dbeaver/dbeaver	52728	Java	yes	3297	Apache-2.0	2026-12-17	code		ai,database,databricks,db2,dbeaver,erd
+apple/container	52419	Swift	yes	678	Apache-2.0	2026-12-15	code		
+moeru-ai/airi	52416	TypeScript	yes	334	MIT	2026-12-17	code		ai-companion,ai-vtuber,airi,digital-life,grok-companion,live2d
+serhii-londar/open-source-mac-os-apps	52385	JavaScript	yes	131	CC0-1.0	2026-12-17	exclude	auto: list, tutorial or non-code	applications,apps,awesome,awesome-list,c,c-plus-plus
+skylot/jadx	52374	Java	yes	483	Apache-2.0	2026-12-14	code		android,decompiler,dex,java
+roboflow/supervision	52072	Python	yes	59	MIT	2026-12-17	code		classification,coco,computer-vision,deep-learning,hacktoberfest,image-processing
+astral-sh/ruff	51970	Rust	yes	2334	MIT	2026-12-17	code		linter,pep8,python,python3,ruff,rust
+google/guava	51929	Java	yes	766	Apache-2.0	2026-12-17	code		guava,java
+MHSanaei/3x-ui	51780	Go	yes	234	GPL-3.0	2026-12-17	code		ech,fail2ban,http,hysteria2,mixed,mtproto
+charlax/professional-programming	51741	Python	yes	8	MIT	2026-11-25	exclude	auto: list, tutorial or non-code	architecture,computer-science,concepts,documentation,engineer,learning
+sickn33/agentic-awesome-skills	51650	Python	yes	8	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	agent-skills,agentic-skills,ai-agent-skills,ai-agents,ai-coding,ai-workflows
+ClickHouse/ClickHouse	51571	C++	yes	12293	Apache-2.0	2026-12-17	code		ai,analytics,big-data,clickhouse,cloud-native,cpp
+ethereum/go-ethereum	51502	Go	yes	567	LGPL-3.0	2026-12-17	code		blockchain,ethereum,geth,go,p2p
+team-spotube/spotube	51400	Kotlin	yes	460	AGPL-3.0	2026-12-15	code		android,android-client,android-music-player,desktop-client,fdroid,flutter
+microsoft/qlib	51132	Python	yes	546	MIT	2026-12-09	code		algorithmic-trading,auto-quant,deep-learning,finance,fintech,investment
+nlohmann/json	51127	C++	yes	34	MIT	2026-12-17	code		bson,cbor,header-only,json,json-diff,json-merge-patch
+justjavac/wechat-miniapp-radar	51127	TypeScript	yes	0	GPL-3.0	2026-12-13	code		minapp,miniprogram,wechat,wechat-weapp,wxapp,wxml
+cypress-io/cypress	51070	TypeScript	yes	810	MIT	2026-12-17	code		ai-testing,automated-testing,automation,browser-automation,component-testing,cypress
+tmux/tmux	50943	C	yes	29	ISC	2026-12-17	code		
+mudler/LocalAI	50921	Go	yes	207	MIT	2026-12-17	code		agents,ai,api,audio-generation,decentralized,distributed
+calcom/cal.diy	50920	TypeScript	yes	1749	MIT	2026-11-13	code		next-auth,nextjs,open-source,postgresql,prisma,t3-stack
+HKUDS/nanobot	50829	Python	yes	657	MIT	2026-12-17	code		agent-framework,ai-agent,ai-agents,chatbot,chatops,discord-bot
+pandas-dev/pandas	50806	Python	yes	1749	BSD-3-Clause	2026-12-17	code		alignment,data-analysis,data-science,flexible,pandas,python
+huginn/huginn	50789	Ruby	yes	695	MIT	2026-12-16	code		agent,automation,feed,feedgenerator,huginn,monitoring
+TanStack/query	50737	TypeScript	yes	196	MIT	2026-12-17	code		async,cache,data,fetch,graphql,hooks
+mastodon/mastodon	50695	Ruby	yes	4741	AGPL-3.0	2026-12-17	code		activity-stream,activitypub,docker,fediverse,mastodon,microblog
+Homebrew/brew	50607	Ruby	yes	12	BSD-2-Clause	2026-12-17	code		brew,homebrew,macos,package-manager,ruby
+bevyengine/bevy	50542	Rust	yes	3633	Apache-2.0	2026-12-17	code		bevy,game-development,game-engine,gamedev,open-source,rust
+AlistGo/alist	50537	Go	yes	552	AGPL-3.0	2026-12-17	code		file-server,gin,golang,onedrive,solidjs,webdav
+DeusData/codebase-memory-mcp	50106	C	yes	591	MIT	2026-12-16	code		aider,ast,claude-code,code-analysis,code-intelligence,codex
+anthropics/claude-plugins-official	50075	Python	yes	1376	Apache-2.0	2026-12-16	code		claude-code,mcp,skills
+jgthms/bulma	50014	CSS	yes	528	MIT	2026-11-24	code		css,css-framework,design,flexbox,html
+slidevjs/slidev	49868	TypeScript	yes	63	MIT	2026-12-17	code		markdown,presentation,slides,vite,vue,vueuse
+yetone/magpie	49822	Go	yes	7128	MIT	2026-12-17	code		ai-agents,chatgpt,claude,claude-code,codex,deepseek
+paperless-ngx/paperless-ngx	49401	Python	yes	2	GPL-3.0	2026-12-17	code		ai,angular,archiving,django,dms,document-management
+JuliaLang/julia	49336	Julia	yes	4421	MIT	2026-12-17	code		hacktoberfest,hpc,julia,julia-language,julialang,machine-learning
+pixijs/pixijs	49152	TypeScript	yes	536	MIT	2026-12-17	code		canvas,canvas2d,data-visualization,game,glsl,javascript
+usebruno/bruno	48902	JavaScript	yes	2133	MIT	2026-12-17	code		api-client,api-testing,automation,developer-tools,git,graphql-client
+exo-explore/exo	48851	Python	yes	497	Apache-2.0	2026-11-06	code		
+jeecgboot/JeecgBoot	48817	Java	yes	21	Apache-2.0	2026-12-02	code		activiti,agent,ai,antd,claude-code,cli
+omacom/omarchy	48685	Shell	yes	8362	MIT	2026-12-17	code		
+iamkun/dayjs	48618	JavaScript	yes	1455	MIT	2026-12-15	code		date,date-formatting,datetime,dayjs,moment,time
+type-challenges/type-challenges	48576	TypeScript	yes	33347	MIT	2026-10-26	code		challenges,type,type-system,typescript
+AstrBotDevs/AstrBot	48524	Python	yes	1417	AGPL-3.0	2026-12-17	code		agent,ai,astrbot,chatbot,chatgpt,discord
+zhayujie/CowAgent	48388	Python	yes	65	MIT	2026-12-17	code		ai,ai-agent,ai-agents,chatgpt-on-wechat,claude,claude-code
+nvm-windows/nvm	48337	Inno Setup	yes	1	MIT	2026-12-16	code		install,node,node-js,nodejs,nvm,version-manager
+LibreChat-AI/LibreChat	48314	TypeScript	yes	1056	MIT	2026-12-17	code		agentic-ai,ai,ai-agents,anthropic,artificial-intelligence,claude
+discourse/discourse	48203	Ruby	no	365	GPL-2.0	2026-12-17	exclude	auto: list, tutorial or non-code	discourse,ember,forum,javascript,postgresql,rails
+ReactiveX/RxJava	48136	Java	yes	7	Apache-2.0	2026-12-16	code		flow,java,reactive-streams,rxjava
+acmesh-official/acme.sh	48057	Shell	yes	106	GPL-3.0	2026-12-17	code		acme,acme-challenge,acme-protocol,acme-v2,ash,bash
+gogs/gogs	48052	Go	yes	777	MIT	2026-12-17	code		agent-orchestration,agentic-ai,agentic-workflow,docker,git,go
+luongnv89/claude-howto	48047	Python	yes	62	MIT	2026-12-12	exclude	auto: list, tutorial or non-code	claude-code,guide,tutorial
+apache/airflow	47962	Python	yes	2268	Apache-2.0	2026-12-17	code		airflow,apache,apache-airflow,automation,dag,data-engineering
+prisma/orm	47829	TypeScript	yes	2796	Apache-2.0	2026-12-17	code		cockroachdb,database,javascript,loggy-core,loggy-terminal,mariadb
+chatanywhere/GPT_API_free	47785		yes	11	MIT	2026-10-30	exclude	auto: list, tutorial or non-code	api,chatgpt,claude,deepseek,gemini,gpt
+siyuan-note/siyuan	47731	TypeScript	yes	5	AGPL-3.0	2026-12-17	code		ai-agent,knowledge-base,local-first,markdown,mcp,mindmap
+mitmproxy/mitmproxy	47717	Python	yes	595	MIT	2026-12-15	code		debugging,http,http2,man-in-the-middle,mitmproxy,proxy
+THU-MAIC/OpenMAIC	47709	TypeScript	yes	68	MIT	2026-12-17	code		
+DIYgod/RSSHub	47701	TypeScript	yes	13	AGPL-3.0	2026-12-17	code		bilibili,douban,dribbble,instagram,lofter,magpie-plugin
+9001/copyparty	47658	Python	yes	276	MIT	2026-12-06	code		copyparty,file-server,file-sharing,file-upload-server,ftp-server,nas-frontend
+Wei-Shaw/sub2api	47656	Go	yes	4084	LGPL-3.0	2026-12-17	code		2api,antigravity2api,cc2api,claude,claude-code,codex
+cli/cli	47594	Go	yes	1172	MIT	2026-12-16	code		cli,git,github-api-v4,golang
+iina/iina	47570	Swift	yes	2033	GPL-3.0	2026-12-15	code		hacktoberfest,macos,mpv,swift,video,video-player
+ifixai-ai/iFixAi	47487	Python	yes	13	Apache-2.0	2026-12-17	code		agent-evaluation,ai,ai-alignment,ai-evaluation,ai-governance,ai-safety
+files-community/Files	47315	C#	yes	418	MIT	2026-12-16	code		alternatives,csharp,customization,developer-tools,dotnet,file-manager
+jgm/pandoc	47312	Haskell	yes	1065	GPL-2.0	2026-12-17	code		commonmark,converter,document,haskell,markdown,markup
+helix-editor/helix	47299	Rust	yes	1818	MPL-2.0	2026-11-30	code		kakoune,rust,text-editor,vim
+mifi/lossless-cut	47193	TypeScript	yes	195	GPL-2.0	2026-12-16	code		codec,cut,editor,ffmpeg,lossless,losslesscut
+lysine-dev/okhttp	47140	Kotlin	yes	139	Apache-2.0	2026-12-17	code		android,graalvm,java,kotlin
+microsoft/monaco-editor	47063	JavaScript	yes	942	MIT	2026-12-17	code		browser,editor,monaco-editor,typescript,vscode
+juanfont/headscale	46971	Go	yes	79	BSD-3-Clause	2026-12-17	code		tailscale,tailscale-control-server,tailscale-server,wireguard
+juspay/hyperswitch	46961	Rust	no	2463	Apache-2.0	2026-12-17	code		adyen,beginner-friendly,featured,finance,fintech,hacktoberfest
+milvus-io/milvus	46897	Go	yes	1729	Apache-2.0	2026-12-17	code		anns,cloud-native,diskann,distributed,embedding-database,embedding-similarity
+v2ray/v2ray-core	46894	Go	yes	14	MIT	2026-11-16	code		golang,http-proxy,proxy,shadowsocks,socks,socks5
+docker/awesome-compose	46853	HTML	yes	441	CC0-1.0	2026-12-12	exclude	auto: list, tutorial or non-code	awesome,awesome-list,docker-compose
+streamlit/streamlit	46805	Python	yes	1223	Apache-2.0	2026-12-17	code		agents,business-intelligence,dashboards,data-analysis,data-apps,data-science
+vnpy/vnpy	46791	Python	yes	34	MIT	2026-12-14	code		algotrading,finance,fintech,investment,python,quant
+LeCoupa/awesome-cheatsheets	46781	JavaScript	yes	118	MIT	2026-12-15	exclude	auto: list, tutorial or non-code	backend,bash,cheatsheet,cheatsheets,database,django
+reactive-resume/reactive-resume	46684	TypeScript	yes	17	MIT	2026-12-17	code		agent-skills,ai,dsh-plugin,hacktoberfest,javascript,mcp-server
+gkd-kit/gkd	46515	Kotlin	yes	15	GPL-3.0	2026-11-13	code		accessibility,android,auto,click,compose,compose-multiplatform
+zhaoxuya520/reverse-skill	46515	PowerShell	yes	111	MIT	2026-11-14	exclude	auto: list, tutorial or non-code	
+fastapi/full-stack-fastapi-template	46495	TypeScript	yes	15	MIT	2026-12-09	code		docker,docker-compose,fastapi,fastapi-cloud,full-stack,github-actions
+langchain-ai/langgraph	46442	Python	yes	544	MIT	2026-12-17	code		agents,ai,ai-agents,chatgpt,deepagents,enterprise
+zen-browser/desktop	46404	C++	yes	962	MPL-2.0	2026-12-17	code		firefox,firefox-based,firefox-browser,zen-browser
+Predidit/Kazumi	46347	Dart	yes	711	GPL-3.0	2026-12-13	code		android,cross-platform,danmaku,flutter,ios,linux-desktop
+payloadcms/payload	46299	TypeScript	yes	1920	MIT	2026-12-16	code		cms,content-management,content-management-system,express,graphql,headless
+charmbracelet/bubbletea	46109	Go	yes	243	MIT	2026-12-16	code		cli,elm-architecture,framework,functional,go,golang
+Leaflet/Leaflet	46084	JavaScript	yes	214	BSD-2-Clause	2026-12-17	code		javascript,leaflet,maps
+ziishaned/learn-regex	46018	Python	yes	3	MIT	2026-11-27	code		learn-regex,regex,regular-expression
+android/architecture-samples	45931	Kotlin	yes	232	Apache-2.0	2026-12-16	code		android,android-architecture,sample,samples
+logseq/logseq	45923	Clojure	yes	909	AGPL-3.0	2026-12-17	code		clojure,git,graph,knowledge-base,knowledge-graph,local-first
+google/zx	45895	JavaScript	yes	51	Apache-2.0	2026-12-11	code		bash,child-process,cli,exec,javascript,nodejs
+ColorlibHQ/AdminLTE	45716	Astro	yes	0	MIT	2026-12-10	code		admin,admin-dashboard,admin-dashboard-template,admin-dashboard-ui,admin-panel,admin-template
+Crosstalk-Solutions/project-nomad	45681	TypeScript	yes	191	Apache-2.0	2026-12-16	code		
+grpc/grpc	45505	C++	yes	1409	Apache-2.0	2026-12-17	code		
+jestjs/jest	45461	TypeScript	yes	309	MIT	2026-12-16	code		easy,expectation,facebook,immersive,javascript,painless
+sharkdp/fd	45412	Rust	yes	188	Apache-2.0	2026-12-13	code		cli,command-line,filesystem,hacktoberfest,regex,rust
+ccxt/ccxt	45246	Python	yes	871	MIT	2026-12-17	code		altcoin,api,arbitrage,bitcoin,bot,btc
+pyenv/pyenv	45196	Shell	yes	68	MIT	2026-12-17	code		python,shell
+SunshineStream/Sunshine	44995	C++	yes	188	GPL-3.0	2026-12-17	code		game-stream,game-streaming,game-streaming-server,geforce-experience,moonlight,remote-desktop
+spf13/cobra	44966	Go	yes	532	Apache-2.0	2026-12-12	code		cli,cli-app,cobra,cobra-generator,cobra-library,command
+danielmiessler/Fabric	44959	Go	yes	27	MIT	2026-12-17	code		ai,augmentation,flourishing,life,work
+react-hook-form/react-hook-form	44956	TypeScript	yes	6	MIT	2026-12-16	code		dx,form-builder,forms,react-hooks,react-native,reactjs
+NaiboWang/EasySpider	44838	JavaScript	yes	266	AGPL-3.0	2026-12-10	code		batch-processing,batch-script,code-free,crawler,data-collection,frontend
+apache/spark	44804	Scala	yes	1019	Apache-2.0	2026-12-17	code		big-data,java,jdbc,python,r,scala
+AykutSarac/jsoncrack.com	44730	TypeScript	yes	49	Apache-2.0	2026-12-13	code		csv,diagrams,graph,json,nextjs,react
+BaaRai/ARTEX	44637	Go	yes	198	AGPL-3.0	2026-12-17	code		ai,ai-agents,artex,autonomous-agents,bug-bounty,docker
+colinhacks/zod	44577	TypeScript	yes	161	MIT	2026-12-15	code		runtime-validation,schema-validation,static-types,type-inference,typescript
+ray-project/ray	44553	Python	yes	3909	Apache-2.0	2026-12-17	code		data-science,deep-learning,deployment,distributed,hyperparameter-optimization,hyperparameter-search
+Kong/kong	44502	Lua	yes	246	Apache-2.0	2026-12-15	code		ai,ai-gateway,api-gateway,api-management,apis,artificial-intelligence
+lyogavin/airllm	44438	Jupyter Notebook	yes	169	Apache-2.0	2026-12-17	code		chinese-llm,chinese-nlp,finetune,generative-ai,instruct-gpt,instruction-set
+HeyPuter/puter	44394	TypeScript	yes	29	AGPL-3.0	2026-12-17	code		cloud,cloud-os,cloud-storage,desktop,desktop-environment,dropbox
+gradio-app/gradio	44332	Python	yes	127	Apache-2.0	2026-12-17	code		data-analysis,data-science,data-visualization,deep-learning,deploy,gradio
+ManimCommunity/manim	44330	Python	yes	445	MIT	2026-12-17	code		animations,hacktoberfest,manim,math,python
+OpenBMB/VoxCPM	44226	Python	yes	195	Apache-2.0	2026-11-09	code		audio,deeplearning,minicpm,multilingual,python,pytorch
+sxyazi/yazi	44134	Rust	yes	61	MIT	2026-12-16	code		android,asyncio,cli,command-line,concurrency,cross-platform
+babel/babel	44087	TypeScript	yes	721	MIT	2026-12-17	code		ast,babel,compiler,es2015,es6,flavortown
+exelban/stats	44083	Swift	yes	22	MIT	2026-12-15	code		battery,bluetooth,clock,cpu,disk,fans
+duckdb/duckdb	44056	C++	yes	1139	MIT	2026-12-17	code		analytics,database,embedded-database,olap,sql
+parcel-bundler/parcel	44036	Rust	yes	609	MIT	2026-12-16	code		assets,build-tool,commonjs,compiler,css,es6
+gitroomhq/postiz-app	44003	TypeScript	yes	234	AGPL-3.0	2026-12-17	code		agents,ai-agents,cli,mcp,nextjs,open-source
+vercel-labs/skills	44002	TypeScript	yes	847	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	
+yangshun/front-end-interview-handbook	43993	JavaScript	yes	11	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	css,css-questions,front-end,front-end-development,front-end-interview,front-end-system-design
+ashishps1/awesome-system-design-resources	43964	Java	yes	25	GPL-3.0	2026-12-05	exclude	auto: list, tutorial or non-code	awesome,backend,computer-science,distributed-systems,high-level-design,hld
+GyulyVGC/sniffnet	43947	Rust	yes	57	Apache-2.0	2026-12-15	code		app,application,cybersecurity,gui,iced,ip-geolocation
+lysine-dev/retrofit	43939	Java	yes	148	Apache-2.0	2026-12-16	code		android,java
+wshobson/agents	43873	Python	yes	13	MIT	2026-12-14	code		agent-skills,agentic-ai,ai-agents,anthropic,antigravity,claude
+storytold/artcraft	43872	Rust	yes	931	Apache-2.0	2026-12-17	code		3d-graphics,ai,aivideo,filmmaking,imagegeneration
+volcengine/OpenViking	43793	Python	yes	1946	AGPL-3.0	2026-12-17	code		agent-context,agent-memory,agent-plugins,agentic-rag,context-database,dsh-plugin
+hmjz100/LinkSwift	43687	JavaScript	yes	53	AGPL-3.0	2026-12-10	code		123pan,aliyun-drive,aliyunpan,aria2,baidu,baidu-netdisk
+Light-City/CPlusPlusThings	43654	C++	yes	10	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	concurrency,cplusplus,cpp,cpp-tutorial,cpp11,cpp14
+XTLS/Xray-core	43537	Go	yes	99	MPL-2.0	2026-12-16	code		anticensorship,dns,network,proxy,reality,shadowsocks
+agno-agi/agno	43536	Python	yes	2119	Apache-2.0	2026-12-17	code		agents,ai,ai-agents,developer-tools,python
+Donchitos/Claude-Code-Game-Studios	43490	Shell	yes	103	MIT	2026-11-09	code		ai-agents,ai-assisted-development,anthropic,claude,claude-code,game-design
+ziglang/zig	43480	Zig	yes	2531	MIT	2026-12-09	code		compiler,language,zig
+deepspeedai/DeepSpeed	43448	Python	yes	1630	Apache-2.0	2026-12-17	code		billion-parameters,compression,data-parallelism,deep-learning,gpu,inference
+lightpanda-io/browser	43431	Zig	yes	105	AGPL-3.0	2026-12-17	code		browser,browser-automation,cdp,headless,lightpanda,playwright
+saadeghi/daisyui	43212	JavaScript	yes	84	MIT	2026-12-10	code		component,component-library,components,css,css-components,css-framework
+tinyhumansai/openhuman	43211	Rust	yes	319	GPL-3.0	2026-12-15	code		agent-orchestration,ai-agents,ai-assistant,desktop,llm,local-first
+lfnovo/open-notebook	42965	TypeScript	yes	151	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	assistant,learning,note-taking,notebook,notes-app,self-learning
+cjpais/Handy	42943	Rust	yes	197	MIT	2026-12-09	code		accessibility,cross-platform,speech-to-text,tauri-v2
+FuelLabs/fuels-rs	42886	Rust	yes	78	Apache-2.0	2026-12-16	code		
+mingrammer/diagrams	42862	Python	yes	408	MIT	2026-12-09	code		architecture,diagram,diagram-as-code,graphviz
+FuelLabs/fuels-ts	42851	TypeScript	yes	82	Apache-2.0	2026-12-17	code		fuel,typescript
+chatboxai/chatbox	42793	TypeScript	yes	1428	GPL-3.0	2026-12-11	code		assistant,chatbot,chatgpt,claude,claude-code,copilot
+fastlane/fastlane	42662	Ruby	yes	553	MIT	2026-12-14	code		android,apps,automation,deployment,fastlane,hacktoberfest
+patchy631/ai-engineering-hub	42443	Jupyter Notebook	yes	147	MIT	2026-11-01	code		agents,ai,llms,machine-learning,mcp,rag
+Alamofire/Alamofire	42392	Swift	yes	44	MIT	2026-12-06	code		alamofire,carthage,certificate-pinning,cocoapods,httpurlresponse,networking
+ShareX/ShareX	42351	C#	yes	543	GPL-3.0	2026-12-12	code		avalonia,capture,color-picker,csharp,dropbox,file-sharing
+psf/black	42317	Python	yes	311	MIT	2026-12-14	code		autopep8,code,codeformatter,formatter,gofmt,hacktoberfest
+tabler/tabler	42267	TypeScript	yes	61	MIT	2026-12-17	code		admin-dashboard,adminpanel,boilerplate-template,bootstrap,bootstrap4-theme,bootstrap5
+frappe/erpnext	42238	Python	yes	1722	GPL-3.0	2026-12-17	code		accounting,asset-management,crm,distribution,erp,erpnext
+github/awesome-copilot	42206	JavaScript	yes	82	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	agent-skills,agents,ai,awesome,custom-agents,github-copilot
+facebookresearch/faiss	42128	C++	yes	416	MIT	2026-12-17	code		
+soxoj/maigret	42022	Python	yes	74	MIT	2026-12-17	code		cli,cybersecurity,identification,information-gathering,infosec,investigation
+anthropics/financial-services	41933	Python	yes	242	Apache-2.0	2026-11-30	code		
+chubin/cheat.sh	41921	Python	yes	155	MIT	2026-12-14	exclude	auto: list, tutorial or non-code	cheatsheet,cli,command-line,curl,documentation,examples
+nolimits4web/swiper	41919	TypeScript	yes	248	MIT	2026-12-02	code		carousel,gallery,mobile,slider,swipe,swiper
+php/php-src	41913	C	yes	2523	BSD-3-Clause	2026-12-17	code		
+hexojs/hexo	41790	TypeScript	yes	87	MIT	2026-12-15	code		hacktoberfest,hexo,javascript,nodejs,static-site-generator,typescript
+dcloudio/uni-app	41703	JavaScript	yes	731	Apache-2.0	2026-12-17	code		android,cross-platform,crossplatform,hbuilderx,ios,javascript
+h4ckf0r0day/obscura	41660	Rust	yes	398	Apache-2.0	2026-12-17	code		antidetect,antidetect-browser,browser,browser-automation,cdp,headless
+apache/dubbo	41564	Java	yes	1124	Apache-2.0	2026-12-17	code		distributed-systems,dubbo,framework,grpc,http,java
+CorentinTh/it-tools	41513	Vue	yes	881	GPL-3.0	2026-12-15	code		converter,developer-productivity,developer-tools,frontend,javascript,productivity
+TeamNewPipe/NewPipe	41463	Java	yes	1444	GPL-3.0	2026-12-17	code		4k,android,bandcamp,download-videos,newpipe,peertube
+AlexsJones/llmfit	41428	Rust	yes	79	MIT	2026-12-17	code		gguf,llm,localai,mlx,skill,unsloth
+hpcaitech/ColossalAI	41425	Python	yes	385	Apache-2.0	2026-12-17	code		ai,big-model,data-parallelism,deep-learning,distributed-computing,foundation-models
+ToolJet/ToolJet	41392	HTML	yes	998	AGPL-3.0	2026-12-17	code		ai-app-builder,docker,internal-applications,internal-project,internal-tool,internal-tools
+appsmithorg/appsmith	41387	TypeScript	yes	4496	Apache-2.0	2026-12-17	code		admin-dashboard,admin-panels,app-builder,automation,crud,custom-internal
+Yeachan-Heo/oh-my-claudecode	41385	TypeScript	yes	66	MIT	2026-12-17	code		agentic-coding,ai-agents,automation,claude,claude-code,multi-agent-systems
+ashishpatel26/500-AI-Agents-Projects	41368	Python	yes	38	MIT	2026-11-24	code		ai-agents,genai
+VectifyAI/PageIndex	41361	Python	yes	201	MIT	2026-12-17	code		agentic-ai,agents,ai,ai-agents,context-engineering,information-retrieval
+can1357/oh-my-pi	41310	TypeScript	yes	1895	MIT	2026-12-17	code		ai-agent,ai-coding-agent,anthropic,bun,claude,cli
+datalab-to/marker	41289	Python	yes	105	Apache-2.0	2026-12-17	code		deep-learning,document-conversion,document-parsing,docx,epub,llm
+nushell/nushell	41288	Rust	yes	699	MIT	2026-12-17	code		nushell,rust,shell
+codewhale-hq/Codewhale	41270	Rust	yes	64	MIT	2026-12-17	code		agent-client-protocol,agent-orchestration,ai-agent,ai-coding,cli,coding-agent
+JCodesMore/ai-website-cloner-template	41236	TypeScript	yes	10	MIT	2026-12-17	code		ai,ai-agents,ai-tools,automation,boilerplate,claude
+HKUDS/LightRAG	41217	Python	yes	250	MIT	2026-12-17	code		docling,genai,gpt,graphrag,knowledge-graph,large-language-models
+maboloshi/github-chinese	41200	JavaScript	yes	77	GPL-3.0	2026-12-16	code		github,greasyfork,macaque,tampermonkey,userscript,violentmonkey
+schollz/croc	41193	Go	yes	2	MIT	2026-12-16	code		data-transfer,file-sharing,golang,pake,peer-to-peer,tcp
+microsoft/playwright-mcp	41161	TypeScript	yes	4	Apache-2.0	2026-12-15	code		mcp,playwright
+nwjs/nw.js	41138	JavaScript	yes	922	MIT	2026-12-17	code		desktop,javascript,node-webkit,nodejs,nwjs,web-application-framework
+ajeetdsouza/zoxide	41086	Rust	yes	171	MIT	2026-12-03	code		autojump,bash,cli,command-line,command-line-tool,elvish
+phaserjs/phaser	41085	JavaScript	yes	19	MIT	2026-12-10	code		canvas,discord-activities,facebook-instant-games,game-development,game-frameworks,gamedev
+YunaiV/ruoyi-vue-pro	41039	Java	yes	11	MIT	2026-12-13	code		flowable,mybatis-plus,mysql,redis,redisson,spring-security
+hyprwm/Hyprland	41000	C++	yes	201	BSD-3-Clause	2026-12-16	code		compositor,cpp26,wayland,wayland-compositor
+tailscale/tailscale	40994	Go	yes	4828	BSD-3-Clause	2026-12-17	code		2fa,oauth,sso,tailscale,vpn,wireguard
+styled-components/styled-components	40992	TypeScript	yes	13	MIT	2026-12-12	code		css,css-in-js,react,reactnative,rsc,styled-components
+trpc/trpc	40970	TypeScript	yes	113	MIT	2026-12-17	code		api,next,nextjs,prisma,react,typescript
+umami-software/umami	40868	TypeScript	yes	157	MIT	2026-12-17	code		analytics,audience-segmentation,charts,cohort-analysis,google-analytics,product-analytics
+gofiber/fiber	40859	Go	yes	21	MIT	2026-12-17	code		express,expressjs,fast,fiber,flexible,framework
+pingcap/tidb	40843	Go	yes	8328	Apache-2.0	2026-12-17	code		agent,agent-context,agent-memory,agentic,ai,cloud-native
+chakra-ui/chakra-ui	40806	TypeScript	yes	12	MIT	2026-12-17	code		a11y,accessible,ark-ui,chakra-ui,component,css-in-js
+pola-rs/polars	40797	Rust	yes	3011	MIT	2026-12-17	code		arrow,dataframe,dataframe-library,dataframes,out-of-core,polars
+halo-dev/halo	40715	Java	yes	86	GPL-3.0	2026-12-17	code		blog,blog-engine,cms,content-management-system,halo,halocms
+aquasecurity/trivy	40688	Go	yes	383	Apache-2.0	2026-12-17	code		containers,devsecops,docker,go,golang,hacktoberfest
+alchaincyf/nuwa-skill	40647	Python	yes	8	MIT	2026-12-10	exclude	auto: list, tutorial or non-code	agent-skills,ai-agents,claude-code,claude-code-skills,claude-skills,codex
+searxng/searxng	40599	Python	yes	218	AGPL-3.0	2026-12-16	code		bing,brave,degoogle,duckduckgo,google,metasearch
+drawdb-io/drawdb	40520	JavaScript	yes	264	AGPL-3.0	2026-12-12	code		database,database-design,database-diagram,database-schema,dbml,diagram-editor
+virgiliojr94/book-to-skill	40500	Python	yes	34	MIT	2026-12-13	exclude	auto: list, tutorial or non-code	agent-skills,ai-agents,book-to-skill,context-engineering,document-processing,edtech
+koalaman/shellcheck	40475	Haskell	yes	1068	GPL-3.0	2026-12-09	code		bash,developer-tools,haskell,linter,shell,static-analysis
+vadimdemedes/ink	40401	TypeScript	yes	34	MIT	2026-11-24	code		cli,command-line,flexbox,interactive,javascript,react
+Kong/insomnia	40223	TypeScript	yes	933	Apache-2.0	2026-12-17	code		api,api-client,api-design,curl,electron-app,graphql
+deepseek-ai/awesome-deepseek-integration	40209		yes	243	CC0-1.0	2026-11-13	exclude	auto: list, tutorial or non-code	awesome,deepseek
+HKUDS/Vibe-Trading	40180	Python	yes	32	MIT	2026-12-17	code		ai-agent,algorithmic-trading,backtesting,fintech,llm,mcp
+DioxusLabs/dioxus	40175	Rust	yes	1014	Apache-2.0	2026-12-16	code		android,css,desktop,html,ios,native
+go-gorm/gorm	40030	Go	yes	583	MIT	2026-12-09	code		go,golang,gorm,orm,web
+sgl-project/sglang	39939	Python	yes	9069	Apache-2.0	2026-12-17	code		attention,blackwell,cuda,deepseek,diffusion,glm
+mindsdb/mindshub	39914	Makefile	yes	6	MIT	2026-11-25	code		agents,ai,anton,artificial-inteligence,claude,claude-cowork
+google/googletest	39887	C++	yes	586	BSD-3-Clause	2026-12-16	code		
+spacedriveapp/spacedrive	39850	Rust	yes	77	Apache-2.0	2026-12-14	code		cross-platform,distributed-systems,encryption,file-manager,open-source,rust
+google-research/google-research	39800	Jupyter Notebook	yes	2034	Apache-2.0	2026-12-16	code		ai,machine-learning,research
+freeCodeCamp/devdocs	39726	Ruby	yes	185	MPL-2.0	2026-12-16	code		api-documentation,app,devdocs,developer-tools,docs,documentation
+google/langextract	39725	Python	yes	183	Apache-2.0	2026-12-16	code		gemini,gemini-ai,gemini-api,gemini-flash,gemini-pro,information-extration
+huiyadanli/RevokeMsgPatcher	39701	C#	yes	62	GPL-3.0	2026-11-17	code		hex-editor,patch,pc,qq,revoke,revokemsg
+The-Vibe-Company/quivr	39701	Go	yes	27	MIT	2026-12-14	code		ai,api,chatbot,chatgpt,database,docker
+google/leveldb	39629	C++	yes	451	BSD-3-Clause	2026-11-12	code		
+ahujasid/mcp-for-blender	39612	Python	yes	75	GPL-3.0	2026-12-16	code		3d-modeling,ai,blender,blender-addon,blender-mcp,claude
+stanfordnlp/dspy	39562	Python	yes	943	MIT	2026-12-17	code		
+TriliumNext/Trilium	39527	TypeScript	yes	635	AGPL-3.0	2026-12-17	code		electron,electron-app,knowledge-base,knowledge-graph,knowledge-management,knowledge-management-graph
+RSSNext/Folo	39511	TypeScript	yes	116	AGPL-3.0	2026-12-15	code		ai,reader,rss,rss-reader,rsshub
+xyflow/xyflow	39426	TypeScript	yes	103	MIT	2026-12-17	code		flowchart,graph,javascript,node-based-ui,react,react-flow
+AdguardTeam/AdGuardHome	39360	TypeScript	yes	1219	GPL-3.0	2026-12-16	code		adblock,adguard,dns,dns-over-https,dns-over-quic,dns-over-tls
+ueberdosis/tiptap	39325	TypeScript	yes	922	MIT	2026-12-17	code		editor,javascript,js,prosemirror,react,renderless-components
+CopilotKit/CopilotKit	39311	TypeScript	yes	454	MIT	2026-12-16	code		agent,agent-native,agentic-ai,agents,ai,ai-agent
+docker/compose	39300	Go	yes	79	Apache-2.0	2026-12-17	code		docker,docker-compose,go,golang,orchestration
+lapce/lapce	39226	Rust	yes	911	Apache-2.0	2026-12-17	code		code-editor,developer-tools,rust,text-editor,vim
+Anil-matcha/Open-Generative-AI	39213	JavaScript	yes	34	MIT	2026-12-15	code		ai-image-generation,ai-video-generation,fal-ai-alternative,generative-ai,image-to-video,invideo-alternative
+harness/harness	39120	Go	yes	139	Apache-2.0	2026-12-16	code		build-automation,build-pipelines,ci,ci-cd,code-repository,continuous-delivery
+elementalsouls/Claude-BugHunter	39120	Python	yes	13	MIT	2026-12-17	code		ai-security,anthropic,application-security,bug-bounty,bugbounty,bugcrowd
+PDFMathTranslate/PDFMathTranslate	39107	Python	yes	176	AGPL-3.0	2026-12-17	code		chinese,document,edit,english,japanese,korean
+vorssaint/vorssaint-utils	39063	Swift	yes	2179	GPL-3.0	2026-12-17	code		alt-tab,app-uninstaller,appkit,finder,free,keep-awake
+preactjs/preact	39052	JavaScript	yes	47	MIT	2026-12-16	code		components,dom,jsx,preact,react,vdom
+ant-design/ant-design-pro	39033	TypeScript	yes	69	MIT	2026-12-17	code		admin,ant-design,antd,antv,boilerplate,dashboard
+portainer/portainer	39009	TypeScript	yes	788	Zlib	2026-12-17	code		docker,docker-compose,docker-container,docker-deployment,docker-image,docker-swarm
+servo/servo	38953	Rust	yes	3201	MPL-2.0	2026-12-17	code		browser,rust,servo,web,webbrowser,webengine
+pbatard/rufus	38720	C	yes	11	GPL-3.0	2026-12-17	code		bios,boot,bootable-drives,freedos,gpt,grub
+glanceapp/glance	38699	Go	yes	329	AGPL-3.0	2026-12-12	code		aggregator,dashboard,docker,feed-reader,go,homelab
+blakeblackshear/frigate	38696	Python	yes	95	MIT	2026-12-16	code		ai,camera,google-coral,home-assistant,home-automation,homeautomation
+musistudio/claude-code-router	38620	TypeScript	yes	1182	MIT	2026-11-21	code		
+istio/istio	38601	Go	yes	471	Apache-2.0	2026-12-17	code		api-management,circuit-breaker,consul,enforce-policies,envoy,fault-injection
+dotnet/aspnetcore	38586	C#	yes	4671	MIT	2026-12-17	code		aspnetcore,dotnet,hacktoberfest,help-wanted
+firecracker-microvm/firecracker	38576	Rust	yes	188	Apache-2.0	2026-12-17	code		containers,minimalist,open-source,oversubscription,rust,sandbox
+ItzCrazyKns/Vane	38563	TypeScript	yes	403	MIT	2026-12-01	code		ai-agents,ai-search-engine,answering-engine,artificial-intelligence,llm,machine-learning
+webadderallorg/Recordly	38514	TypeScript	yes	313	AGPL-3.0	2026-12-17	code		electron,free,linux,macos,open-source,screen-recorder
+agentscope-ai/QwenPaw	38469	Python	yes	1302	Apache-2.0	2026-12-16	code		agent,agent-harness,agentscope,ai-agent,ai-agents,chatbot
+microsoft/Data-Science-For-Beginners	38423	Jupyter Notebook	yes	1	MIT	2026-12-17	code		data-analysis,data-science,data-visualization,microsoft-for-beginners,pandas,python
+keycloak/keycloak	38417	Java	yes	3811	Apache-2.0	2026-12-17	code		keycloak,oidc,saml
+anthropics/knowledge-work-plugins	38356	Python	yes	201	Apache-2.0	2026-12-16	code		
+vlang/v	38275	V	yes	357	MIT	2026-12-17	code		compiler,language,programming-language,v
+google-ai-edge/mediapipe	38205	C++	yes	227	Apache-2.0	2026-12-17	code		android,audio-processing,c-plus-plus,calculator,computer-vision,deep-learning
+VoltAgent/claude-code-skills	38176		yes	55	MIT	2026-12-15	exclude	auto: list, tutorial or non-code	agent-skills,ai-agents,awesome-list,claude-code,claude-code-skills,claude-skills
+block/buzz	38145	Rust	yes	2425	Apache-2.0	2026-12-17	code		
+restic/restic	37934	Go	yes	673	BSD-2-Clause	2026-12-08	code		backup,dedupe,deduplication,go,restic,secure-by-default
+Textualize/textual	37923	Python	yes	429	MIT	2026-12-14	code		cli,framework,python,rich,terminal,tui
+nextcloud/server	37882	PHP	yes	2836	AGPL-3.0	2026-12-17	code		cloud,collaboration,decentralized,design,distributed,enterprise
+anywhere-labs/dsh-desktop	37876	TypeScript	yes	408	MIT	2026-12-17	code		cordis,cordis-plugin,deepseek,deepseek-harness,desktop,dsh
+IceWhaleTech/CasaOS	37875	Go	yes	855	Apache-2.0	2026-11-17	code		casaos,docker,golang,home-automation,home-cloud,home-server
+agentscope-ai/agentscope	37677	Python	yes	904	Apache-2.0	2026-12-17	code		agent,chatbot,large-language-models,llm,llm-agent,mcp
+1Panel-dev/1Panel	37670	Go	yes	273	GPL-3.0	2026-12-17	code		agent,deepseek-harness,docker,docker-ui,hermes,hermes-agent
+mukul975/Anthropic-Cybersecurity-Skills	37660	Python	yes	86	Apache-2.0	2026-12-10	exclude	auto: list, tutorial or non-code	ai-agents,claude-code,cloud-security,cybersecurity,devsecops,ethical-hacking
+alibaba/arthas	37651	Java	yes	501	Apache-2.0	2026-12-14	code		agent,alibaba,arthas,classloader,diagnosis,java
+DayuanJiang/next-ai-draw-io	37610	TypeScript	yes	33	Apache-2.0	2026-12-17	code		ai,architecture-diagram,claude-code,deepseek-harness,diagram-generator,diagrams
+fastify/fastify	37524	JavaScript	yes	237	MIT	2026-12-17	code		fastify,fastify-core,hacktoberfest,nodejs,performance,speed
+jaywcjlove/linux-command	37422	Markdown	yes	79	MIT	2026-12-13	exclude	auto: list, tutorial or non-code	bash,chrome,chrome-extension,command-line,gh-pages,linux
+veggiemonk/awesome-docker	37390		yes	119	Apache-2.0	2026-12-16	exclude	auto: list, tutorial or non-code	awesome,awesome-list,container,docker,docker-api,docker-container
+utmapp/UTM	37374	Swift	yes	1065	Apache-2.0	2026-11-18	code		apple,emulation,ios,jailbreak,macos,qemu
+wailsapp/wails	37371	Go	yes	453	MIT	2026-12-17	code		angular,desktop-application,go,golang,javascript,linux
+permissionlesstech/bitchat	37371	Swift	yes	336	Unlicense	2026-12-17	code		bluetooth,bluetooth-le,decentralized,e2e-encryption,ios,macos
+huggingface/pytorch-image-models	37360	Python	yes	29	Apache-2.0	2026-12-16	code		augmix,convnext,distributed-training,efficientnet,image-classification,imagenet
+rustfs/rustfs	37332	Rust	yes	107	Apache-2.0	2026-12-17	code		ai-native,ai-storage,amazon-s3,bigdata,cloud-native,filesystem
+eugenp/tutorials	37295	Java	yes	15	MIT	2026-12-14	exclude	auto: list, tutorial or non-code	
+yuliskov/SmartTube	37293	Java	yes	892	MIT	2026-12-16	code		android,android-tv,android-tv-box,java,kotlin,retrofit2
+pnpm/pnpm	37277	Rust	yes	26	MIT	2026-12-17	code		dependency-manager,install,javascript,modules,node,nodejs
+KnifeLemon/Filee	37201	C#	yes	149	MIT	2026-12-17	code		audio-converter,avalonia,batch-conversion,converter,csharp,document-converter
+jdx/mise	37133	Rust	yes	18	MIT	2026-12-17	code		
+microsoft/graphrag	37129	Python	yes	79	MIT	2026-12-14	code		gpt,gpt-4,gpt4,graphrag,llm,llms
+casey/just	37126	Rust	yes	170	CC0-1.0	2026-12-16	code		
+solidjs/solid	37116	TypeScript	yes	76	MIT	2026-12-17	code		declarative,fine-grained,javascript,jsx,performance,proxies
+SillyTavern/SillyTavern	36846	JavaScript	yes	598	AGPL-3.0	2026-12-17	code		ai,chat,llm
+motiondivision/motion	36828	TypeScript	yes	13	MIT	2026-12-15	code		animation,animation-js,motion,react,reactanimations,spring
+jax-ml/jax	36793	Python	yes	2714	Apache-2.0	2026-12-17	code		jax
+gchq/CyberChef	36771	JavaScript	yes	626	Apache-2.0	2026-12-16	code		compression,data-analysis,data-manipulation,encoding,encryption,hashing
+MetaCubeX/mihomo	36740	Python	yes	758	MIT	2026-12-16	code		honkai-star-rail,mihomo,python,star-rail-api
+freestylefly/awesome-gpt-image-2	36738	JavaScript	yes	14	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	agents,ai-image-generation,chatgpt,dsh-plugin,gpt-image-2,image-prompts
+typeorm/typeorm	36702	TypeScript	yes	816	MIT	2026-12-15	code		active-record,cockroachdb,data-mapper,database,hacktoberfest,javascript
+continuedev/continue	36692	TypeScript	yes	878	Apache-2.0	2026-12-09	code		agent,ai,cli,developer-tools,open-source
+zellij-org/zellij	36657	Rust	yes	2083	MIT	2026-12-17	code		multiplexer,terminal,workspace
+FreeCAD/FreeCAD	36655	C++	yes	4182	LGPL-2.1	2026-12-17	code		3d,3d-printing,architecture,bim,cad,cam
+huggingface/agents-course	36633	MDX	yes	215	Apache-2.0	2026-12-01	exclude	auto: list, tutorial or non-code	agentic-ai,agents,course,huggingface,langchain,llamaindex
+seaweedfs/seaweedfs	36633	Go	yes	711	Apache-2.0	2026-12-17	code		blob-storage,cloud-drive,distributed-file-system,distributed-storage,erasure-coding,fuse
+drizzle-team/drizzle-orm	36561	TypeScript	yes	2101	Apache-2.0	2026-12-16	code		bunjs,mysql,nodejs,orm,postgres,postgresql
+hankcs/HanLP	36555	Python	yes	11	Apache-2.0	2026-12-12	code		dependency-parser,hanlp,named-entity-recognition,natural-language-processing,nlp,pos-tagging
+meta/astryx	36534	TypeScript	yes	941	MIT	2026-12-17	code		
+dgtlmoon/changedetection.io	36486	Python	yes	401	Apache-2.0	2026-12-17	code		back-in-stock,change-alert,change-detection,change-monitoring,monitoring,notifications
+google-research/timesfm	36462	Python	yes	261	Apache-2.0	2026-11-13	code		
+geekan/HowToLiveLonger	36413	HTML	yes	45	Unlicense	2026-10-22	code		github-pages,health,livelonger,longevity,multilingual,programmer
+NandhaKishorM/laya	36403	Python	yes	124	Apache-2.0	2026-12-14	code		calibration,classification,decision-model,huggingface,jev,modernbert
+vxcontrol/pentagi	36401	Go	yes	98	MIT	2026-12-08	code		ai-agents,ai-security-tool,anthropic,autonomous-agents,golang,gpt
+trycua/cua	36179	Rust	yes	1729	MIT	2026-12-17	code		agent,ai-agent,apple,computer-use,computer-use-agent,containerization
+carbon-app/carbon	36162	JavaScript	yes	82	MIT	2026-12-06	exclude	auto: list, tutorial or non-code	beautiful,carbon,education,github-gist,javascript,presentation
+binwiederhier/ntfy	36150	Go	yes	436	Apache-2.0	2026-12-16	code		curl,notifications,ntfy,ntfysh,pubsub,push-notifications
+kovidgoyal/kitty	36120	Python	yes	10	GPL-3.0	2026-12-17	code		c,go,golang,golang-application,kitty,kitty-terminal
+AgriciDaniel/claude-seo	36095	Python	yes	49	MIT	2026-12-16	code		ai,ai-seo,claude-code,claude-code-skill,marketing-automation,open-source
+qdrant/qdrant	36070	Rust	yes	957	Apache-2.0	2026-12-17	code		ai-search,ai-search-engine,embeddings-similarity,hnsw,hybrid-search,image-search
+lerna/lerna	36026	TypeScript	yes	322	MIT	2026-12-15	code		lerna,monorepo,npm,package,publishing
+raysan5/raylib	36013	C	yes	7	Zlib	2026-12-17	code		android,c,embedded,esp32,game-development,game-engine
+CloakHQ/CloakBrowser	35947	Python	yes	184	MIT	2026-12-15	code		ai-agents,anti-detect,antidetect-browser,bot-detection,browser-automation,captcha-bypass
+lissy93/web-check	35838	TypeScript	yes	2	MIT	2026-12-13	code		osint,privacy,security,security-tools,sysadmin
+junegunn/vim-plug	35792	Vim Script	yes	92	MIT	2026-11-07	code		vim
+aristocratos/btop	35763	C++	yes	642	Apache-2.0	2026-12-16	code		
+koajs/koa	35667	JavaScript	yes	41	MIT	2026-12-17	code		koa
+ocrmypdf/OCRmyPDF	35575	Python	yes	91	MPL-2.0	2026-12-06	code		image-processing,ocr,pdf,python,tesseract
+geekcomputers/Python	35552	Python	yes	516	MIT	2026-11-30	code		
+laravel/framework	35425	PHP	no	111	MIT	2026-12-16	code		framework,laravel,php
+github/github-mcp-server	35341	Go	yes	521	MIT	2026-12-17	code		github,mcp,mcp-server
+alvarotrigo/fullPage.js	35334	JavaScript	yes	136	GPL-3.0	2026-12-04	code		fullpage,fullscreen,javascript,jquery,mousewheel,onepage
+sahat/hackathon-starter	35262	JavaScript	yes	1	MIT	2026-12-17	code		boilerplate,hackathon,hacktoberfest,nodejs,oauth2,starter-kit
+derailed/k9s	35251	Go	yes	155	Apache-2.0	2026-12-12	code		go,golang,k8s,k8s-cluster,k9s,kubernetes
+hiddify/hiddify-app	35147	Dart	yes	45	GPL-3.0	2026-12-17	code		clash,clashmeta,ech,hysteria,hysteria2,proxy
+huggingface/diffusers	35120	Python	yes	1776	Apache-2.0	2026-12-17	code		deep-learning,diffusion,flux,image-generation,image2image,image2video
+davila7/claude-code-templates	35085	Python	yes	822	MIT	2026-12-17	code		agent-skills,ai-agents,anthropic,anthropic-claude,claude,claude-code
+netty/netty	35075	Java	yes	778	Apache-2.0	2026-12-17	code		
+backstage/backstage	35074	TypeScript	yes	755	Apache-2.0	2026-12-17	code		backstage,cncf,developer-experience,developer-portal,dx,hacktoberfest
+NginxProxyManager/nginx-proxy-manager	35060	JavaScript	yes	832	MIT	2026-12-14	code		nginx,nginx-proxy
+facebookresearch/detectron2	35034	Python	yes	608	Apache-2.0	2026-12-08	code		
+OpenBMB/ChatDev	34984	Python	yes	134	Apache-2.0	2026-11-06	code		
+TheAlgorithms/C-Plus-Plus	34978	C++	yes	51	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	algorithm,algorithm-competitions,algorithms-implemented,artificial-intelligence-algorithms,computer-science,cpp
+balena-io/etcher	34920	TypeScript	yes	718	Apache-2.0	2026-12-14	code		cross-platform,etcher,sd-cards,usb-drives
+iOfficeAI/AionUi	34901	TypeScript	yes	919	Apache-2.0	2026-11-05	code		acp,agent-team,ai,ai-agent,chat,chatbot
+qishibo/AnotherRedisDesktopManager	34878	JavaScript	yes	166	MIT	2026-12-11	code		redis,redis-client,redis-cluster,redis-desktop-manager,redis-gui
+v2fly/v2ray-core	34867	Go	yes	46	MIT	2026-12-16	code		anticensorship,hacktoberfest,network,proxy,shadowsocks,socks5
+xai-org/x-algorithm	34830	Rust	yes	190	Apache-2.0	2026-12-16	code		
+Fincept-Corporation/FinceptTerminal	34825	C++	yes	11	AGPL-3.0	2026-12-17	code		agent,agents,ai-agents,algorithmic-trading,bloomberg-terminal,finance
+78/xiaozhi-esp32	34746	C++	yes	746	MIT	2026-12-15	code		chatbot,esp32,mcp
+k3s-io/k3s	34737	Go	yes	107	Apache-2.0	2026-12-16	code		k8s,kubernetes
+SeleniumHQ/selenium	34663	Java	yes	192	Apache-2.0	2026-12-17	code		dotnet,java,javascript,python,ruby,rust
+microsoft/WSL	34645	C++	yes	987	MIT	2026-12-17	code		
+valinet/ExplorerPatcher	34582	C	yes	401	GPL-2.0	2026-11-20	code		
+VSCodium/vscodium	34543	Shell	yes	149	MIT	2026-12-17	code		editor,floss,ide,open-source-licensing,vscode
+nginx/nginx	34515	C	yes	556	BSD-2-Clause	2026-12-15	code		content-cache,http,http2,http3,https,load-balancer
+shadps4-emu/shadPS4	34512	C++	yes	351	GPL-2.0	2026-12-16	code		cpp,cpp23,emulation,emulator,imgui,linux
+apache/kafka	34494	Java	no	790	Apache-2.0	2026-12-17	code		java,kafka,scala,streaming
+garrytan/gbrain	34469	TypeScript	yes	685	MIT	2026-12-17	code		
+pmndrs/react-three-fiber	34467	TypeScript	yes	25	MIT	2026-12-08	code		3d,animation,fiber,react,renderer,threejs
+zxing/zxing	34407	Java	yes	0	Apache-2.0	2026-12-17	code		android,barcode,barcode-scanner,datamatrix,java,qr-code
+pcottle/learnGitBranching	34329	JavaScript	yes	56	MIT	2026-12-16	code		
+python-poetry/poetry	34303	Python	yes	707	MIT	2026-12-14	code		dependency-manager,package-manager,packaging,poetry,python
+pear-devs/pear-desktop	34256	TypeScript	yes	825	MIT	2026-12-17	code		desktop-app,electron,linux,mac,macosx,music
+tinygrad/tinygrad	34253	Python	no	194	MIT	2026-12-17	code		
+swc-project/swc	34227	Rust	yes	375	Apache-2.0	2026-12-17	code		babel,compiler,ecmascript,ecmascript-parser,javascript,parser
+explosion/spaCy	34152	Python	yes	290	MIT	2026-12-09	code		ai,artificial-intelligence,cython,data-science,deep-learning,entity-linking
+iOfficeAI/OfficeCLI	34112	C#	yes	151	Apache-2.0	2026-12-14	code		agent,ai,claude-code,cli,codex,docx
+gethomepage/homepage	34101	JavaScript	yes	2	GPL-3.0	2026-12-17	code		docker,homepage,nextjs,node,react,self-hosted
+SerenityOS/serenity	34092	C++	yes	760	BSD-2-Clause	2026-12-15	code		browser,c-plus-plus,desktop-environment,kernel,operating-system,os
+qier222/YesPlayMusic	34067	Dart	yes	52	GPL-3.0	2026-12-15	code		desktop-app,emby,flutter,javascript,jellyfin,linux
+topoteretes/cognee	34051	Python	yes	602	Apache-2.0	2026-12-17	code		agent-memory,agent-skills,ai,ai-agents,ai-memory,cognitive-architecture
+tokio-rs/tokio	34026	Rust	yes	489	MIT	2026-12-13	code		asynchronous,networking,rust
+Yeachan-Heo/oh-my-codex	33957	TypeScript	yes	7	MIT	2026-12-17	code		
+vbenjs/vue-vben-admin	33948	TypeScript	yes	30	MIT	2026-12-16	code		admin-template,ant-design,element-plus,monorepo,naive-ui,shadcn-ui
+telegramdesktop/tdesktop	33916	C++	yes	870	GPL-3.0	2026-12-16	code		messenger,multi-platform,telegram,telegram-desktop,telegram-solution
+projectdiscovery/nuclei	33850	Go	yes	240	MIT	2026-12-17	code		attack-surface,cve-scanner,dast,hacktoberfest,nuclei-engine,security
+zeroclaw-labs/zeroclaw	33811	Rust	yes	1368	Apache-2.0	2026-12-17	code		agent,agentic,ai,ai-assistant,hermes-agent,infra
+lutzroeder/netron	33800	JavaScript	yes	20	MIT	2026-12-16	code		ai,coreml,deep-learning,deeplearning,keras,machine-learning
+BigPizzaV3/CodexPlusPlus	33765	Rust	yes	36	AGPL-3.0	2026-12-16	code		
+t8y2/dbx	33752	Rust	yes	2293	Apache-2.0	2026-12-17	code		ai,cli,clickhouse,database,database-client,database-management
+google/comprehensive-rust	33747	Rust	yes	183	Apache-2.0	2026-12-08	exclude	auto: list, tutorial or non-code	android,classroom,course,google,guide,rust
+k1tbyte/Wand-Enhancer	33729	C#	yes	15	Apache-2.0	2026-12-04	code		csharp,wand,wand-enhancer,wand-pro,wemod,wpf
+baidu/Unlimited-OCR	33689	Python	yes	102	MIT	2026-12-16	code		
+getzep/graphiti	33633	Python	yes	590	Apache-2.0	2026-12-16	code		agents,graph,llms,rag
+alibaba/nacos	33582	Java	yes	214	Apache-2.0	2026-12-16	code		a2a-registry,agent,ai-registry,configuration-management,distributed-configuration,dubbo
+jackwener/OpenCLI	33570	JavaScript	yes	182	Apache-2.0	2026-12-16	code		agent-browser,ai-agent,ai-agents,ai-tools,automation,browser-automation
+Zackriya-Solutions/meetily	33545	Rust	yes	446	MIT	2026-12-17	code		ai,ai-meeting-assistant,llm,local-ai,mac,meeting-minutes
+podman-container-tools/podman	33536	Go	yes	991	Apache-2.0	2026-12-17	code		containers,docker,kubernetes,linux,oci
+decolua/9router	33506	JavaScript	yes	3063	MIT	2026-12-15	code		ai-agents,ai-gateway,anthropic,chatgpt,claude,claude-code
+remix-run/remix	33495	TypeScript	yes	110	MIT	2026-12-17	code		remix,web,web-application,web-development
+zeromicro/go-zero	33477	Go	yes	264	MIT	2026-12-17	code		ai-native,ai-native-development,cloud-native,code-generation,framework,gateway
+honojs/hono	33416	TypeScript	yes	406	MIT	2026-12-16	code		aws-lambda,bun,cloudflare,cloudflare-workers,deno,npm
+binarywang/WxJava	33241	Java	yes	7	Apache-2.0	2026-12-17	code		cp,hacktoberfest,java,miniapp,miniprogram,mp
+tirth8205/code-review-graph	33193	Python	yes	61	MIT	2026-12-17	code		ai-coding,claude,claude-code,code-review,graphrag,incremental
+dandavison/delta	33074	Rust	yes	509	MIT	2026-12-17	code		color-themes,delta,diff,git,git-delta,pager
+immutable-js/immutable-js	33016	TypeScript	yes	167	MIT	2026-12-13	code		
+atuinsh/atuin	33001	Rust	yes	405	MIT	2026-12-17	code		ai-agents,bash,claude-code,codex,fish,history
+datawhalechina/self-llm	32997	Jupyter Notebook	yes	172	Apache-2.0	2026-11-17	code		chatglm,chatglm3,gemma-2b-it,glm-4,internlm2,llama3
+floating-ui/floating-ui	32975	TypeScript	yes	108	MIT	2026-11-12	code		dropdown,hacktoberfest,popover,popovers,position,positioning
+lovell/sharp	32928	JavaScript	yes	124	Apache-2.0	2026-12-17	code		avif,crop,exif,icc,image,image-processing
+jj-vcs/jj	32926	Rust	yes	1293	Apache-2.0	2026-12-17	code		
+labstack/echo	32924	Go	yes	78	MIT	2026-12-12	code		echo,go,http2,https,labstack-echo,letsencrypt
+emilk/egui	32880	Rust	yes	1293	Apache-2.0	2026-12-15	code		egui,game-development,gamedev,gui,imgui,rust
+yewstack/yew	32876	Rust	yes	113	Apache-2.0	2026-12-15	code		asmjs,concurrency,elm,emscripten,gui,jsx
+feder-cr/Jobs_Applier_AI_Agent	32870	Python	yes	2	MIT	2026-12-10	code		agentic-ai,ai-agent,ai-automation,aihawk,automation,autonomous-agents
+shadowsocks/ShadowsocksX-NG	32860	Swift	yes	3	GPL-3.0	2026-12-10	code		hysteria2,macos,proxy,proxy-client,shadowsocks,shadowsocksx-ng
+googleworkspace/cli	32810	Rust	yes	139	Apache-2.0	2026-12-15	code		agent-skills,ai-agent,automation,cli,discovery-api,gemini-cli-extension
+filamentphp/filament	32742	PHP	yes	23	MIT	2026-12-17	code		admin,alpine-js,builder,cms,filament,forms
+dream-num/univer	32671	TypeScript	yes	184	Apache-2.0	2026-12-17	code		board,collaboration,doc,docx,excel,offce365
+refined-github/refined-github	32647	TypeScript	yes	63	MIT	2026-12-16	code		browser-extension,chrome-extension,firefox-addon,github,github-extension,safari-extension
+milind-soni/OpenMausBot	32647	TypeScript	yes	1572	Apache-2.0	2026-12-17	code		ai-agents,claude-code,codex,computer-use,docker,electron
+deskflow/deskflow	32639	C++	yes	298	GPL-2.0	2026-12-16	code		keyboard,keyboard-emulation,mouse,mouse-emulation,network
+conductor-oss/conductor	32589	Java	yes	308	Apache-2.0	2026-12-17	code		agent-framework,agent-orchestration,agentic-workflow,distributed-systems,durable-execution,java
+floci-io/floci	32588	Java	yes	130	MIT	2026-12-17	code		aws,aws-emulation,devops,docker,ec2,ecs
+grafana/k6	32568	Go	yes	748	AGPL-3.0	2026-12-17	code		es6,go,golang,hacktoberfest,javascript,k6
+XIU2/TrackersListCollection	32558		no	2	GPL-3.0	2026-12-17	exclude	auto: list, tutorial or non-code	aria2,aria2-format-tracker,bittorrent,bittorrent-trackers,qbittorrent,torrent
+alchaincyf/huashu-design	32451	HTML	yes	2	MIT	2026-12-10	code		agent-skills,ai-design,animation,claude-code,claude-code-skills,claude-skills
+meta/rocksdb	32419	C++	yes	1981	GPL-2.0	2026-12-17	code		database,storage-engine
+openai/openai-python	32396	Python	yes	64	Apache-2.0	2026-12-17	code		openai,python
+nautechsystems/nautilus_trader	32392	Rust	yes	122	LGPL-3.0	2026-12-17	code		algorithmic-trading-engine,artificial-intelligence,crypto-trading,equity-trading,forex,futures-trading
+iced-rs/iced	32309	Rust	yes	559	MIT	2026-12-16	code		elm,graphics,gui,interface,renderer-agnostic,rust
+kubernetes/minikube	32308	Go	yes	712	Apache-2.0	2026-12-17	code		cluster,cncf,containers,go,kubernetes,minikube
+dokku/dokku	32275	Go	yes	35	MIT	2026-12-17	code		buildpack,containers,devops,docker,dokku,heroku
+supermemoryai/supermemory	32227	TypeScript	yes	85	MIT	2026-12-17	code		agent-memory,ai-memory,cloudflare-kv,cloudflare-pages,cloudflare-workers,drizzle-orm
+jumpserver/jumpserver	32151	Python	yes	43	GPL-3.0	2026-12-17	code		ai,bastion-host,codex,cyberark,django,jumpserver
+mantinedev/mantine	32123	TypeScript	yes	114	MIT	2026-12-15	code		dark-mode,dark-theme,hooks,react,typescript,uikit
+hasura/graphql-engine	32121	TypeScript	yes	2366	Apache-2.0	2026-12-17	code		access-control,api,automatic-api,bigquery,graphql,graphql-api
+tobi/qmd	32107	TypeScript	yes	323	MIT	2026-12-05	code		
+langchain-ai/deepagents	32068	Python	yes	255	MIT	2026-12-17	code		ai,deepagents,harness,harness-engineering,langchain,langgraph
+alpinejs/alpine	32065	HTML	yes	57	MIT	2026-12-17	code		
+codex-team/editor.js	32022	TypeScript	yes	725	Apache-2.0	2026-12-15	code		codex-editor,editor,javascript,json,redactor,typescript
+AvaloniaUI/Avalonia	31952	C#	yes	2041	MIT	2026-12-17	code		android,app-framework,avalonia,avaloniaui,browser,c-sharp
+flameshot-org/flameshot	31922	C++	yes	773	GPL-3.0	2026-12-16	code		capture,cross-platform,free-software,gnu-linux,gui,hacktoberfest
+gitleaks/gitleaks	31896	Go	yes	604	MIT	2026-12-09	code		ai-powered,ci-cd,cicd,cli,data-loss-prevention,devsecops
+influxdata/influxdb	31866	Rust	yes	2183	Apache-2.0	2026-12-16	code		database,go,influxdb,metrics,monitoring,react
+koreader/koreader	31858	Lua	yes	1416	AGPL-3.0	2026-12-17	code		cbz,djvu,djvu-reflow,ebook,ebook-reader,eink
+ianstormtaylor/slate	31763	TypeScript	yes	37	MIT	2026-12-16	code		browser,editor,framework,javascript,react,rich-text
+nvim-lua/kickstart.nvim	31747	Lua	yes	21	MIT	2026-11-29	code		
+ReactiveX/rxjs	31739	TypeScript	yes	208	Apache-2.0	2026-11-19	code		javascript,rxjs
+openssl/openssl	31739	C	yes	1760	Apache-2.0	2026-12-17	code		cryptography,decryption,encryption,openssl,ssl,tls
+wheresryan22/anatomy	31710	JavaScript	yes	76	MIT	2026-10-18	code		agent-skill,open-source,svg,vizualization
+JunkFood02/Seal	31709	Kotlin	yes	767	GPL-3.0	2026-11-25	code		android,f-droid,jetpack-compose,kotlin,material-design,youtube-dl
+docsifyjs/docsify	31626	JavaScript	yes	90	MIT	2026-12-17	code		doc,docs,docsify,documentation,documentation-tool,github-pages
+ComposioHQ/composio	31626	TypeScript	yes	161	MIT	2026-12-17	code		agentic-ai,agents,ai,ai-agents,aiagents,developer-tools
+StevenBlack/hosts	31610	Python	yes	178	MIT	2026-12-16	code		ad-blocker,anti-virus,curated-sources,gambling-filter,hosts,malware
+fabricjs/fabric.js	31586	TypeScript	yes	279	MIT	2026-12-17	code		
+Lightning-AI/pytorch-lightning	31524	Python	yes	1238	Apache-2.0	2026-12-14	code		ai,artificial-intelligence,data-science,deep-learning,machine-learning,python
+webtorrent/webtorrent	31496	JavaScript	yes	89	MIT	2026-12-16	code		bittorrent,browser,hacktoberfest,javascript,nodejs,p2p
+vercel/turborepo	31490	Rust	yes	22	MIT	2026-12-17	code		build-system,build-tool,javascript,monorepo,typescript
+symfony/symfony	31470	PHP	yes	399	MIT	2026-12-16	code		bundle,framework,hacktoberfest,php,php-framework,symfony
+heroui-inc/heroui	31449	TypeScript	yes	16	Apache-2.0	2026-12-17	code		component-library,components,library,reactjs
+QwenLM/qwen-code	31436	TypeScript	yes	2663	Apache-2.0	2026-12-17	code		agentic,ai,ai-agent,ai-coding,cli,coding-agent
+op7418/guizang-ppt-skill	31432	HTML	yes	54	AGPL-3.0	2026-10-30	exclude	auto: list, tutorial or non-code	ai-agent,claude-code,codex,html-deck,image-generation,ppt
+GoogleChrome/lighthouse	31387	JavaScript	yes	363	Apache-2.0	2026-12-17	code		audit,best-practices,chrome-devtools,developer-tools,performance-analysis,performance-metrics
+alirezarezvani/claude-skills	31368	Python	yes	24	MIT	2026-12-05	exclude	auto: list, tutorial or non-code	agent-plugins,agent-skills,agentic-ai,ai-coding-agent,anthropic-claude,claude-ai
+OAI/OpenAPI-Specification	31359	Markdown	yes	86	Apache-2.0	2026-12-10	exclude	auto: list, tutorial or non-code	apis,oas,openapi,openapi-specification,rest,webapi
+openai/openai-agents-python	31321	Python	yes	24	MIT	2026-12-17	code		agents,ai,framework,harness,llm,openai
+parallax/jsPDF	31317	JavaScript	yes	126	MIT	2026-12-15	code		hacktoberfest
+nanocoai/nanoclaw	31305	TypeScript	yes	1085	MIT	2026-12-16	code		ai-agents,ai-assistant,claude-code,claude-skills,codex,cursor
+librepods-org/librepods	31303	Kotlin	yes	408	GPL-3.0	2026-12-07	code		accessiblity,airpods,android,battery-monitor,conversational-awareness,ear-detection
+youhunwl/TVAPP	31300	JavaScript	yes	0	Apache-2.0	2026-12-17	code		android,android-tv,apk,app,tv,tv-box
+karakeep-app/karakeep	31292	TypeScript	yes	767	AGPL-3.0	2026-12-14	code		bookmark-manager,bookmarks,bookmarks-manager,nextjs,react-native,read-it-later
+opentofu/opentofu	31259	Go	yes	388	MPL-2.0	2026-12-17	code		
+assafelovic/gpt-researcher	31213	Python	yes	55	Apache-2.0	2026-12-16	code		agent,ai,automation,deepresearch,llms,mcp
+ente/ente	31133	Dart	yes	197	AGPL-3.0	2026-12-17	code		2fa,android,authy,e2ee,encryption,end-to-end-encryption
+better-auth/better-auth	31127	TypeScript	yes	1048	MIT	2026-12-17	code		authentication,iam,oauth,oauth2,oidc,sso
+transloadit/uppy	31115	TypeScript	yes	148	MIT	2026-12-17	code		dropbox,encoding,file-uploader,file-uploads,files,instagram
+microsoft/calculator	31093	C#	yes	484	MIT	2026-12-04	code		cpp,csharp,uwp,windows,windows-10,windows-11
+GoogleChrome/modern-web-guidance	31013		no	1	Apache-2.0	2026-12-14	exclude	auto: list, tutorial or non-code	
+rohitg00/agentmemory	30970	TypeScript	yes	324	Apache-2.0	2026-12-17	code		agentmemory,agents,ai,claude,claudecode,codex
+actualbudget/actual	30903	TypeScript	yes	175	MIT	2026-12-17	code		budgeting,finance,money,personal-finance
+chubin/wttr.in	30901	Go	yes	344	Apache-2.0	2026-11-24	code		ascii-art,curl,terminal,weather,weather-api,weather-app
+huggingface/smolagents	30866	Python	yes	710	Apache-2.0	2026-12-16	code		
+wrong-nebula/sculta	30840	Rust	yes	283	GPL-3.0	2026-12-14	code		3d,3mf,ai-agents,cad,gltf,mcp
+every-app/open-seo	30818	TypeScript	yes	97	MIT	2026-12-15	code		backlink-analysis,google-search-console-mcp,keyword-research,mcp,seo,seo-agent
+helm/helm	30789	Go	yes	577	Apache-2.0	2026-12-16	code		chart,charts,cncf,helm,kubernetes
+guillaumemeyer/watermarks-remover	30722	Python	yes	46	MIT	2026-12-14	code		agent-skill,ai,anthropic,c2pa,chatgpt,claude
+TelegramMessenger/Telegram-Android	30713	Java	no	732	GPL-2.0	2026-12-08	code		telegram
+statelyai/xstate	30662	TypeScript	yes	92	MIT	2026-12-16	code		actor-model,background-jobs,finite-state-machine,fsm,interpreter,javascript
+aishwaryanr/awesome-generative-ai-guide	30661	HTML	yes	13	MIT	2026-11-02	exclude	auto: list, tutorial or non-code	awesome,awesome-list,generative-ai,interview-questions,large-language-models,llms
+The-Art-of-Hacking/h4cker	30646	Jupyter Notebook	yes	18	MIT	2026-11-17	exclude	auto: list, tutorial or non-code	ai,ai-security,artificial-intelligence,awesome-list,awesome-lists,cybersecurity
+spf13/viper	30613	Go	yes	160	MIT	2026-12-12	code		
+layui/layui	30601	JavaScript	yes	49	MIT	2026-12-17	code		component-library,css,html,javascript,layui,ui-kit
+meta/folly	30585	C++	yes	292	Apache-2.0	2026-12-17	code		
+cheeriojs/cheerio	30573	TypeScript	yes	83	MIT	2026-12-17	code		cheerio,dom,hacktoberfest,html,htmlparser,htmlparser2
+kestra-io/kestra	30544	Java	yes	645	Apache-2.0	2026-12-17	code		ai-agents,automation,control-plane,data-engineering,data-orchestration,data-orchestrator
+trailofbits/algo	30530	Python	yes	83	AGPL-3.0	2026-12-16	code		ansible,encryption,ikev2,ipsec,security,ssh-tunnel
+opendataloader-project/opendataloader-pdf	30469	Java	yes	26	Apache-2.0	2026-12-17	code		ai,bounding-box,document-parsing,html,java,json
+Genesis-Embodied-AI/genesis-world	30449	Python	yes	175	Apache-2.0	2026-12-16	code		
+jitsi/jitsi-meet	30441	TypeScript	yes	246	Apache-2.0	2026-12-17	code		debian,deep-video,jitsi,jitsi-meet,scalable-video-conferences,sfu
+academic/awesome-datascience	30419		no	1	MIT	2026-12-13	exclude	auto: list, tutorial or non-code	analytics,awesome-list,data-mining,data-science,data-scientists,data-visualization
+sequelize/sequelize	30359	TypeScript	yes	1159	MIT	2026-12-16	code		db2-ibm-i,feature-rich,javascript,mariadb,microsoft-sql-server,mssql
+community-scripts/ProxmoxVE	30353	Shell	yes	11	MIT	2026-12-17	code		alpine,authentification,container,debian,docker,home-assistant
+subframe7536/maple-font	30333	Python	yes	16	OFL-1.1	2026-12-17	code		coding-font,font,ligatures,monospace,monospace-font,opentype
+simstudioai/sim	30326	TypeScript	yes	359	Apache-2.0	2026-12-17	code		agent-workflow,agentic-workflow,agents,ai,aiagents,anthropic
+JaidedAI/EasyOCR	30226	Python	yes	553	Apache-2.0	2026-11-13	code		cnn,crnn,data-mining,deep-learning,easyocr,image-processing
+sipeed/picoclaw	30225	Go	yes	36	MIT	2026-11-26	code		
+goharbor/harbor	30214	Go	yes	1125	Apache-2.0	2026-12-17	code		cloud-native,cncf,cncf-project,container,container-management,container-registry
+trufflesecurity/trufflehog	30155	Go	yes	692	AGPL-3.0	2026-12-16	code		credentials,devsecops,dynamic-analysis,precommit,scanning,secret
+Anuken/Mindustry	30153	Java	yes	98	GPL-3.0	2026-11-18	code		android,desktop,game,java,mindustry,mobile-game
+plausible/analytics	30129	Elixir	yes	53	AGPL-3.0	2026-12-17	code		analytics,analytics-dashboard,clickhouse,elixir,google-analytics,marketing
+micro-editor/micro	30123	Go	yes	921	MIT	2026-12-17	code		command-line,cross-platform,editor,go,golang,micro
+GopeedLab/gopeed	30084	Go	yes	393	GPL-3.0	2026-12-17	code		android,bittorrent,cross-platform,download-manger,downloader,downloadmanager
+google-labs-code/design.md	30058	TypeScript	yes	49	Apache-2.0	2026-12-10	code		
+square/leakcanary	30021	Kotlin	yes	136	Apache-2.0	2026-12-15	code		android,java,kotlin,kotlin-android,leak-canary,leak-trace
+yamadashy/repomix	29982	TypeScript	yes	193	MIT	2026-12-16	code		ai,anthropic,artificial-intelligence,chatbot,chatgpt,claude
+pydantic/pydantic	29959	Python	yes	662	MIT	2026-12-17	code		hints,json-schema,parsing,pydantic,python,python310
+authelia/authelia	29952	Go	yes	77	Apache-2.0	2026-12-17	code		2fa,authentication,docker,golang,kubernetes,ldap
+sampotts/plyr	29951	JavaScript	yes	2	MIT	2026-12-01	code		deprecated,html5-video,javascript,plyr,videojs,vimeo
+maotoumao/MusicFree	29929	TypeScript	yes	9	AGPL-3.0	2026-12-17	code		free,music-player,musicfree,plugin,react,react-native
+NVIDIA/SkillSpector	29922	Python	yes	312	Apache-2.0	2026-12-17	code		agent-security,agent-skills,agentic-ai,ai-security,claude-code,mcp
+asmvik/yabai	29908	C	yes	278	MIT	2026-12-03	code		
+chroma-core/chroma	29900	Rust	yes	1050	Apache-2.0	2026-12-11	code		agents,ai,ai-agents,database,rust,rust-lang
+hagezi/dns-blocklists	29827	Text	yes	6	GPL-3.0	2026-12-17	code		adblock,adguard,ads,blacklist,blocklist,coins
+apolloconfig/apollo	29826	Java	yes	123	Apache-2.0	2026-12-12	code		config-management,configuration-management,distributed-configuration,microservices,spring-boot,spring-cloud
+signalapp/Signal-Android	29810	Kotlin	yes	485	AGPL-3.0	2026-12-16	code		
+alibaba/page-agent	29799	TypeScript	yes	112	MIT	2026-12-14	code		agent,ai,ai-agents,browser-automation,javascript,mcp
+Loyalsoldier/clash-rules	29775		yes	16	GPL-3.0	2026-12-16	exclude	auto: list, tutorial or non-code	adblock,adguard,anticensorship,chinalist,clash,dnsmasq
+yikart/AiToEarn	29759	TypeScript	yes	5	MIT	2026-12-14	code		agent-skills,auto-publish,codex-skills,douyin,douyin-api,dsh-plugin
+alibaba/canal	29747	Java	yes	1236	Apache-2.0	2026-12-10	code		
+gastownhall/beads	29692	Go	yes	1881	MIT	2026-12-17	code		agents,claude-code,coding
+python-telegram-bot/python-telegram-bot	29661	Python	yes	55	GPL-3.0	2026-12-14	code		bot,chatbot,framework,python,telegram
+pppscn/SmsForwarder	29650	Kotlin	yes	30	BSD-2-Clause	2026-12-17	code		android,api,app,bark,call,chatgpt
+srbhr/Resume-Matcher	29633	Python	yes	50	Apache-2.0	2026-12-16	code		applicant-tracking-system,ats,hacktoberfest,machine-learning,natural-language-processing,nextjs
+grafana/loki	29614	Go	yes	1089	AGPL-3.0	2026-12-17	code		cloudnative,grafana,hacktoberfest,logging,loki,prometheus
+niri-wm/niri	29603	Rust	yes	405	GPL-3.0	2026-12-17	code		rust,smithay,tiling-window-manager,wayland,wayland-compositor
+composer/composer	29595	PHP	yes	164	MIT	2026-12-15	code		composer,dependency-manager,package-manager,packages,php
+huggingface/lerobot	29536	Python	yes	1129	Apache-2.0	2026-12-17	code		
+ml-explore/mlx	29530	C++	yes	101	MIT	2026-12-17	code		mlx
+ossrs/srs	29514	C++	yes	11	MIT	2026-12-12	code		ai-driven,audio,c-plus-plus,dash,hevc,hls
+requarks/wiki	29510	TypeScript	yes	1	AGPL-3.0	2026-12-17	code		cross-platform,documentation,git,markdown,nodejs,open-source
+sharkdp/hyperfine	29507	Rust	yes	99	Apache-2.0	2026-11-01	code		benchmark,cli,command-line,rust,terminal,tool
+nrwl/nx	29496	TypeScript	yes	384	MIT	2026-12-17	code		angular,build,build-system,build-tool,building-tool,cli
+jarrodwatts/claude-hud	29405	JavaScript	yes	17	MIT	2026-12-17	code		anthropic,claude,claude-code,cli,plugin,statusline
+envoyproxy/envoy	29396	C++	yes	1952	Apache-2.0	2026-12-17	code		cars,cats,cats-over-dogs,cncf,corgis,more-cats
+pmndrs/react-spring	29394	TypeScript	yes	85	MIT	2026-12-16	code		animation-library,react,react-spring,spring-physics,springs
+invoke-ai/InvokeAI	29371	TypeScript	yes	342	Apache-2.0	2026-12-17	code		ai-art,artificial-intelligence,generative-art,image-generation,img2img,inpainting
+mlflow/mlflow	29263	Python	yes	1699	Apache-2.0	2026-12-17	code		agentops,agents,ai,ai-governance,apache-spark,evaluation
+ArchiveBox/ArchiveBox	29229	Python	yes	163	MIT	2026-12-17	code		archivebox,backups,bookmark-archiver,browser-bookmarks,chromium,digipres
+google-research/harness2	29219	Python	yes	225	Apache-2.0	2026-11-02	code		
+koodo-reader/koodo-reader	29212	JavaScript	yes	276	AGPL-3.0	2026-12-17	code		book,cb7,cbr,cbt,cbz,comic
+vercel-labs/agent-desktop	29186	Rust	yes	80	Apache-2.0	2026-12-17	code		accessibility,accessibility-api,ai-agents,automation,cli,computer-use
+fanmingming/live	29168	JavaScript	yes	38	GPL-3.0	2026-12-17	code		china,converter,epg,iptv,ipv6,live
+alibaba/spring-cloud-alibaba	29148	Java	yes	87	Apache-2.0	2026-12-17	code		alibaba,alibaba-middleware,alibaba-oss,aliyun,circuit-breaker,cloud-native
+GitbookIO/gitbook	29128	TypeScript	yes	23	GPL-3.0	2026-12-17	exclude	auto: list, tutorial or non-code	documentation,git,gitbook,markdown
+swagger-api/swagger-ui	29114	JavaScript	yes	1173	Apache-2.0	2026-12-17	code		hacktoberfest,oas,open-source,openapi,openapi-specification,openapi3
+cloudreve/cloudreve	29092	Go	yes	145	GPL-3.0	2026-12-11	code		cloud,cloud-storage,cloudreve,file,file-manager,file-sharing
+dmlc/xgboost	29091	C++	yes	477	Apache-2.0	2026-12-17	code		distributed-systems,gbdt,gbm,gbrt,machine-learning,xgboost
+reflex-dev/reflex	29090	Python	yes	329	Apache-2.0	2026-12-17	code		dashboard,data-analysis,data-science,data-visualization,developer-tools,framework
+PrefectHQ/fastmcp	29041	Python	yes	173	Apache-2.0	2026-12-17	code		agents,fastmcp,llms,mcp,mcp-clients,mcp-servers
+BloopAI/vibe-kanban	29030	Rust	yes	475	Apache-2.0	2026-12-05	code		agent,ai-agents,kanban,management,task-manager
+fingerprintjs/fingerprintjs	29000	TypeScript	yes	32	MIT	2026-12-13	code		audio-fingerprinting,browser,browser-fingerprint,browser-fingerprinting,detection,fingerprint
+immerjs/immer	28993	JavaScript	yes	73	MIT	2026-12-17	code		immutable,immutables,reducer,redux,state-tree
+postcss/postcss	28983	TypeScript	yes	36	MIT	2026-12-14	code		ast,css,framework,parser,postcss
+earthtojake/text-to-cad	28946	Python	yes	50	MIT	2026-12-17	code		agents,ai-agents,cad,mechanical-engineering,robotics,step
+getredash/redash	28922	TypeScript	yes	807	BSD-2-Clause	2026-12-06	code		analytics,athena,bi,bigquery,business-intelligence,dashboard
+fyne-io/fyne	28920	Go	yes	746	BSD-3-Clause	2026-12-17	code		android,cross-platform,fyne,go,golang,gui
+Ebazhanov/linkedin-skill-assessments-quizzes	28893	Python	yes	24	AGPL-3.0	2026-12-16	code		answers,assessment,english,exam,france,german
+HumanSignal/label-studio	28893	TypeScript	yes	1014	Apache-2.0	2026-12-17	code		annotation,annotation-tool,annotations,boundingbox,computer-vision,data-labeling
+microsoft/semantic-kernel	28888	C#	yes	482	MIT	2026-12-17	code		ai,artificial-intelligence,llm,openai,sdk
+resemble-ai/chatterbox	28888	Python	yes	397	MIT	2026-11-04	code		
+phuryn/pm-skills	28813		yes	55	MIT	2026-11-08	exclude	auto: list, tutorial or non-code	agent-skill-repository,agent-skills,agentic-skills,claude-code-marketplace,claude-code-plugins,claude-cowork-plugin
+TanStack/table	28732	TypeScript	yes	109	MIT	2026-12-09	code		datagrid,datagrids,datatable,filtering,grid,grouping
+voideditor/void	28692	TypeScript	yes	305	Apache-2.0	2026-12-11	code		chatgpt,claude,copilot,cursor,developer-tools,editor
+OthmanAdi/planning-with-files	28638	Shell	yes	9	MIT	2026-12-17	code		agent-skills,autonomous-agents,claude,claude-code,claude-code-skills,claude-skills
+NvChad/NvChad	28590	Lua	yes	3	GPL-3.0	2026-10-24	code		dotfiles,hacktoberfest,ide,lua,neovim,neovim-config
+vernesong/OpenClash	28576	JavaScript	yes	75	MIT	2026-12-14	code		clash,luci,mihomo,openclash,openwrt,shadowsocks
+deezer/spleeter	28569	Python	yes	284	MIT	2026-10-28	code		audio-processing,bass,deep-learning,deezer,drums,model
+bagisto/bagisto	28563	PHP	yes	24	MIT	2026-12-17	code		b2b-ecommerce,blockchain-ecommerce,ecommerce,ecommerce-framework,ecommerce-platform,hacktoberfest
+promptfoo/promptfoo	28540	TypeScript	yes	1148	MIT	2026-12-17	code		ci,ci-cd,cicd,evaluation,evaluation-framework,llm
+ashishps1/awesome-low-level-design	28540	Java	yes	84	GPL-3.0	2026-12-05	exclude	auto: list, tutorial or non-code	awesome,design-patterns,interview,interview-practice,interview-questions,lld
+ungoogled-software/ungoogled-chromium	28523	Python	yes	196	BSD-3-Clause	2026-12-16	code		chromium,control,google-chromium,inox,iridium,privacy
+JimLiu/baoyu-skills	28485	TypeScript	yes	9	MIT	2026-11-20	exclude	auto: list, tutorial or non-code	agent-skills,claude-skills,codex-skills,openclaw-skills
+tj/commander.js	28469	JavaScript	yes	6	MIT	2026-12-15	code		
+charmbracelet/glow	28450	Go	yes	301	MIT	2026-12-06	code		cli,excitement,hacktoberfest,markdown
+cloudflare/pingora	28418	Rust	yes	393	Apache-2.0	2026-12-07	code		
+BeyondDimension/SteamTools	28401	C#	yes	1199	GPL-3.0	2026-12-14	code		android-app,avalonia,avaloniaui,cross-platform,crossplatform,csharp
+onlook-dev/onlook	28370	TypeScript	yes	50	Apache-2.0	2026-12-17	code		ai,astryx,claude-code,codex,cursor,design
+hcengineering/platform	28356	TypeScript	yes	669	EPL-2.0	2026-11-09	code		applicant-tracking-system,chat-application,crm,crm-platform,hrms,human-resources
+locustio/locust	28356	Python	yes	49	MIT	2026-12-13	code		benchmarking,http,load-generator,load-test,load-testing,load-tests
+citrolabs/ego-lite	28348	JavaScript	yes	405	MIT	2026-12-17	code		agent-skills,ai-agent,automation,browser,browser-automation,claude-code
+Kilo-Org/kilocode	28337	TypeScript	yes	1176	MIT	2026-12-17	code		ai,ai-age,ai-coding,ai-developer-tools,chatgpt,claude
+fastai/fastai	28293	Jupyter Notebook	yes	314	Apache-2.0	2026-12-03	code		colab,deep-learning,fastai,gpu,machine-learning,notebooks
+GraphiteEditor/Graphite	28274	Rust	yes	400	Apache-2.0	2026-12-17	code		2d-graphics,animation,art,creative-coding,design,graphic-design
+tokio-rs/axum	28248	Rust	yes	108	MIT	2026-12-17	code		http,routing,rust
+agentskills/agentskills	28217	Python	yes	145	Apache-2.0	2026-11-04	exclude	auto: list, tutorial or non-code	agent-skills
+mobxjs/mobx	28205	TypeScript	yes	22	MIT	2026-12-17	code		javascript,mobx,react,reactive-programming,typescript
+henrygd/beszel	28199	Go	yes	353	MIT	2026-12-16	code		homelab,monitoring,self-hosted
+deepseek-ai/DeepInfer	28122	Python	no	331	Apache-2.0	2026-12-16	code		
+caolan/async	28107	JavaScript	yes	56	MIT	2026-12-01	code		async,callbacks,javascript
+jub0t/Concat	28079	Rust	yes	371	AGPL-3.0	2026-12-16	code		ffmpeg,free-video-editor,model-context-protocol,non-linear-editor,offline-first,open-source-video-editor
+valkey-io/valkey	28073	C	yes	1230	BSD-3-Clause	2026-12-17	code		cache,database,key-value,key-value-store,nosql,redis
+jashkenas/backbone	28062	JavaScript	yes	64	MIT	2026-11-20	code		
+LazyVim/LazyVim	28008	Lua	yes	94	Apache-2.0	2026-12-17	code		neovim,neovim-conf,neovim-config,neovim-configuration,neovim-plugin,nvim
+kdeldycke/awesome-falsehood	27956		yes	5	CC0-1.0	2026-12-14	exclude	auto: list, tutorial or non-code	awesome,awesome-list,currency,date,edge-cases,falsehoods
+recharts/recharts	27936	TypeScript	yes	535	MIT	2026-12-17	code		chart,charting-library,components,d3,data-visualisation,javascript
+element-plus/element-plus	27903	TypeScript	yes	1176	MIT	2026-12-15	code		component-library,element-plus,element-ui,vue,vue-components,vuejs
+Wox-launcher/Wox	27817	Go	yes	6	GPL-3.0	2026-12-17	code		alfred,app-launcher,launcher,launchpad,launchy,productivity
+LibreSpark/LibreTV	27815	TypeScript	yes	24	AGPL-3.0	2026-12-14	code		css,film,html,movie-web-app,movies-and-cinemas,nextjs
+Devolutions/UniGetUI	27815	C#	yes	272	MIT	2026-12-16	code		chocolatey,cli,npm,package,package-manager,pip
+PostgREST/postgrest	27794	Haskell	yes	400	MIT	2026-12-17	code		api,automatic-api,database,haskell,http,pg
+tree-sitter/tree-sitter	27791	Rust	yes	111	MIT	2026-12-17	code		c,incremental,parser,parsing,rust,tree-sitter
+wg-easy/wg-easy	27778	TypeScript	yes	40	AGPL-3.0	2026-12-17	code		
+Fosowl/agenticSeek	27762	Python	yes	47	GPL-3.0	2026-12-09	code		agentic-ai,agents,ai,autonomous-agents,deepseek-r1,llm
+eslint/eslint	27710	JavaScript	yes	156	MIT	2026-12-16	code		ecmascript,eslint,javascript,linter,static-code-analysis
+squidfunk/mkdocs-material	27683	Python	yes	1	MIT	2026-12-15	code		documentation,framework,material-design,mkdocs,plugins,theme
+microsoft/vcpkg	27672	CMake	yes	1020	MIT	2026-12-17	code		c,cmake,cplusplus,cpp,libraries,package-manager
+Schniz/fnm	27656	Rust	yes	267	GPL-3.0	2026-12-07	code		hacktoberfest,javascript,nodejs,nvm,reasonml,version
+iBotPeaches/Apktool	27622	Java	yes	76	Apache-2.0	2026-12-14	code		9patch,android,apk,apktool,arsc,reverse-engineering
+Vincentwei1021/video-shotcraft	27618	TypeScript	yes	4	Apache-2.0	2026-12-14	code		agent-skills,ai-agents,ai-video,claude-code,claude-code-skills,claude-skills
+mihomo-party-org/clash-party	27607	TypeScript	yes	171	GPL-3.0	2026-12-17	code		clash,clash-meta,electron,mihomo
+Molunerfinn/PicGo	27576	TypeScript	yes	32	MIT	2026-12-17	code		aliyun-oss,cloudflare-r2,dsh-plugin,electron,electron-app,electron-vue
+oldj/SwitchHosts	27568	TypeScript	yes	395	Apache-2.0	2026-12-17	code		electron,hosts,hostseditor,hostsfile,switch-hosts,switchhosts
+SYSTRAN/faster-whisper	27566	Python	yes	50	MIT	2026-11-25	code		deep-learning,inference,openai,quantization,speech-recognition,speech-to-text
+lxgw/LxgwWenKai	27561	Python	yes	5	OFL-1.1	2026-11-26	code		cjk,font,typeface
+xerj-org/xerj	27560	Rust	yes	34	Apache-2.0	2026-12-17	code		agent-memory,ai-agents,bm25,claude-code,cli,code-search
+badges/shields	27527	JavaScript	yes	325	Apache-2.0	2026-12-16	code		badge,badge-maker,github,metadata,status,svg
+google/elephant-goldfish-model	27456	Python	yes	133	Apache-2.0	2026-12-16	code		agent-skills,ai-agents,antigravity,claude-code,claude-code-plugin,claude-skills
+Automattic/mongoose	27441	JavaScript	yes	214	MIT	2026-12-16	code		mongo,mongodb,nodejs,odm,orm
+readest/readest	27430	TypeScript	yes	119	AGPL-3.0	2026-12-17	code		calibre,calibre-plugin,cross-platform,crosspoint-plugin,ebook,ebook-reader
+OpenZeppelin/openzeppelin-contracts	27396	Solidity	yes	356	MIT	2026-12-17	code		ethereum,evm,security,smart-contracts,solidity
+nilbuild/driver.js	27388	TypeScript	yes	3	MIT	2026-11-14	code		feature-introductions,overlay,overlays,popover,product-tour,product-tours
+libuv/libuv	27386	C	yes	305	MIT	2026-12-16	code		asynchronous,deep-io,io,networking,unicorns,unix
+VoltAgent/awesome-claude-code-subagents	27368	Shell	yes	5	MIT	2026-12-13	exclude	auto: list, tutorial or non-code	ai-agent-framework,ai-agent-tools,ai-agents,awesome,awesome-list,claude
+icsharpcode/ILSpy	27352	C#	yes	213	MIT	2026-12-16	code		c-sharp,decompile,decompiler,decompiler-engine,dotnet,dotnetcore
+OpenBMB/MiniCPM-V	27268	Python	yes	70	Apache-2.0	2026-11-27	code		minicpm,minicpm-o,minicpm-v,multi-modal
+typesense/typesense	27256	C++	yes	954	GPL-3.0	2026-12-14	code		algolia,datastore,elasticsearch,enterprise-search,faceting,full-text-search
+deepset-ai/haystack	27256	Python	yes	189	Apache-2.0	2026-12-17	code		agent-framework,agentic-ai,agentic-rag,agents,ai,ai-agents
+walkinglabs/learn-harness-engineering	27255	TypeScript	yes	20	MIT	2026-11-24	code		agent,agentic,agentic-ai,ai,ai-agent,ai-agents
+hashicorp/vagrant	27250	Ruby	yes	762	MIT	2026-12-14	code		automation,ruby,vagrant,virtualization
+lissy93/dashy	27228	Vue	yes	21	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	awesome,dashboard,docker,homelab,homepage,mit
+quasarframework/quasar	27198	JavaScript	yes	76	MIT	2026-12-12	code		android,browser-extension,electron,ios,javascript,material
+NixOS/nixpkgs	27186	Nix	yes	23744	MIT	2026-12-17	code		hacktoberfest,linux,nix,nixos,nixpkgs
+spotDL/spotify-downloader	27186	Python	yes	97	MIT	2026-12-06	code		download-music,hacktoberfest,mp3,music,playlists,python
+philc/vimium	27173	JavaScript	yes	887	MIT	2026-11-28	code		
+AprilNEA/OpenLogi	27167	Rust	yes	855	Apache-2.0	2026-12-17	code		dpi,gpui,hid,hidpp,local-first,logitech
+ai/nanoid	27146	JavaScript	yes	3	MIT	2026-12-16	code		
+ggreer/the_silver_searcher	27132	C	yes	564	Apache-2.0	2026-12-16	code		ag,c,command-line-tool,pcre,search-in-text,silver-searcher
+bvaughn/react-virtualized	27075	TypeScript	yes	0	MIT	2026-12-07	exclude	auto: list, tutorial or non-code	grid,list,listview,performance,react,react-components
+marmelab/react-admin	27030	TypeScript	yes	71	MIT	2026-12-17	code		admin,admin-dashboard,admin-on-rest,admin-ui,frontend-framework,graphql
+cmderdev/cmder	27027	PowerShell	yes	81	MIT	2026-12-14	code		c-plus-plus,cmder,color-scheme,command-line,conemu,mintty
+angular/angular-cli	27020	TypeScript	yes	252	MIT	2026-12-17	code		angular,angular-cli,cli,typescript
+a2aproject/A2A	26987	Shell	yes	409	Apache-2.0	2026-12-16	code		a2a,a2a-mcp,a2a-protocol,a2a-server,agents,generative-ai
+airbnb/lottie-ios	26975	Swift	yes	48	Apache-2.0	2026-12-16	code		animation,bodymovin,custom-transitions,ios,ios-animation,ios-transition
+ApolloAuto/apollo	26949	C++	yes	1054	Apache-2.0	2026-12-11	code		apollo,autonomous-driving,autonomous-vehicles,autonomy,self-driving-car
+OpenAPITools/openapi-generator	26909	Java	yes	5901	Apache-2.0	2026-12-17	code		api,api-client,api-server,generator,hacktoberfest,openapi
+DuarteSantos8/openGym	26900	JavaScript	yes	429	AGPL-3.0	2026-12-17	code		apple-watch,bodyweight,docker,fitness,fitness-tracker,gym
+m-bain/whisperX	26894	Python	yes	242	BSD-2-Clause	2026-11-21	code		asr,speech,speech-recognition,speech-to-text,whisper
+discordjs/discord.js	26859	TypeScript	yes	142	Apache-2.0	2026-12-17	code		bot,discord,discord-api,discord-bot,discord-server,discordjs
+jenkinsci/jenkins	26857	Java	yes	3668	MIT	2026-12-17	code		cicd,continuous-delivery,continuous-deployment,continuous-integration,devops,groovy
+elixir-lang/elixir	26783	Elixir	yes	22	Apache-2.0	2026-12-17	code		
+awesome-dsh-plugin/awesome-dsh-plugin	26782	JavaScript	yes	918	CC0-1.0	2026-12-16	exclude	auto: list, tutorial or non-code	awesome,awesome-list,deepseek-harness,dsh,dsh-plugin
+apify/crawlee	26776	TypeScript	yes	118	Apache-2.0	2026-12-17	code		apify,automation,crawler,crawling,headless,headless-chrome
+kovidgoyal/calibre	26770	Python	no	6	GPL-3.0	2026-12-17	code		calibre,ebook,ebook-formats,ebook-manager,ebook-reader,ebooks
+microsoft/winget-cli	26718	C++	yes	1368	MIT	2026-12-16	code		command-line,package-manager,windows,winget
+google/flatbuffers	26695	C++	yes	381	Apache-2.0	2026-12-15	code		c,c-plus-plus,c-sharp,cross-platform,flatbuffers,go
+BabylonJS/Babylon.js	26686	TypeScript	yes	43	Apache-2.0	2026-12-17	code		3d,babylon,game-development,game-engine,game-engine-3d,typescript
+remy/nodemon	26653	JavaScript	yes	17	MIT	2026-11-02	code		node,nodemon,watch
+alexpate/awesome-design-systems	26578		no	19	Unlicense	2026-11-13	exclude	auto: list, tutorial or non-code	awesome,awesome-list,design-systems,hacktoberfest,pattern-library,ui-library
+apache/flink	26526	Java	no	481	Apache-2.0	2026-12-16	code		big-data,flink,java,python,scala,sql
+huggingface/open-r1	26502	Python	yes	3	Apache-2.0	2026-10-26	code		
+anomalyco/sst	26498	TypeScript	yes	374	MIT	2026-11-14	code		
+EveryInc/compound-engineering-plugin	26482	TypeScript	yes	98	MIT	2026-12-17	code		compound,engineering
+zulip/zulip	26463	Python	yes	2098	Apache-2.0	2026-12-17	code		apache,chat,collaboration,electron,foss,free
+rancher/rancher	26455	Go	yes	3466	Apache-2.0	2026-12-17	code		cattle,containers,docker,kubernetes,orchestration,rancher
+matteocrippa/awesome-swift	26432	Ruby	yes	40	CC0-1.0	2026-11-11	exclude	auto: list, tutorial or non-code	awesome,awesome-list,awesome-lists,awesome-swift,ios,linux
+iv-org/invidious	26402	Crystal	yes	470	AGPL-3.0	2026-12-15	code		agplv3,hacktoberfest,invidious,libre,video,watch
+Wilfred/difftastic	26396	Rust	yes	300	MIT	2026-12-03	code		diff,tree-sitter
+biomejs/biome	26385	Rust	yes	591	Apache-2.0	2026-12-17	code		css,formatter,javascript,json,jsx,linter
+simple-icons/simple-icons	26372	JavaScript	yes	1059	CC0-1.0	2026-12-14	code		brand,brand-assets,brand-colors,branding,branding-assets,brands
+bendlang/bend	26359	TypeScript	yes	292	Apache-2.0	2026-12-16	code		bend,cuda,dependent-types,gpu,metal,parallel
+browserbase/stagehand	26353	TypeScript	yes	525	MIT	2026-12-17	code		agents,ai,ai-agents,browser-agent,browser-automation,cdp
+QL-Win/QuickLook	26352	C#	yes	221	GPL-3.0	2026-12-16	code		quicklook
+GoogleChromeLabs/squoosh	26302	TypeScript	yes	263	Apache-2.0	2026-12-15	code		
+TheAlgorithms/Rust	26277	Rust	yes	9	MIT	2026-11-26	code		algorithms,data-structures,hacktoberfest,rust,rust-lang
+mihonapp/mihon	26271	Kotlin	yes	786	Apache-2.0	2026-12-16	code		android,kotlin,manga,manga-downloader,manga-reader,mangadownloader
+pascalorg/editor	26268	TypeScript	yes	73	MIT	2026-12-15	code		3d,3d-scanning,aec,agent-skills,ai-agents,bim
+stretchr/testify	26256	Go	yes	419	MIT	2026-11-20	code		assertions,go,golang,mocking,testify,testing
+OpenListTeam/OpenList	26251	Go	yes	251	AGPL-3.0	2026-12-17	code		alist,aliyunpan,baidupan,openlist
+dapr/dapr	26250	Go	yes	524	Apache-2.0	2026-12-16	code		actor-model,agentic-ai,ai-agents,cloud-native,cncf,dapr
+d2lang/d2	26241	Go	yes	292	MPL-2.0	2026-12-17	code		developer-tools,diagramming,diagrams,go,golang,software-architecture
+danielgatis/rembg	26234	Python	yes	3	MIT	2026-12-16	code		background-removal,image-processing,python
+vapor/vapor	26229	Swift	yes	90	MIT	2026-12-17	code		framework,http,http2,server,server-side-swift,swift
+bazelbuild/bazel	26213	Java	yes	2220	Apache-2.0	2026-12-17	code		bazel,build,build-system,correct,fast,multi-language
+google/skills	26198	Python	yes	51	Apache-2.0	2026-12-16	exclude	auto: list, tutorial or non-code	google,googlecloud,skills
+ranaroussi/yfinance	26181	Python	yes	113	Apache-2.0	2026-12-16	code		financial-data,fix-yahoo-finance,market-data,pandas,python,stock-data
+monicahq/monica	26088	PHP	yes	369	AGPL-3.0	2026-12-17	code		crm,family,friends,laravel,php,prm
+Redocly/redoc	26063	TypeScript	yes	65	MIT	2026-12-15	code		api-documentation,documentation-generator,documentation-tool,hacktoberfest,openapi,openapi-specification
+go-kratos/kratos	26060	Go	yes	110	MIT	2026-12-01	code		ai,architecture,cloud-native,framework,generate,go
+cilium/cilium	26026	Go	yes	1066	Apache-2.0	2026-12-17	code		bpf,cncf,cni,containers,ebpf,k8s
+fmtlib/fmt	26023	C++	yes	10	MIT	2026-12-16	code		c-plus-plus,chrono,cpp,cross-platform,floating-point,formatting
+pulumi/pulumi	26011	Go	yes	2508	Apache-2.0	2026-12-17	code		aws,azure,cloud,cloud-computing,containers,csharp
+changkun/modern-cpp-tutorial	26004	C++	yes	1	MIT	2026-11-09	exclude	auto: list, tutorial or non-code	cpp,cpp-tutorial,cpp11,cpp14,cpp17,cpp20
+apache/incubator-seata	25996	Java	yes	924	Apache-2.0	2026-12-16	code		at,consistency,distributed-transaction,microservice,saga,tcc
+shap/shap	25931	Jupyter Notebook	yes	1052	MIT	2026-12-13	code		deep-learning,explainability,gradient-boosting,interpretability,machine-learning,shap
+spicetify/cli	25921	JavaScript	yes	12	LGPL-2.1	2026-12-11	code		command-line,command-line-tool,customization,golang,hacktoberfest,linux
+jundot/omlx	25898	Python	yes	577	Apache-2.0	2026-12-17	code		apple-silicon,inference-server,llm,macos,mlx,openai-api
+select2/select2	25889	JavaScript	yes	107	MIT	2026-12-16	code		hacktoberfest,javascript,jquery,select2
+XiaoYouChR/Ghost-Downloader-3	25878	Python	yes	128	GPL-3.0	2026-12-14	code		async,asyncio,bittorent,bt,cross-platform,download-manager
+ycm-core/YouCompleteMe	25875	Python	yes	38	GPL-3.0	2026-12-11	code		code-analysis,code-completion,semantic-engine,vim
+gfwlist/gfwlist	25804		yes	2	LGPL-2.1	2026-12-11	exclude	auto: list, tutorial or non-code	anticensorship,censorship,censorship-circumvention,china,gfw
+argotorg/solidity	25781	C++	yes	956	GPL-3.0	2026-12-17	code		blockchain,cpp,ethereum,hacktoberfest,language,programming-language
+sirupsen/logrus	25774	Go	yes	67	MIT	2026-12-16	code		go,logging,logrus
+google-ai-edge/gallery	25767	Kotlin	yes	517	Apache-2.0	2026-12-17	code		
+letta-ai/letta	25756		yes	0	Apache-2.0	2026-10-18	exclude	auto: list, tutorial or non-code	ai,ai-agents,llm,llm-agent
+toon-format/toon	25731	TypeScript	yes	3	MIT	2026-12-14	code		data-format,llm,serialization,tokenization
+NativeScript/NativeScript	25720	TypeScript	yes	328	MIT	2026-12-17	code		android,angular,cross-platform,flutter,ios,java
+HKUDS/RAG-Anything	25717	Python	yes	88	MIT	2026-12-16	code		multi-modal-rag,retrieval-augmented-generation
+Modernizr/Modernizr	25676	JavaScript	yes	195	MIT	2026-12-05	code		css3-features,feature-detection,hacktoberfest,javascript,javascript-library,modernizr
+dnshe/DNSHE-FreeDomains	25665	JavaScript	yes	18	MIT	2026-11-02	code		
+fastfetch-cli/fastfetch	25657	C	yes	139	MIT	2026-12-17	code		bsdfetch,command-line,fastfetch,fetch,flashfetch,hacktoberfest
+asdf-vm/asdf	25647	Go	yes	165	MIT	2026-12-02	code		asdf-vm,bash,cli,elixir,elvish,erlang
+responsively-org/responsively-app	25635	TypeScript	yes	324	AGPL-3.0	2026-12-16	code		contributions-welcome,desktop-app,developer-tools,electron,good-first-issue,hacktoberfest
+libgdx/libgdx	25626	Java	yes	341	Apache-2.0	2026-12-12	code		2d,3d,android,cross-platform,framework,game
+gocolly/colly	25617	Go	yes	195	Apache-2.0	2026-12-01	code		crawler,crawling,framework,go,golang,scraper
+lucidrains/vit-pytorch	25605	Python	yes	159	MIT	2026-12-15	code		artificial-intelligence,attention-mechanism,computer-vision,image-classification,transformers
+keon/algorithms	25597	Python	yes	29	MIT	2026-12-16	code		algorithm,algorithms,competitive-programming,data-structure,graph,python
+homebridge/homebridge	25595	TypeScript	yes	10	Apache-2.0	2026-12-17	code		hap,homebridge,homekit,homekit-accessory-protocol,homekit-api,homekit-bridge
+chromium/chromium	25594		no	28	BSD-3-Clause	2026-12-17	exclude	auto: list, tutorial or non-code	browser,chromium
+tursodatabase/turso	25590	Rust	yes	2223	MIT	2026-12-17	code		database,embedded-database,sql,sqlite3,webassembly
+deepseek-ai/dsh-superagent-prototype	25583	TypeScript	no	0	MIT	2026-11-03	code		
+kataras/iris	25547	Go	yes	133	BSD-3-Clause	2026-12-01	code		dependency-injection,go,golang,http2,iris,mvc
+firefly-iii/firefly-iii	25516	PHP	yes	155	AGPL-3.0	2026-12-17	code		accounting,budget,budgeting,budgets,cash-flow,cashflow
+zloirock/core-js	25510	JavaScript	yes	41	MIT	2026-12-17	code		ecmascript-proposals,es2015,es6,es7,esnext,javascript
+docmirror/dev-sidecar	25508	Vue	yes	14	MPL-2.0	2026-12-17	code		dev-sidecar,dns-ip,electron,fastgit,fastgithub,gfw
+gpakosz/.tmux	25496	Shell	yes	24	MIT	2026-10-21	code		cli,conf,configuration,console,customization,dotfiles
+langbot-app/LangBot	25487	Python	yes	103	Apache-2.0	2026-12-17	code		agent,coze,deepseek,dify,dingtalk,discord
+Dao-AILab/flash-attention	25441	Python	yes	1506	BSD-3-Clause	2026-12-17	code		
+lvgl/lvgl	25409	C	yes	183	MIT	2026-12-17	code		c,cpp,declarative,display,e-ink-display,embedded-ui
+navidrome/navidrome	25387	Go	yes	232	GPL-3.0	2026-12-17	code		airsonic,madsonic,media-server,music,music-server,navidrome
+anefzaoui/misterdownloadmanager	25316	Rust	yes	66	GPL-3.0	2026-12-17	code		bittorrent-client,debrid,download-accelerator,download-manager,downloadmanager,egui
+tsenart/vegeta	25272	Go	yes	129	MIT	2026-11-18	code		benchmarking,go,http,load-testing
+ayangweb/BongoCat	25237	Rust	yes	32	Apache-2.0	2026-10-28	code		bongo-cat,bongocat,cross-platform,desktop-app,desktop-pet,linux
+taosdata/TDengine	25229	C	yes	466	AGPL-3.0	2026-12-17	code		bigdata,cloud-native,cluster,connected-vehicles,database,distributed
+lexmount/moli	25225	Rust	yes	1233	Apache-2.0	2026-12-17	code		ai-agents,ai-tools,browser,browser-automation,cloud-browser,headless
+komi-store/komi-store	25194	Kotlin	yes	155	Apache-2.0	2026-12-16	code		android,app-store,compose-multiplatform,jetpack-compose,kotlin,kotlin-multiplatform
+flipped-aurora/gin-vue-admin	25189	Go	yes	37	Apache-2.0	2026-12-15	code		admin,ai,casbin,claw,element-ui,gin
+modelcontextprotocol/python-sdk	25185	Python	yes	192	MIT	2026-12-15	code		mcp,mcp-client,mcp-server,python
+dolthub/dolt	25154	Go	yes	670	Apache-2.0	2026-12-17	code		agent-memory,agent-memory-server,ai-agents,ai-database,data-version-control,data-versioning
+MaaAssistantArknights/MaaAssistantArknights	25141	C++	yes	746	AGPL-3.0	2026-12-17	code		arknights,computer-vision,maa
+nextai-translator/nextai-translator	25138	TypeScript	yes	534	AGPL-3.0	2026-12-12	code		browser-extension,chatgpt,chrome-extension,openai,translation,translator
+neoclide/coc.nvim	25131	TypeScript	yes	16	MIT	2026-12-17	code		autocompletion,language-client,lsp,neovim-plugin,nvim,vim
+temporalio/temporal	25130	Go	yes	1092	MIT	2026-12-17	code		cronjob-scheduler,distributed-cron,distributed-systems,durable-execution,golang,microservice-framework
+slopus/happy	25103	Swift	yes	1144	MIT	2026-12-17	code		agent-orchestration,ai-agents,claude-code,claude-desktop,codex,codex-cli
+browser-use/jev-ultrafast	25092	Python	yes	214	MIT	2026-11-30	code		
+arendst/Tasmota	25086	C	yes	19	GPL-3.0	2026-12-16	code		arduino,automation,esp32,esp8266,firmware,iot
+Droid-Deck/DroidDeck	25058	Kotlin	yes	982	GPL-3.0	2026-12-17	code		
+angular/components	25057	TypeScript	yes	1415	MIT	2026-12-17	code		angular,angular-components,material,material-design
+apache/skywalking	25045	Java	yes	45	Apache-2.0	2026-12-17	code		apm,dapper,distributed-tracing,ebpf,logging,metrics
+actix/actix-web	25039	Rust	yes	187	Apache-2.0	2026-12-17	code		actix,actix-web,async,rust,web,web-development
+highlightjs/highlight.js	25034	JavaScript	yes	95	BSD-3-Clause	2026-12-17	code		highlighting,javascript,language-grammars,syntax-highlighter,syntax-highlighting
+louislam/dockge	25031	TypeScript	yes	180	MIT	2026-10-23	code		docker,docker-compose,docker-deployment,docker-stack,docker-stack-deploy,docker-ui
+pypa/pipenv	25017	Python	yes	13	MIT	2026-12-17	code		packaging,pip,pipfile,python,virtualenv
+go-delve/delve	24998	Go	yes	85	MIT	2026-12-14	code		debugger,go,golang
+TecharoHQ/anubis	24963	Go	yes	431	MIT	2026-12-14	code		defense,security
+FiloSottile/age	24938	Go	yes	34	BSD-3-Clause	2026-12-01	code		age-encryption,built-at-rc
+simdjson/simdjson	24893	C++	yes	95	Apache-2.0	2026-12-16	code		aarch64,arm64,avx2,avx512,c-plus-plus,clang
+timqian/chinese-independent-blogs	24833	JavaScript	yes	8	MIT	2026-12-17	code		blog,china,rss
+argoproj/argo-cd	24833	Go	yes	4523	Apache-2.0	2026-12-17	code		argo,argo-cd,cd,ci-cd,cicd,continuous-delivery
+charmbracelet/gum	24796	Go	yes	243	MIT	2026-11-30	code		bash,shell
+QwenAudio/CosyVoice	24781	Python	yes	595	Apache-2.0	2026-12-11	code		audio-generation,cantonese,chatbot,chatgpt,chinese,cosyvoice
+knadh/listmonk	24730	Go	yes	70	AGPL-3.0	2026-12-17	exclude	auto: list, tutorial or non-code	campaign,campaign-management,email-marketing,email-subscription,listmonk,mailing-list
+super-productivity/super-productivity	24721	TypeScript	yes	1312	MIT	2026-12-17	code		android,flowmodoro,flowtime,habit-tracker,ios,issue-tracker
+qeeqbox/social-analyzer	24716	JavaScript	yes	28	AGPL-3.0	2026-11-08	code		analysis,analyzer,cli,information-gathering,javascript,nodejs
+HBAI-Ltd/Toonflow-app	24713	TypeScript	yes	2	MIT	2026-12-17	code		ai-agents,ai-comic,ai-content-creation,ai-filmmaking,ai-short-drama,generative-ai
+antirez/ds4	24631	C	yes	908	MIT	2026-12-16	code		
+ReactiveX/RxSwift	24626	Swift	yes	22	MIT	2026-12-03	code		functional,ios,observer,reactive,reactivex,rxswift
+verl-project/verl	24617	Python	yes	1761	Apache-2.0	2026-12-17	code		
+syl20bnr/spacemacs	24559	Emacs Lisp	yes	55	GPL-3.0	2026-12-09	code		community-driven,configuration,emacs,spacemacs,vim
+processing/p5.js	24546	JavaScript	yes	538	LGPL-2.1	2026-12-17	exclude	auto: list, tutorial or non-code	art,creative-coding,design,education,graphics,html
+plotly/dash	24545	Python	yes	425	MIT	2026-12-16	code		ai,bioinformatics,charting,dash,dashboards,data-science
+CymChad/BaseRecyclerViewAdapterHelper	24543	Kotlin	yes	340	MIT	2026-10-22	code		android,android-library,recyclerview,recyclerview-adapter,recyclerview-item-animation
+uutils/coreutils	24528	Rust	yes	1485	MIT	2026-12-17	code		busybox,command-line-tool,coreutils,cross-platform,gnu-coreutils,rust
+brave/brave-browser	24510		yes	12215	MPL-2.0	2026-12-17	exclude	auto: list, tutorial or non-code	brave,browser,chromium,linux,macos,windows
+norvig/pytudes	24458	Jupyter Notebook	yes	33	MIT	2026-12-16	code		demonstrate-skills,practice,programming,python,python-3
+redisson/redisson	24443	Java	yes	255	Apache-2.0	2026-12-17	code		cache,distributed,distributed-locks,executor,hibernate,java
+youzan/vant	24432	TypeScript	yes	258	MIT	2026-12-17	code		components,mobile,ui-kit,ui-library,vant,vue
+onevcat/Kingfisher	24422	Swift	yes	143	MIT	2026-12-13	code		cache,filters,image,image-processor,ios,kingfisher
+zhouxiaoka/autoclip	24414	Python	yes	37	MIT	2026-12-17	code		ai-agent,ai-video-editor,claude-code,content-repurposing,desktop-app,douyin
+latent-spaces/brag	24385	Python	yes	9	MIT	2026-12-16	code		agent-skills,claude-code,claude-skills,hyperframes,launch-video,video-generation
+krayin/laravel-crm	24368	PHP	yes	131	MIT	2026-12-16	code		cloud,cloudhosting,crm,crm-multi-tenant-saas,crm-platform,hacktoberfest
+PrefectHQ/prefect	24341	Python	yes	889	Apache-2.0	2026-12-17	code		automation,data,data-engineering,data-ops,data-science,infrastructure
+urfave/cli	24338	Go	yes	32	MIT	2026-12-16	code		cli,command-line,go,golang-library,json,toml
+hammerjs/hammer.js	24304	JavaScript	yes	45	MIT	2026-12-16	code		
+MagicMirrorOrg/MagicMirror	24302	JavaScript	yes	12	MIT	2026-12-16	code		domotics,javascript,magicmirror,mirror,raspberry-pi,smarthome
+thesysdev/openui	24278	TypeScript	yes	287	MIT	2026-12-17	code		ag-ui,agent,agents,ai,generative-ui,javascript
+magicuidesign/magicui	24276	MDX	yes	13	MIT	2026-12-15	code		components,framer-motion,nextjs,react,shadcn-ui,tailwindcss
+yorukot/superfile	24256	Go	yes	289	MIT	2026-12-07	code		bubbletea,cli,file-manager,filemanager,filesystem,golang
+google/gson	24245	Java	yes	354	Apache-2.0	2026-12-15	code		
+electron-react-boilerplate/electron-react-boilerplate	24236	TypeScript	yes	19	MIT	2026-12-17	code		babel,boilerplate,electron,eslint,javascript,react
+semantic-release/semantic-release	24236	JavaScript	yes	409	MIT	2026-12-17	code		automation,changelog,package,publish,release,release-automation
+RealKai42/qwerty-learner	24223	TypeScript	yes	307	GPL-3.0	2026-11-26	code		english-learning,typing,typing-game,typing-practice,typingspeedtest
+Delgan/loguru	24193	Python	yes	274	MIT	2026-12-12	code		log,logger,logging,python
+pyg-team/pytorch_geometric	24189	Python	yes	1453	MIT	2026-12-16	code		deep-learning,geometric-deep-learning,graph-convolutional-networks,graph-neural-networks,pytorch
+air-verse/air	24184	Go	yes	3	GPL-3.0	2026-12-16	code		docker,file-watcher,gin,go,live-reload,task-runner
+PaddlePaddle/Paddle	24156	Python	yes	1496	Apache-2.0	2026-12-17	code		deep-learning,distributed-training,efficiency,machine-learning,neural-network,paddlepaddle
+nikitabobko/AeroSpace	24134	Swift	yes	264	MIT	2026-12-16	code		apple,i3,i3wm,mac,macos,swift
+coleam00/Archon	24133	TypeScript	yes	373	MIT	2026-12-17	code		ai,automation,bun,claude,cli,coding-assistant
+meta/lexical	24103	TypeScript	yes	577	MIT	2026-12-17	code		
+KKKKhazix/khazix-skills	24076	Python	yes	22	MIT	2026-12-09	exclude	auto: list, tutorial or non-code	agent-skills,ai-agents,claude,claude-code,codex,developer-tools
+getsops/sops	24075	Go	yes	473	MPL-2.0	2026-12-14	code		aws,azure,devops,gcp,pgp,secret-distribution
+firecrawl/anydoc	24016	Rust	yes	155	MIT	2026-11-18	code		
+SuperClaude-Org/SuperClaude_Framework	24014	Python	yes	70	MIT	2026-12-03	code		
+experientiallabs/experiential	24010	Python	yes	230	Apache-2.0	2026-12-17	code		
+marimo-team/marimo	24001	Python	yes	554	Apache-2.0	2026-12-17	code		artificial-intelligence,dag,data-science,data-visualization,dataflow,developer-tools
+quii/learn-go-with-tests	23999	Go	yes	9	MIT	2026-10-26	code		go,golang,tdd,test-driven-development,testing
+node-red/node-red	23982	JavaScript	yes	377	Apache-2.0	2026-12-16	code		flow-based-programming,javascript,low-code,node-red,openjs-foundation,visual-programming
+imputnet/helium	23933	C++	yes	582	GPL-3.0	2026-12-16	code		browser,chromium,privacy,web-browser
+SpotX-Official/SpotX	23903	PowerShell	yes	2	MIT	2026-12-16	code		ad-block,ad-blocker,adblock,adblocker,spotify,spotify-ad-blocker
+Ray-lea/Argus	23900	Rust	yes	184	AGPL-3.0	2026-12-17	code		gpui,process-manager,rust,system-monitor,task-manager,windows
+JanDeDobbeleer/oh-my-posh	23885	Go	yes	8	MIT	2026-12-17	code		bash,cmd,fish,fish-shell,git,golang
+oxc-project/oxc	23873	Rust	yes	1329	MIT	2026-12-17	code		compiler,javascript,linter,minifier,parser,transpiler
+elder-plinius/L1B3RT4S	23849		yes	77	AGPL-3.0	2026-10-28	exclude	auto: list, tutorial or non-code	1337,adversarial-attacks,ai,ai-jailbreak,ai-liberation,artificial-intelligence
+copy/v86	23834	JavaScript	yes	128	BSD-2-Clause	2026-11-27	code		emulator,virtualization,wasm,x86
+serengil/deepface	23815	Python	yes	2	MIT	2026-12-14	code		age-prediction,arcface,deep-learning,deepface,deepid,emotion-recognition
+steipete/CodexBar	23792	Swift	yes	26	MIT	2026-12-14	code		ai,claude-code,codex,swift
+andrewyng/openworker	23787	Rust	yes	513	MIT	2026-12-17	code		
+akfamily/akshare	23765	Python	yes	0	MIT	2026-12-16	code		academic,akshare,asset-pricing,bond,currency,data
+kriasoft/react-starter-kit	23747	TypeScript	yes	15	MIT	2026-11-09	code		better-auth,boilerplate,bun,cloudflare,cloudflare-workers,drizzle-orm
+storytold/pdfcraft	23739	Rust	yes	4481	Apache-2.0	2026-12-17	code		document-processing,documents,pdf,pdf-generation,pdf-processing,pdf-tools
+AlDanial/cloc	23722	Perl	yes	30	GPL-2.0	2026-12-11	code		cloc,count-lines,programming-language
+Skyvern-AI/skyvern	23705	Python	yes	329	AGPL-3.0	2026-12-17	code		ai,api,automation,browser,browser-automation,computer
+xifangczy/cat-catch	23700	JavaScript	yes	604	GPL-3.0	2026-11-20	code		chrome,chrome-extension,firefox,firefox-extension,javascript,jquery
+saleor/saleor	23672	Python	yes	354	BSD-3-Clause	2026-12-17	code		cart,checkout,commerce,composable,e-commerce,ecommerce
+wechaty/wechaty	23671	TypeScript	yes	96	Apache-2.0	2026-12-17	code		framework,wechat
+pranshuparmar/witr	23669	Go	yes	8	Apache-2.0	2026-12-17	code		cli,containers,devops,docker,freebsd,go
+comet-ml/opik	23650	Java	yes	213	Apache-2.0	2026-12-17	code		evaluation,langchain,llama-index,llm,llm-evaluation,llm-observability
+jquense/yup	23649	TypeScript	yes	282	MIT	2026-12-17	code		
+chaitin/SafeLine	23648	Go	yes	58	GPL-3.0	2026-11-23	code		api-gateway,application-security,appsec,blueteam,bruteforce,captcha
+dracula/dracula-theme	23634		yes	17	MIT	2026-12-01	exclude	auto: list, tutorial or non-code	
+openjdk/jdk	23631	Java	no	431	GPL-2.0	2026-12-17	code		java,jvm,openjdk
+ratatui/ratatui	23615	Rust	yes	183	MIT	2026-12-16	code		cli,ratatui,rust,terminal,terminal-user-interface,tui
+android/compose-samples	23614	Kotlin	yes	15	Apache-2.0	2026-12-11	code		android,jetpack-compose,sample
+livewire/livewire	23581	PHP	yes	149	MIT	2026-12-14	code		
+be5invis/Iosevka	23554	JavaScript	yes	97	OFL-1.1	2026-12-16	code		font,iosevka,ligatures,monospace-font,opentype-features,programming-font
+renovatebot/renovate	23544	TypeScript	yes	1663	AGPL-3.0	2026-12-17	code		azure-devops,bitbucket,dependencies,dependencies-checking,dependency-manager,github
+jaegertracing/jaeger	23533	Go	yes	605	Apache-2.0	2026-12-17	code		cncf,distributed-tracing,hacktoberfest,jaeger,observability,opentelemetry
+valyala/fasthttp	23531	Go	yes	80	MIT	2026-12-17	code		
+chidiwilliams/buzz	23527	Python	yes	23	MIT	2026-12-15	code		whisper
+mlc-ai/mlc-llm	23487	Python	yes	393	Apache-2.0	2026-12-12	code		language-model,llm,machine-learning-compilation,tvm
+pubkey/rxdb	23469	TypeScript	yes	39	Apache-2.0	2026-12-17	code		angular,browser-database,couchdb,crdt,database,firebase
+openobserve/openobserve	23448	TypeScript	yes	284	AGPL-3.0	2026-12-17	code		analytics,apm,datadog,elasticsearch,grafana,jaeger
+guzzle/guzzle	23443	PHP	yes	3	MIT	2026-12-17	code		curl,guzzle,http-client,httpclient,php,psr-7
+reduxjs/react-redux	23419	TypeScript	yes	18	MIT	2026-12-16	code		react,redux
+HyNetworks/hysteria	23416	Go	yes	270	MIT	2026-12-16	code		censorship-circumvention,golang,http-proxy,hysteria,proxy,quic
+1Panel-dev/MaxKB	23412	Python	yes	20	GPL-3.0	2026-12-17	code		agent,agentic-ai,chatbot,knowledgebase,langchain,llm
+czlonkowski/n8n-mcp	23410	TypeScript	yes	64	MIT	2026-12-17	code		mcp,mcp-server,n8n,workflows
+shieldfy/API-Security-Checklist	23396		yes	0	MIT	2026-12-14	exclude	auto: list, tutorial or non-code	api,jwt,oauth2,security
+GoogleContainerTools/distroless	23366	Starlark	yes	12	Apache-2.0	2026-12-14	code		bazel,docker
+img2threejs/img2threejs	23355	Python	yes	128	Apache-2.0	2026-12-16	code		3d,ai-agents,claude-code,computer-graphics,generative,image-to-3d
+chalk/chalk	23344	JavaScript	yes	1	MIT	2026-10-22	code		ansi,ansi-escape-codes,chalk,cli,color,commandline
+walidboulanouar/freefall	23340	Python	yes	1513	MIT	2026-12-17	code		ai-agent,claude,computer-use,desktop-agent,gemini,linux
+dotnet/maui	23326	C#	yes	1225	MIT	2026-12-17	code		android,desktop,dotnet,hacktoberfest,ios,maccatalyst
+conwnet/github1s	23319	TypeScript	yes	69	MIT	2026-12-08	code		agent,ai,ide,vscode
+go-chi/chi	23288	Go	yes	169	MIT	2026-12-07	code		api,context,go,golang,http,microservices
+pqrs-org/Karabiner-Elements	23262	C++	yes	52	Unlicense	2026-12-11	code		keyboard,macos
+chartdb/chartdb	23243	TypeScript	yes	169	AGPL-3.0	2026-12-06	code		database,db,db-migration,editor,erd,mariadb
+phoenixframework/phoenix	23241	Elixir	yes	65	MIT	2026-12-17	code		api-server,distributed,elixir,realtime,web-framework
+NVIDIA/NemoClaw	23225	Rust	yes	314	Apache-2.0	2026-12-17	code		ai-agents,deep-agents,hermes,nvidia,openclaw,openshell
+gildas-lormeau/SingleFile	23186	JavaScript	yes	62	AGPL-3.0	2026-12-17	code		annotations,archive,archiver,auto-save,browser,chrome
+magic-wormhole/magic-wormhole	23168	Python	yes	191	MIT	2026-12-10	code		
+grpc/grpc-go	23143	Go	yes	210	Apache-2.0	2026-12-17	code		dogs-over-cats,giant-robots,go,golang,grpc,hacktoberfest
+vectordotdev/vector	23126	Rust	yes	2631	MPL-2.0	2026-12-17	code		agent,cloud-native,data-transformation,datadog,etl,events
+zsh-users/zsh-syntax-highlighting	23119	Shell	yes	223	BSD-3-Clause	2026-12-12	code		screenshot,shell,syntax-highlighting,zsh,zsh-syntax-highlighting
+micro/go-micro	23078	Go	yes	7	Apache-2.0	2026-12-17	code		go,golang,micro
+wwebjs/whatsapp-web.js	23077	JavaScript	yes	125	Apache-2.0	2026-12-13	code		api,bot,bot-api,hacktoberfest,whatsapp,whatsapp-api
+DarkFlippers/unleashed-firmware	23074	C	yes	39	GPL-3.0	2026-12-16	code		alternative-firmware,cfw,custom,custom-firmware,darkflippers,firmware
+QuantConnect/Lean	23059	C#	yes	397	Apache-2.0	2026-12-17	code		algorithm,algorithmic-trading-engine,c-sharp,finance,forex,lean-engine
+tabler/tabler-icons	23054	JavaScript	yes	101	MIT	2026-12-14	code		bootstrap-icons,components,css,icon,icon-pack,icons
+wandb/openui	23015	TypeScript	yes	90	Apache-2.0	2026-11-05	code		ai,generative-ai,html-css-javascript,tailwindcss
+ag-ui-protocol/ag-ui	22953	TypeScript	yes	738	MIT	2026-12-17	code		ag-ui-protocol,agent-frontend,agent-ui,agentic-workflow,ai-agents
+mochajs/mocha	22905	JavaScript	yes	258	MIT	2026-12-17	code		bdd,browser,javascript,mocha,mochajs,node
+svg/svgo	22876	JavaScript	yes	306	MIT	2026-12-06	code		cli,hacktoberfest,javascript,minification,nodejs,optimization
+doomemacs/core	22865	Emacs Lisp	yes	314	MIT	2026-12-12	code		doomemacs,emacs,emacs-configuration,emacs-lisp,evil,vim
+websockets/ws	22858	JavaScript	yes	9	MIT	2026-12-16	code		javascript,node,nodejs,real-time,rfc-6455,websocket
+forem/forem	22850	Ruby	yes	189	AGPL-3.0	2026-12-17	code		community,discussion,feedback,hacktoberfest,open-source,rails
+wavetermdev/waveterm	22845	Go	yes	603	Apache-2.0	2026-12-11	code		command-line,developer-tools,linux,macos,productivity,terminal
+m1k1o/neko	22827	Go	yes	148	Apache-2.0	2026-12-10	code		docker,golang,media-streaming,remote-control,remote-desktop,self-hosted
+iovisor/bcc	22787	C	yes	1092	Apache-2.0	2026-12-10	code		
+jnMetaCode/agency-agents-zh	22787	Shell	yes	4	MIT	2026-12-17	code		agency-orchestrator,agent-definitions,ai-agents,ai-roles,chinese,claude
+newsnext/newsnow	22751	TypeScript	yes	141	MIT	2026-11-27	code		elegant,news
+anthropics/claude-quickstarts	22743	Python	yes	275	MIT	2026-12-14	code		
+FreeTubeApp/FreeTube	22739	Vue	yes	288	AGPL-3.0	2026-12-17	code		freetube,privacy,subscriptions,video,videos,youtube
+dipakkr/awesome-ai-engineering	22730		yes	96	MIT	2026-10-21	exclude	auto: list, tutorial or non-code	agentic-ai,ai-agents,ai-engineering,ai-projects,ai-resources,ai-tools
+livekit/livekit	22729	Go	yes	246	Apache-2.0	2026-12-17	code		golang,media-server,sfu,video,voice,voice-ai
+p0deje/Maccy	22725	Swift	yes	263	MIT	2026-12-06	code		clipboard-manager,maccy,macos
+ImranR98/Obtainium	22717	Dart	yes	399	GPL-3.0	2026-12-17	code		android,apk,apk-update,apk-updater,app-updater,automation
+google/adk-python	22698	Python	yes	709	Apache-2.0	2026-12-17	code		agent,agentic,agentic-ai,agents,agents-sdk,ai
+mack-a/v2ray-agent	22697	Shell	yes	23	AGPL-3.0	2026-12-15	code		cloudflare,grpc-cloudflare,httpupgrade,hysteria2,nginx,reality
+darkreader/darkreader	22692	TypeScript	yes	1479	MIT	2026-12-16	code		accessibility,chrome-extension,dark-mode,dark-theme,darkmode,eye-care
+lima-vm/lima	22684	Go	yes	576	Apache-2.0	2026-12-17	code		containerd,lima-vm,macos,qemu,vm
+docmost/docmost	22679	TypeScript	yes	217	AGPL-3.0	2026-12-16	code		ai,ai-agents,collaborative,confluence,document,documentation
+apache/rocketmq	22670	Java	yes	753	Apache-2.0	2026-12-16	code		cloud-native,eventing,hacktoberfest,java,messaging,rocketmq
+1jehuang/jcode	22665	Rust	yes	1150	MIT	2026-12-17	code		ai,ai-agent,ai-coding-agent,claude,cli,coding-agent
+Atlas-OS/Atlas	22651	PowerShell	yes	29	GPL-3.0	2026-12-05	code		atlas,atlasos,debloat,fps,gaming,latency
+drduh/macOS-Security-and-Privacy-Guide	22635	Shell	yes	6	MIT	2026-12-03	exclude	auto: list, tutorial or non-code	apple,checklist,disk-encryption,guide,guides,hardening
+open-ani/animeko	22635	Kotlin	yes	621	AGPL-3.0	2026-12-13	code		android,ani,anime,bangumi,bittorrent,bt
+react-bootstrap/react-bootstrap	22614	TypeScript	yes	199	MIT	2026-12-15	code		bootstrap,hacktoberfest,javascript,react,react-components,typescript
+twpayne/chezmoi	22601	Go	yes	58	MIT	2026-12-17	code		configuration,dotfile,dotfile-management,dotfile-manager,dotfile-managers,dotfiles
+typicode/lowdb	22578	TypeScript	yes	1	MIT	2026-12-14	code		database,electron,embeddable,embedded-database,javascript,json
+emberjs/ember.js	22576	JavaScript	yes	290	MIT	2026-12-17	code		ember,hacktoberfest,javascript,javascript-framework
+js-cookie/js-cookie	22552	JavaScript	yes	16	MIT	2026-11-09	code		cookie,javascript
+RustPython/RustPython	22550	Rust	yes	318	MIT	2026-12-17	code		compiler,hacktoberfest,interpreter,jit,language,python-language
+MobSF/Mobile-Security-Framework-MobSF	22540	Python	yes	2	GPL-3.0	2026-12-13	code		android-security,api-testing,apk,cwe,devsecops,dynamic-analysis
+Open-Dev-Society/OpenStock	22536	TypeScript	yes	1	AGPL-3.0	2026-12-15	code		coderabbit,inngest,nextjs,shadcn-ui,stock-market,tailwindcss
+ai-openshell/openshell	22525	Rust	yes	933	Apache-2.0	2026-12-17	code		
+react-grid-layout/react-grid-layout	22511	TypeScript	yes	0	MIT	2026-12-17	code		drag-and-drop,es2015,grid,javascript,react,resize
+winfunc/opcode	22501	TypeScript	yes	333	AGPL-3.0	2026-11-06	code		anthropic,anthropic-claude,claude,claude-4,claude-4-opus,claude-4-sonnet
+jhipster/generator-jhipster	22472	TypeScript	yes	62	Apache-2.0	2026-12-17	code		angular,cloud,docker,generator,hacktoberfest,java
+stefan-jansen/machine-learning-for-trading	22420	Jupyter Notebook	yes	0	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	algorithmic-trading,artificial-intelligence,backtesting,data-science,deep-learning,finance
+rust-lang/mdBook	22399	Rust	yes	622	MPL-2.0	2026-12-17	exclude	auto: list, tutorial or non-code	
+vueuse/vueuse	22398	TypeScript	yes	424	MIT	2026-12-16	code		composable,utility-library,vue,vue3,vueuse
+redux-saga/redux-saga	22397	JavaScript	yes	19	MIT	2026-12-16	code		effects,middleware,redux,redux-saga,sagas
+Usagi-org/ai-goofish-monitor	22374	Python	yes	80	MIT	2026-12-13	code		ai,ai-assistant,ai-tools,automation,gemini,goofish
+PHPMailer/PHPMailer	22363	PHP	yes	4	LGPL-2.1	2026-12-16	code		attachment,email,hacktoberfest,php,php-library,phpmailer
+Homebrew/homebrew-cask	22353	Ruby	yes	32	BSD-2-Clause	2026-12-17	code		cask,hacktoberfest,homebrew
+appium/appium	22349	TypeScript	yes	44	Apache-2.0	2026-12-17	code		android,appium,automation,ios,macos,test-automation
+meta/flow	22327	Rust	yes	357	MIT	2026-12-17	code		
+open-jarvis/OpenJarvis	22318	Python	yes	159	Apache-2.0	2026-12-17	code		
+redis/go-redis	22305	Go	yes	102	BSD-2-Clause	2026-12-17	code		go,golang,redis,redis-client,redis-cluster
+palantir/blueprint	22300	TypeScript	yes	1081	Apache-2.0	2026-12-17	code		blueprint,components,design,lerna,octo-correct-managed,react
+huggingface/datasets	22261	Python	yes	1857	Apache-2.0	2026-12-17	code		ai,arrow,artificial-intelligence,audio,bioinformatics,computer-vision
+bggRGjQaUbCoE/PiliPlus	22259	Dart	yes	594	GPL-3.0	2026-12-16	code		android,flutter,ios,linux-desktop,macos,windows
+microsoft/unilm	22259	Python	yes	690	MIT	2026-12-16	code		beit,beit-3,bitnet,deepnet,document-ai,foundation-models
+desktop/desktop	22245	TypeScript	yes	1137	MIT	2026-12-17	code		electron,git,github,github-desktop,typescript
+MLEveryday/100-Days-Of-ML-Code	22244	Python	yes	18	MIT	2026-10-24	exclude	auto: list, tutorial or non-code	100-days-of-ml-code,chinese-simplified,deep-learning,infographics,jupyter-notebook,keras
+t4t5/sweetalert	22222	TypeScript	yes	200	MIT	2026-12-07	code		alert,dialog,javascript,modal,popup,sweetalert
+android/nowinandroid	22212	Kotlin	yes	258	Apache-2.0	2026-12-17	code		android,jetpack-compose,kotlin,sample
+react/react-native-web	22199	TypeScript	yes	40	MIT	2026-12-17	code		cross-platform,css-in-js,react,react-components,react-dom,react-native
+postcss/autoprefixer	22190	JavaScript	yes	37	MIT	2026-12-16	code		css,postcss-plugins,prefixer
+tornadoweb/tornado	22185	Python	yes	189	Apache-2.0	2026-12-15	code		asynchronous,python
+jarun/nnn	22183	C	yes	1	BSD-2-Clause	2026-12-12	code		android,batch-rename,c,cli,command-line,developer-tools
+tiann/KernelSU	22152	Kotlin	yes	92	GPL-3.0	2026-12-16	code		android,kernel,kernelsu,root,su
+gleam-lang/gleam	22134	Rust	yes	231	Apache-2.0	2026-12-16	code		compiler,erlang,gleam,programming-language,statically-typed
+netbox-community/netbox	22130	Python	yes	259	Apache-2.0	2026-12-17	code		cabling,dcim,django,infrastructure-management,ipam,netbox
+dockur/macos	22121	Shell	yes	18	MIT	2026-11-12	code		docker,docker-container,mac,macos,macos-virtual-machine,macos-vm
+matomo-org/matomo	22101	PHP	yes	2385	GPL-3.0	2026-12-17	code		analytics,growth,hacktoberfest,intranet,log,marketing
+markdown-it/markdown-it	22089	TypeScript	yes	17	MIT	2026-12-15	code		commonmark,javascript,markdown
+QwikDev/qwik	22081	TypeScript	yes	202	MIT	2026-12-16	code		framework,hacktoberfest,javascript,web
+dotnet/core	22074	PowerShell	yes	376	MIT	2026-12-15	code		dotnet,dotnet-core
+recommenders-team/recommenders	22042	Python	yes	231	MIT	2026-12-14	exclude	auto: list, tutorial or non-code	ai,artificial-intelligence,data-science,deep-learning,jupyter-notebook,kubernetes
+huggingface/peft	22028	Python	yes	137	Apache-2.0	2026-12-16	code		adapter,diffusion,fine-tuning,llm,lora,parameter-efficient-learning
+tangency-labs/solidcraft	21985	Rust	yes	6507	Apache-2.0	2026-12-17	code		3d-modeling,brep,cad,egui,mcp,parametric-cad
+AnthonyCalandra/modern-cpp-features	21977		yes	4	MIT	2026-10-24	exclude	auto: list, tutorial or non-code	cpp,cpp11,cpp14,cpp17,cpp20,cpp23
+EastWorld/wechat-app-mall	21976	JavaScript	yes	1	Apache-2.0	2026-12-16	code		
+Evil0ctal/Douyin_TikTok_Download_API	21956	Python	yes	5	Apache-2.0	2026-12-06	code		crawler,data-collection,douyin,douyin-api,downloader,fastapi
+jart/cosmopolitan	21944	C	yes	212	ISC	2026-12-15	code		bios,containers,darwin,efi,freebsd,libc
+putyy/res-downloader	21935	Go	yes	22	Apache-2.0	2026-11-23	code		douyin,kuaishou,res-downloader,wechat,wechat-video,xiaohongshu
+lit/lit	21935	TypeScript	yes	767	BSD-3-Clause	2026-12-17	code		html-templates,lit,lit-element,lit-html
+chriskiehl/Gooey	21901	Python	yes	175	MIT	2026-11-19	code		
+lewagon/dotfiles	21891	Shell	yes	5	MIT	2026-10-23	code		
+aidenybai/react-scan	21882	TypeScript	yes	77	MIT	2026-12-11	code		javascript,react,react-dom,react-scan,rendering
+elunez/eladmin	21877	Java	yes	1	Apache-2.0	2026-12-17	code		admin,eladmin,element-ui,jpa,jwt,redis
+dgraph-io/dgraph	21859	Go	yes	134	Apache-2.0	2026-12-17	code		database,distributed,go,knowledge-graph
+onnx/onnx	21858	Python	yes	415	Apache-2.0	2026-12-17	code		ai,artificial-intelligence,deep-learning,deep-neural-networks,dnn,keras
+bee-san/Ciphey	21841	Rust	yes	81	MIT	2026-12-14	code		artificial-intelligence,cipher,cpp,cryptography,ctf,ctf-tools
+eclipse-theia/theia	21841	TypeScript	yes	1522	EPL-2.0	2026-12-17	code		agent-skills,agentic-ai,ai,ai-agents,ai-harness,ai-native
+AI4Finance-Foundation/FinGPT	21818	Jupyter Notebook	yes	49	MIT	2026-12-15	code		chatgpt,finance,fingpt,fintech,large-language-models,machine-learning
+hummingbot/hummingbot	21770	Python	yes	167	Apache-2.0	2026-12-09	code		ai-agents,algotrading,arbitrage,backtesting,binance,bitcoin
+pydantic/pydantic-ai	21750	Python	yes	2908	MIT	2026-12-17	code		agent-framework,genai,harness,harness-engineering,llm,pydantic
+git-tips/tips	21715	JavaScript	yes	5	MIT	2026-10-31	code		git,tips,tips-and-tricks
+datalab-to/surya	21687	Python	yes	8	Apache-2.0	2026-12-17	code		deep-learning,document-ai,document-parsing,layout-analysis,multilingual-ocr,ocr
+rockerBOO/awesome-neovim	21673	Shell	yes	17	CC0-1.0	2026-12-14	exclude	auto: list, tutorial or non-code	awesome,awesome-list,neovim,neovim-plugins,nvim-lua
+game1024/OpenSpeedy	21655	TypeScript	yes	2	GPL-3.0	2026-12-13	code		gamedev,gamemod,pc,rust,speed-engine,tauri
+catchorg/Catch2	21654	C++	yes	496	BSL-1.0	2026-12-15	code		bdd,cpp,cpp14,framework,no-dependencies,tdd
+SBoudrias/Inquirer.js	21649	TypeScript	yes	20	MIT	2026-12-17	code		cli,command-line,javascript,javascript-library,node-js,nodejs
+leptos-rs/leptos	21642	Rust	yes	117	MIT	2026-12-17	code		dom,fine-grained,isomorphic,reactive,rust,ssr
+xbmc/xbmc	21640	C++	yes	683	GPL-2.0	2026-12-17	code		android,c-plus-plus,entertainment-hub,hacktoberfest,home-theater,ios
+rough-stuff/rough	21633	HTML	yes	44	MIT	2026-12-15	code		canvas,draw,graphics,html5-canvas,svg,svg-path
+charmbracelet/vhs	21624	Go	yes	172	MIT	2026-12-16	code		ascii,cli,command-line,gif,recording,terminal
+containerd/containerd	21610	Go	yes	590	Apache-2.0	2026-12-17	code		cncf,containerd,containers,cri,docker,hacktoberfest
+ColorlibHQ/gentelella	21598	HTML	yes	4	MIT	2026-12-08	code		admin,admin-dashboard,admin-dashboard-template,admin-dashboard-ui,admin-panel,admin-template
+vulhub/vulhub	21589	Dockerfile	yes	58	MIT	2026-12-16	code		docker,docker-compose,dockerfile,vulhub,vulnerability-environment
+huggingface/candle	21564	Rust	yes	1105	Apache-2.0	2026-12-17	code		
+magnitudedev/magnitude	21532	Rust	yes	109	Apache-2.0	2026-12-17	code		
+CarGuo/GSYVideoPlayer	21531	Java	yes	17	Apache-2.0	2026-12-16	code		16k,android,exoplayer,ffmpeg,gsy,ijkplayer
+samber/lo	21459	Go	yes	298	MIT	2026-12-16	code		constraints,contract,filterable,foldable,functional,generics
+vitessio/vitess	21455	Go	yes	1365	Apache-2.0	2026-12-17	code		cncf,database-cluster,kubernetes,mysql,shard,vitess
+Renhuai123/ziwei-doushu	21447	TypeScript	yes	11	MIT	2026-12-15	code		bazi,chinese-astrology,divination,fortune-telling,nextjs,open-source
+xtermjs/xterm.js	21445	TypeScript	yes	402	MIT	2026-12-07	code		console,development,javascript,pty,ssh,terminal
+RasaHQ/rasa	21420	Python	yes	163	Apache-2.0	2026-12-13	code		bot,bot-framework,botkit,bots,chatbot,chatbots
+pmndrs/jotai	21406	TypeScript	yes	2	MIT	2026-12-01	code		atomic,hacktoberfest,management,react,state
+valeriansaliou/sonic	21405	Rust	yes	52	MPL-2.0	2026-12-07	code		backend,database,graph,index,infrastructure,rust
+parse-community/parse-server	21398	JavaScript	yes	633	Apache-2.0	2026-12-17	code		baas,backend,file-storage,graphql,graphql-api,graphql-relay
+Seldaek/monolog	21390	PHP	yes	3	MIT	2026-12-15	code		hacktoberfest,logger,logging,php,psr-3
+nats-io/nats-server	21374	Go	yes	496	Apache-2.0	2026-12-17	code		cloud,cloud-computing,cloud-native,connected-vehicle,distributed-systems,edge
+openai/math	21372	Lean	no	0	Apache-2.0	2026-12-15	code		
+modelscope/FunASR	21333	Python	yes	77	MIT	2026-12-16	code		asr,audio,chinese,emotion-recognition,funasr,mcp-server
+wasmerio/wasmer	21311	Rust	yes	170	MIT	2026-12-04	code		emscripten,linux,macos,rust,wasi,wasix
+GoogleCloudPlatform/microservices-demo	21278	Go	yes	37	Apache-2.0	2026-12-16	code		gcp,gke,google-cloud,grpc,istio,kubernetes
+apify/apify-mcp-server	21257	TypeScript	yes	297	MIT	2026-12-17	code		agents,ai,mcp,mcp-server
+Loyalsoldier/v2ray-rules-dat	21239		yes	10	GPL-3.0	2026-12-16	exclude	auto: list, tutorial or non-code	adblock,adguard,anticensorship,chinalist,dnsmasq,easylist
+allinurl/goaccess	21216	C	yes	448	MIT	2026-12-13	code		analytics,apache,c,caddy,cli,command-line
+TranslucentTB/TranslucentTB	21210	C++	yes	324	GPL-3.0	2026-12-10	code		acrylic,aero,blur,customization,discord,fluent-design
+gravitational/teleport	21207	Go	yes	3267	AGPL-3.0	2026-12-11	code		audit,bastion,certificate,cluster,database-access,firewall
+monkeytypegame/monkeytype	21201	TypeScript	yes	330	GPL-3.0	2026-12-17	code		monkeytype,typingtest
+wekan/wekan	21190	JavaScript	yes	2	MIT	2026-12-17	code		docker-image,foss,javascript,kanban,meteor,real-time
+qax-os/excelize	21189	Go	yes	185	BSD-3-Clause	2026-12-17	code		agent,ai,analytics,chart,ecma-376,excel
+EthicalML/awesome-production-machine-learning	21164		yes	50	MIT	2026-12-04	exclude	auto: list, tutorial or non-code	awesome,awesome-list,data-mining,deep-learning,explainability,interpretability
+SwiftGGTeam/the-swift-programming-language-in-chinese	21149	Markdown	yes	0	Apache-2.0	2026-12-05	exclude	auto: list, tutorial or non-code	swift
+milanm/DevOps-Roadmap	21120		yes	11	Apache-2.0	2026-11-23	exclude	auto: list, tutorial or non-code	aws,azure,computer-science,continous-delivery,continuous-integration,developer-roadmap
+SWE-agent/SWE-agent	21002	Python	yes	196	MIT	2026-12-14	code		agent,agent-based-model,ai,cybersecurity,developer-tools,llm
+wanshuiyin/Auto-claude-code-research-in-sleep	21001	Python	yes	82	MIT	2026-12-15	code		ai-research,ai-tools,aris,autonomous-agent,claude,claude-code
+danielmiessler/LifeOS	20975	TypeScript	yes	178	MIT	2026-12-13	code		ai,ai-harness,augmentation,coding,humans,intent-engineering
+voyager-crew/voyager	20971	TypeScript	yes	13	GPL-3.0	2026-12-17	code		ai-studio,browser-extension,bun,chat-management,chatgpt,chrome-extension
+bee-san/RustScan	20958	Rust	yes	32	GPL-3.0	2026-12-07	code		docker,hacking,hacktoberfest,networking,nmap,pentesting
+birobirobiro/awesome-shadcn-ui	20956	TypeScript	yes	116	MIT	2026-12-17	exclude	auto: list, tutorial or non-code	awesome,awesome-list,list,open-source,resources,shad
+sveltejs/kit	20952	JavaScript	yes	971	MIT	2026-12-17	code		svelte
+bluenviron/mediamtx	20949	Go	yes	238	MIT	2026-12-17	code		go,golang,hls,media-over-quic,media-server,moq
+mikf/gallery-dl	20916	Python	yes	1070	GPL-2.0	2026-12-04	code		danbooru,deviantart,downloader,gallery,kemono,mangadex
+google/filament	20898	C++	yes	212	Apache-2.0	2026-12-17	code		3d-graphics,android,gltf,gltf-viewer,graphics,metal
+qmk/qmk_firmware	20870	C	yes	595	GPL-2.0	2026-12-17	code		atmel-avr,c,c-plus-plus,clueboard,ergodox-ez,keyboard-firmware
+videolan/vlc	20858	C	no	2	GPL-2.0	2026-12-17	code		c,framework,gplv2,lgpl,multimedia,open-source
+DrewThomasson/ebook2audiobook	20846	Python	yes	1	Apache-2.0	2026-12-16	exclude	auto: list, tutorial or non-code	audiobook,audiobooks,chinese,colab-notebook,docker,english
+apache/shardingsphere	20845	Java	yes	263	Apache-2.0	2026-12-15	code		bigdata,data-encryption,data-pipeline,database,database-cluster,database-gateway
+fullcalendar/fullcalendar	20840	TypeScript	yes	1095	MIT	2026-12-17	code		calendar,event,full-sized
+avajs/ava	20819	JavaScript	yes	65	MIT	2026-12-16	code		assert,async,async-functions,ava,cli,cli-app
+dotnet/roslyn	20810	C#	yes	6820	MIT	2026-12-17	code		csharp,hacktoberfest,roslyn,visual-basic,visual-studio
+pure-admin/vue-pure-admin	20792	Vue	yes	2	MIT	2026-12-08	code		admin,element-plus,esm,pinia,tailwindcss,typescript
+wagtail/wagtail	20785	Python	yes	1025	BSD-3-Clause	2026-12-17	code		cms,django,hacktoberfest,python,wagtail
+triton-lang/triton	20771	MLIR	yes	1528	MIT	2026-12-17	code		
+jasontaylordev/CleanArchitecture	20758	C#	yes	13	MIT	2026-12-17	code		angular,asp-net,aspire,clean-architecture,dotnet,entity-framework
+gofr-dev/gofr	20750	Go	yes	314	Apache-2.0	2026-12-17	code		framework,go,go-framework,golang,golang-framework,grpc
+iDvel/rime-ice	20750	Lua	yes	10	GPL-3.0	2026-12-14	code		rime,rime-config,rime-custom,rime-schema,rime-squirrel,rime-weasel
+antonmedv/fx	20748	Go	yes	18	MIT	2026-12-06	code		cli,command-line,json,tui
+linkwarden/linkwarden	20715	TypeScript	yes	355	AGPL-3.0	2026-12-17	code		bookmark,bookmark-manager,collaboration,nextjs,react-native,read-it-later
+refactoringhq/tolaria	20713	TypeScript	yes	85	AGPL-3.0	2026-12-17	code		
+astral-sh/ty	20690	Python	yes	1068	MIT	2026-12-17	code		
+toml-lang/toml	20686		yes	5	MIT	2026-11-09	exclude	auto: list, tutorial or non-code	
+RPCS3/rpcs3	20649	C++	yes	1076	GPL-2.0	2026-12-16	code		assembly-language,c,cpp,emulation,emulator,llvm
+dataelement/dsh-desktop	20624	JavaScript	yes	196	MIT	2026-12-17	code		agent,apps,deepseek,deepseek-harness,deepseek-harness-desktop,desktop
+openai/gpt-oss	20617	Python	yes	183	Apache-2.0	2026-10-29	code		
+spaceship-prompt/spaceship-prompt	20615	Shell	yes	132	MIT	2026-11-25	exclude	auto: list, tutorial or non-code	oh-my-zsh,prompt,shell,shell-prompt,shell-theme,spaceship
+KaTeX/KaTeX	20615	TypeScript	yes	422	MIT	2026-12-15	code		javascript,katex,latex,math,math-typesetting
+teng-lin/notebooklm-py	20608	Python	yes	26	MIT	2026-12-13	code		agentic-skill,claude-skills,gemini-notebook,gemini-notebook-api,gemini-notebook-skill,google-notebooklm
+fastapi/typer	20598	Python	yes	52	MIT	2026-12-16	code		cli,click,python,python3,shell,terminal
+brunodev85/winlator	20595	C	no	388	LGPL-2.1	2026-12-10	code		
+motdotla/dotenv	20586	JavaScript	yes	16	BSD-2-Clause	2026-11-09	code		configuration-file,dotenv,env,environment-variables,javascript,node
+Atmosphere-NX/Atmosphere	20586	C++	yes	20	GPL-2.0	2026-12-13	code		
+you-dont-need/You-Dont-Need-JavaScript	20584	HTML	yes	77	GPL-3.0	2026-12-02	code		accordion,burger-menu,carousel,counter,css,font
+rrweb-io/rrweb	20564	TypeScript	yes	462	MIT	2026-12-16	code		fullstory,hotjar,logrocket,recorder,session-replay
+apache/casbin	20559	Go	yes	33	Apache-2.0	2026-12-15	code		abac,access-control,acl,apache,auth,authentication
+meta/prophet	20555	Python	yes	468	MIT	2026-12-07	code		forecasting,python,r
+krisk/Fuse	20554	JavaScript	yes	7	Apache-2.0	2026-12-15	code		bitap,javascript,lightweight-fuzzy-search,weighted-search
+crystal-lang/crystal	20544	Crystal	yes	2124	Apache-2.0	2026-12-17	code		compiler,crystal,crystal-language,hacktoberfest,programming-language
+bokeh/bokeh	20514	TypeScript	yes	813	BSD-3-Clause	2026-12-17	code		bokeh,data-visualisation,interactive-plots,javascript,jupyter,notebooks
+lively-community/lively	20507	C#	yes	422	GPL-3.0	2026-12-02	code		csharp,desktop,desktop-wallpaper,dynamic-desktop,dynamic-wallpaper,fluent-design
+pluja/awesome-privacy	20494	TypeScript	yes	0	CC0-1.0	2026-12-15	exclude	auto: list, tutorial or non-code	alternatives,apps,awesome,awesome-list,degoogle,gafam
+eosphoros-ai/DB-GPT	20425	Python	yes	592	MIT	2026-12-16	code		agents,bgi,database,deepseek,gpt,gpt-4
+mybatis/mybatis-3	20425	Java	yes	227	Apache-2.0	2026-12-16	code		java,mybatis,sql
+NVIDIA/auto-ontology	20408	Python	yes	401	Apache-2.0	2026-12-17	code		
+didi/DoKit	20404	Java	yes	277	Apache-2.0	2026-11-16	code		android,ios,miniapp,mockgps,monitoring,performance
+rizinorg/cutter	20399	C++	yes	501	GPL-3.0	2026-12-15	code		cutter,debugger,gui,reverse-engineering,security
+firecrawl/pdf-inspector	20397	Rust	yes	299	MIT	2026-12-10	code		markdown,nodejs,ocr-routing,pdf,pdf-classification,pdf-extraction
+graphql/graphql-js	20361	TypeScript	yes	118	MIT	2026-12-14	code		graphql,graphql-js
+gvisor/gvisor	20338	Go	yes	1293	Apache-2.0	2026-12-17	code		cncf,containers,docker,kernel,kubernetes,linux
+sandboxie-plus/Sandboxie	20320	C++	yes	778	GPL-3.0	2026-12-17	code		
+confident-ai/deepeval	20303	Python	yes	1138	Apache-2.0	2026-12-15	code		evaluation-framework,evaluation-metrics,llm-evaluation,llm-evaluation-framework,llm-evaluation-metrics,python
+moonlight-stream/moonlight-qt	20281	C++	yes	611	GPL-3.0	2026-12-16	code		gamestream,linux-app,macos-app,moonlight,nvidia,qt
+keploy/keploy	20261	Go	yes	892	Apache-2.0	2026-12-17	code		agentic-ai,ai-testing-tool,api-testing,code-quality,mock,mock-data-generator
+go-playground/validator	20250	Go	yes	375	MIT	2026-12-17	code		error-handling,translation,validation
+ahmedkhaleel2004/gitdiagram	20223	TypeScript	yes	61	MIT	2026-12-16	code		ai,architecture-diagram,code,code-visualization,codebase-visualization,developer-tools
+lyswhut/lx-music-mobile	20220	TypeScript	yes	851	Apache-2.0	2026-12-12	code		javascript,music-player,react-native-app
+whyour/qinglong	20187	JavaScript	yes	66	Apache-2.0	2026-12-16	code		crontab,docker,javascript,python,shell,task-manager
+dailydotdev/daily	20185	JavaScript	yes	10	AGPL-3.0	2026-12-13	code		ai,ai-news,browser-extension,chrome-extension,community,developer-marketing
+nexu-io/openmotion	20167	TypeScript	yes	177	Apache-2.0	2026-12-17	code		agent-skills,ai,ai-agents,animation,claude-code,codex
+vercel-labs/json-render	20139	TypeScript	yes	108	Apache-2.0	2026-12-17	code		
+jianchang512/pyvideotrans	20124	Python	yes	17	GPL-3.0	2026-12-17	code		speech-to-text,stt,subtitle-translation,text-to-speech,tts,video-transition
+camsong/You-Dont-Need-jQuery	20115	JavaScript	yes	2	MIT	2026-12-16	code		
+ActivityWatch/activitywatch	20113	Python	yes	146	MPL-2.0	2026-12-16	code		activitywatch,afk,analytics,app,cross-platform,dashboard
+11ty/buildawesome	20089	JavaScript	yes	16	MIT	2026-12-16	exclude	auto: list, tutorial or non-code	blog-engine,documentation-tool,eleventy,javascript,static-site-generator,templates
+resend/react-email	20072	TypeScript	yes	41	MIT	2026-12-17	code		email,hacktoberfest
+sebastianbergmann/phpunit	20070	PHP	yes	14	BSD-3-Clause	2026-12-17	code		php,phpunit,testing-tools
+janestreet/agent_skills	20051		yes	5	MIT	2026-11-30	exclude	auto: list, tutorial or non-code	
+microsoft/SkillOpt	20039	Python	yes	117	MIT	2026-12-17	code		agent-skills,agentopt,ai-agents,llm-agents,prompt-optimization,self-evolving-agents
+huggingface/trl	20033	Python	yes	297	Apache-2.0	2026-12-17	code		
+storytold/filmcraft	20024	Rust	yes	2706	Apache-2.0	2026-12-17	code		art,rust,video,video-editing,video-editor,video-processing
+basecamp/trix	20023	JavaScript	yes	193	MIT	2026-12-12	code		custom-elements,editor,javascript,rich-text-editor,text-editor,wysiwyg
+grpc-ecosystem/grpc-gateway	20019	Go	yes	122	BSD-3-Clause	2026-12-17	code		go,grpc,grpc-gateway,openapi,rest-api,restful-api
