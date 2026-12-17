@@ -103,12 +103,9 @@ def gate(repo, lang, x, user):
         reasons.append("AI contributions banned")
     if approved_only:
         reasons.append("approved-contributors list without us")
-    if share != "" and share < 0.15:
-        reasons.append(f"outside PRs rarely merge ({share})")
-    if med != "" and med > 45:
-        reasons.append(f"slow to merge ({med} days)")
-    if plat in ("windows", "macos", "macos/ios", "ios"):
-        reasons.append(f"needs {plat}")
+    # merge share and days to merge are information only: they never block (user, 2026-12-17)
+    if plat:
+        rules.append(f"needs {plat} to run: use CI")
     if ai == "human-text":
         rules.append("human-written text")
     if ai == "disclose":
