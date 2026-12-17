@@ -6,14 +6,16 @@ It reads public GitHub data only. It runs on GitHub Actions in this repository, 
 
 ## Status
 
-Phases 0 to 2 of 6 are live. The fresh-lead producer (`scripts/fresh_feed.py`) runs every 3 hours on GitHub Actions and publishes the feed to the `feed` branch. The weekly trends job and the tuning job are not built yet.
+The fresh-lead producer, the star-ranked universe, the backlog scan and the repo gate table are live on GitHub Actions and publish to the `feed` branch. The tuning job is not built yet.
 
 ## How it works
 
 | Piece | When | Output |
 |---|---|---|
 | `radar-fresh` (live) | every 3 hours | `latest.json` and `latest.md` on the `feed` branch, plus a 14-day archive |
-| `radar-trends` (planned) | weekly | the repository universe, ranked by star velocity and outside merges |
+| `radar-trends` (live) | weekly, Monday | `universe.tsv`: every active, OSI-licensed repository with 20000 or more stars, descending by stars, lists and tutorials marked as excluded (`universe-exclude.tsv`) |
+| `radar-backlog` (live) | 4 times a day, one quarter of the universe each | `backlog.json` and `backlog.md`: open, unassigned issues with no linked pull request, typed as bug, feature, docs or chore, in lanes WANTED, CONFIRMED-BUG, FEATURE, AGED and OPEN, global top 60 |
+| `radar-gates` (live) | weekly, Tuesday | `gates.tsv`: per repository the AI policy class, assignment-first, CLA or DCO, outside merge share and days to merge (information only), build weight and platform, with a verdict. Only an AI ban or an approved-contributors list without us blocks |
 | `radar-tune` (planned) | weekly and monthly | a funnel report and proposed parameter changes |
 
 The producer reads the public GitHub events dataset for issues opened, labeled or reopened in the last 72 hours, checks repository facts and linked pull requests through GraphQL, applies the hard filters, enriches the shortlist and scores it. A failed stage leaves the previous feed in place.
@@ -47,12 +49,13 @@ This repository is public, so everything in it is public.
 
 ```
 profile.json     generated settings (seeds, filters, labels)
-scripts/         fresh_feed.py, the producer
-(feed branch)    latest.json, latest.md, archive/ (14 days)
+scripts/         fresh_feed.py, universe.py, backlog.py, gates.py (the producers)
+universe-exclude.tsv  repositories marked as lists or non-code
+(feed branch)    latest.json, latest.md, archive/ (14 days), universe.tsv, backlog.json, backlog.md, gates.tsv
 .github/         workflows, templates, rulesets
 ```
 
-Last updated: 2026-12-07
+Last updated: 2026-12-17
 
 ## Contributing
 
