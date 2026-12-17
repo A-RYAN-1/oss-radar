@@ -1,0 +1,43 @@
+name: radar-backlog
+on:
+  schedule:
+    - cron: "25 1,7,13,19 * * *"
+  workflow_dispatch:
+    inputs:
+      slice:
+        description: "Slice 0-3 (default: from the hour)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: radar-backlog
+  cancel-in-progress: false
+jobs:
+  backlog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the feed branch
+        run: |
+          git fetch origin feed
+          git worktree add feed origin/feed
+          git -C feed checkout -B feed origin/feed
+          test -f feed/universe.tsv
+      - name: Scan one slice and merge
+        timeout-minutes: 30
+        run: |
+          S="${{ github.event.inputs.slice }}"
+          if [ -z "$S" ]; then S=$(( ($(date -u +%H) / 6) % 4 )); fi
+          python3 scripts/backlog.py --feed feed --slice "$S" --of 4
+          python3 scripts/backlog.py --feed feed --merge
+      - name: Publish (only on success)
+        run: |
+          cd feed
+          git config user.name "radar"
+          git config user.email "radar@users.noreply.github.com"
+          git add backlog backlog.json backlog.md
+          git commit -m "backlog: $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3; do git pull --rebase origin feed && git push origin feed && break; sleep 5; done
