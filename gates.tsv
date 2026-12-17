@@ -1,0 +1,1230 @@
+repo	ai_policy	assignment_first	cla_dco	outside_merge_share	median_days_to_merge	outside_merged_30	build	size_mb	platform	verdict	why
+react/react	ok	no	yes	0.07		2	cloud	1152		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+anomalyco/opencode	human-text	no	no	0.32	0.0	12	cloud	1019		ACCEPT WITH RULE	human-written text; cloud builds only
+firecrawl/firecrawl	ok	no	no	0.35	0.4	6	light	195		ACCEPT	
+yt-dlp/yt-dlp	ok	yes	no	0.22	0.9	8	light	64		ACCEPT WITH RULE	assignment first
+microsoft/markitdown	ok	no	no	0.21	167.2	8	light	6		ACCEPT	
+tensorflow/tensorflow	ok	no	yes	0.5	0.7	30	cloud	1439		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+microsoft/vscode	ok	no	no	0.54	0.2	22	cloud	1727		ACCEPT WITH RULE	cloud builds only
+ohmyzsh/ohmyzsh	disclose	no	no	0.45	3.1	25	light	14		ACCEPT WITH RULE	disclose AI use
+ollama/ollama	ok	no	no	0.41	0.5	21	light	101		ACCEPT	
+flutter/flutter	ok	no	yes	0.47	0.1	27	cloud	482	flutter	ACCEPT WITH RULE	needs flutter to run: use CI; CLA or DCO; cloud builds only
+twbs/bootstrap	ok	no	no	0.3	8.3	9	light	325		ACCEPT	
+huggingface/transformers	ok	no	no	0.45	9.2	17	cloud	587		ACCEPT WITH RULE	cloud builds only
+clash-verge-rev/clash-verge-rev	human-text	no	no	0.47	0.2	23	light	91	windows	ACCEPT WITH RULE	needs windows to run: use CI; human-written text
+Genymobile/scrcpy	ok	no	no	0.22	11.1	8	light	9	android	ACCEPT WITH RULE	needs android to run: use CI
+langflow-ai/langflow	ok	no	no	0.18	5.1	6	cloud	1782		ACCEPT WITH RULE	cloud builds only
+Comfy-Org/ComfyUI	ok	no	no	0.42	0.6	15	light	109		ACCEPT	
+langchain-ai/langchain	ok	no	no	0.31	0.3	13	cloud	635		ACCEPT WITH RULE	cloud builds only
+vercel/next.js	human-text	no	yes	0.4	0.3	17	cloud	2608		ACCEPT WITH RULE	human-written text; CLA or DCO; cloud builds only
+microsoft/PowerToys	human-text	no	no	0.39	0.4	12	cloud	591	windows	ACCEPT WITH RULE	needs windows to run: use CI; human-written text; cloud builds only
+ytdl-org/youtube-dl	ok	no	no	0.5	1.8	30	light	64		ACCEPT	
+ggml-org/llama.cpp	disclose	no	no	0.5	0.4	28	cloud	539		ACCEPT WITH RULE	disclose AI use; cloud builds only
+openai/codex	ok	no	no	0.5	0.0	30	cloud	815		ACCEPT WITH RULE	cloud builds only
+golang/go	ok	no	no	0.03		1	cloud	474		ACCEPT WITH RULE	cloud builds only
+excalidraw/excalidraw	ok	no	no	0.12	2.5	4	light	110		ACCEPT	
+rustdesk/rustdesk	ok	no	yes	0.2	0.4	7	light	91	android	ACCEPT WITH RULE	needs android to run: use CI; CLA or DCO
+shadcn-ui/ui	ok	no	no	0.35	6.2	16	light	76		ACCEPT	
+kubernetes/kubernetes	disclose	no	yes	0.45	8.3	18	cloud	1535		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+react/react-native	ok	no	yes	0.55	0.0	27	cloud	992	ios	ACCEPT WITH RULE	needs ios to run: use CI; CLA or DCO; cloud builds only
+electron/electron	ok	no	no	0.56	0.5	24	cloud	244		ACCEPT WITH RULE	cloud builds only
+browser-use/browser-use	ok	no	no	0.12	1.5	4	light	43		ACCEPT	
+sherlock-project/sherlock	ok	no	no	0.41	9.3	21	light	19		ACCEPT	
+2dust/v2rayN	ok	no	no	0.5	0.5	30	light	51	windows	ACCEPT WITH RULE	needs windows to run: use CI
+godotengine/godot	disclose	no	no	0.38	14.1	14	cloud	1981		ACCEPT WITH RULE	disclose AI use; cloud builds only
+immich-app/immich	human-text	no	no	0.45	0.0	17	light	326		ACCEPT WITH RULE	human-written text
+rust-lang/rust	disclose	no	no	0.68	7.8	15	cloud	1059		ACCEPT WITH RULE	disclose AI use; cloud builds only
+mrdoob/three.js	ok	no	no	0.26	0.6	10	cloud	1679		ACCEPT WITH RULE	cloud builds only
+supabase/supabase	ok	no	no	0.47	0.3	23	cloud	2522		ACCEPT WITH RULE	cloud builds only
+d3/d3	ok	no	no	0.41	0.3	20	light	58		ACCEPT	
+tauri-apps/tauri	ok	no	no	0.48	3.6	26	light	114		ACCEPT	
+nexu-io/open-design	disclose	no	yes	0.5	0.6	30	cloud	3580		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+microsoft/TypeScript	ok	yes	yes	0.37	0.9	11	cloud	2870		ACCEPT WITH RULE	assignment first; CLA or DCO; cloud builds only
+tt-a1i/archify	disclose	no	no	0.35	1.2	7	cloud	1653		ACCEPT WITH RULE	disclose AI use; cloud builds only
+fatedier/frp	ok	no	no	0.22	7.5	8	light	33		ACCEPT	
+google-gemini/gemini-cli	ok	yes	yes	0.45	1.1	22	light	104		ACCEPT WITH RULE	assignment first; CLA or DCO
+D4Vinci/Scrapling	disclose	no	no	0.46	10.0	26	light	18		ACCEPT WITH RULE	disclose AI use
+axios/axios	disclose	yes	no	0.5	2.4	27	light	31		ACCEPT WITH RULE	disclose AI use; assignment first
+heygen-com/hyperframes	ok	no	no	0.17	0.1	4	cloud	576		ACCEPT WITH RULE	cloud builds only
+denoland/deno	disclose	no	no	0.2	12.6	7	cloud	254		ACCEPT WITH RULE	disclose AI use; cloud builds only
+ruvnet/RuView	ok	no	no	0.25	4.8	10	cloud	420		ACCEPT WITH RULE	cloud builds only
+microsoft/terminal	disclose	no	no	0.26	1.0	8	cloud	179	windows	ACCEPT WITH RULE	needs windows to run: use CI; disclose AI use; cloud builds only
+fastapi/fastapi	ok	no	no	0.49	0.2	27	light	59		ACCEPT	
+localsend/localsend	ok	no	no	0.33	2.1	15	light	24	flutter	ACCEPT WITH RULE	needs flutter to run: use CI
+pingdotgg/t3code	ok	no	yes	0.39	0.0	14	cloud	1918		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+NationalSecurityAgency/ghidra	ok	no	no	0.5	2.2	30	cloud	410		ACCEPT WITH RULE	cloud builds only
+microsoft/playwright	disclose	no	yes	0.43	0.2	20	light	245		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+angular/angular	ok	yes	yes	0.5	1.6	21	cloud	667		ACCEPT WITH RULE	assignment first; CLA or DCO; cloud builds only
+ant-design/ant-design	ok	no	no	0.37	0.1	16	light	278		ACCEPT	
+hacksider/Deep-Live-Cam	ok	no	no	0.5	17.5	30	light	153		ACCEPT	
+mui/material-ui	ok	yes	no	0.45	0.2	20	cloud	735		ACCEPT WITH RULE	assignment first; cloud builds only
+tailwindlabs/tailwindcss	ok	no	no	0.5	2.5	30	light	112		ACCEPT	
+vllm-project/vllm	ok	no	no	0.4	5.1	19	cloud	424		ACCEPT WITH RULE	cloud builds only
+KnowifyLab/Understand-Anything	ok	no	no	0.45	19.8	23	light	36		ACCEPT	
+odysseus-dev/odysseus	ok	no	no	0.14	39.9	5	light	54		ACCEPT	
+nvm-sh/nvm	disclose	no	yes	0.29	2.1	12	light	6		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+puppeteer/puppeteer	ok	no	no	0.46	6.9	19	cloud	1623		ACCEPT WITH RULE	cloud builds only
+OpenHands/OpenHands	human-text	no	no	0.38	0.5	11	cloud	752		ACCEPT WITH RULE	human-written text; cloud builds only
+louislam/uptime-kuma	disclose	no	no	0.38	1.4	18	light	40		ACCEPT WITH RULE	disclose AI use
+infiniflow/ragflow	disclose	no	no	0.43	0.2	20	light	205		ACCEPT WITH RULE	disclose AI use
+koala73/worldmonitor	human-text	no	yes	0.17		2	cloud	431		ACCEPT WITH RULE	human-written text; CLA or DCO; cloud builds only
+cheaper-inference/OmniRoute	disclose	no	no	0.48	8.1	28	cloud	4242		ACCEPT WITH RULE	disclose AI use; cloud builds only
+PaddlePaddle/PaddleOCR	ok	no	no	0.15	1.0	5	cloud	1911		ACCEPT WITH RULE	cloud builds only
+astral-sh/uv	ok	no	no	0.47	0.0	8	cloud	233		ACCEPT WITH RULE	cloud builds only
+home-assistant/core	human-text	no	no	0.43	0.1	21	cloud	952		ACCEPT WITH RULE	human-written text; cloud builds only
+bitcoin/bitcoin	human-text	no	yes	0.27	37.8	9	cloud	328		ACCEPT WITH RULE	human-written text; CLA or DCO; cloud builds only
+opencv/opencv	human-text	no	no	0.5	1.2	29	cloud	565		ACCEPT WITH RULE	human-written text; cloud builds only
+syncthing/syncthing	ok	no	yes	0.18	3.7	6	light	125		ACCEPT WITH RULE	CLA or DCO
+mermaid-js/mermaid	ok	no	no	0.17	0.1	5	light	363		ACCEPT	
+gohugoio/hugo	disclose	no	yes	0.13	0.1	4	light	150		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+sveltejs/svelte	ok	no	no	0.38	0.0	16	light	126		ACCEPT	
+django/django	ok	no	no	0.41	9.9	21	light	280		ACCEPT	
+rtk-ai/rtk	ok	no	yes	0.5	3.3	30	light	22		ACCEPT WITH RULE	CLA or DCO
+gin-gonic/gin	ok	no	no	0.46	18.3	26	light	10		ACCEPT	
+OpenMontageInc/OpenMontage	ok	no	yes	0.45	20.9	24	light	77		ACCEPT WITH RULE	CLA or DCO
+unclecode/crawl4ai	ok	yes	no	0.32	6.2	14	light	149		ACCEPT WITH RULE	assignment first
+career-ops-hq/career-ops	disclose	yes	no	0.08		1	light	177		ACCEPT WITH RULE	disclose AI use; assignment first
+ChatGPTNextWeb/NextChat	ok	no	no	0.46	0.0	26	light	23		ACCEPT	
+bytedance/deer-flow	ok	no	no	0.5	1.8	25	light	124		ACCEPT	
+hugohe3/ppt-master	banned	yes	no	0.5	0.3	30	light	141		BLOCKED	AI contributions banned
+junegunn/fzf	ok	no	no	0.14	1.0	5	light	9		ACCEPT	
+storytold/photocraft	ok	yes	no	0.42	0.1	21	cloud	296		ACCEPT WITH RULE	assignment first; cloud builds only
+ruvnet/ruflo	ok	yes	no	0.47	1.0	15	cloud	746		ACCEPT WITH RULE	assignment first; cloud builds only
+vitejs/vite	human-text	no	no	0.38	0.6	18	light	77		ACCEPT WITH RULE	human-written text
+jesseduffield/lazygit	ok	no	no	0.1	3.6	3	light	167		ACCEPT	
+unslothai/unsloth	ok	no	no	0.1		1	cloud	982		ACCEPT WITH RULE	cloud builds only
+microsoft/ai-agents-for-beginners	ok	no	yes	0.5	1.2	29	cloud	3743		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+Z4nzu/hackingtool	ok	no	no	0.46	1.1	26	light	6		ACCEPT	
+cathrynlavery/diagram-design	ok	yes	no	0.22	1.3	8	light	42		ACCEPT WITH RULE	assignment first
+tonsky/FiraCode	ok	no	no	0.49	0.5	29	light	89		ACCEPT	
+headroomlabs-ai/headroom	ok	no	no	0.44	18.0	20	light	115		ACCEPT	
+ventoy/Ventoy	ok	no	no	0.5	15.6	30	cloud	222	windows	ACCEPT WITH RULE	needs windows to run: use CI; cloud builds only
+spring-projects/spring-boot	ok	yes	yes	0.49	3.4	29	light	230		ACCEPT WITH RULE	assignment first; CLA or DCO
+netdata/netdata	ok	no	no	0.0		0	light	349		ACCEPT	
+abi/screenshot-to-code	ok	no	no	0.0		0	light	11		ACCEPT	
+blader/humanizer	ok	no	no	0.33	14.4	15	light	1		ACCEPT	
+hoppscotch/hoppscotch	ok	no	no	0.24	39.1	9	light	101		ACCEPT	
+obsproject/obs-studio	human-text	no	no	0.33	89.9	13	light	84		ACCEPT WITH RULE	human-written text
+usestrix/strix	ok	no	no	0.44	0.1	22	light	19		ACCEPT	
+AppFlowy-IO/AppFlowy	ok	no	no	0.47	3.9	26	light	92	flutter	ACCEPT WITH RULE	needs flutter to run: use CI
+colbymchenry/codegraph	ok	no	no	0.0		0	light	79		ACCEPT	
+caddyserver/caddy	disclose	no	yes	0.42	0.8	21	light	21		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+coder/code-server	ok	no	no	0.49	1.9	27	light	54		ACCEPT	
+anuraghazra/github-readme-stats	ok	no	no	0.35	5.8	16	light	8		ACCEPT	
+grafana/grafana	ok	no	yes	0.5	0.7	30	cloud	2207		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+tw93/Mole	ok	no	yes	0.58	0.1	30	light	326	macos	ACCEPT WITH RULE	needs macos to run: use CI; CLA or DCO
+tesseract-ocr/tesseract	ok	no	no	0.19	3.1	6	light	55		ACCEPT	
+ocornut/imgui	ok	no	yes	0.5	0.4	30	light	133		ACCEPT WITH RULE	CLA or DCO
+ZhuLinsen/daily_stock_analysis	ok	no	no	0.31	3.0	11	light	131		ACCEPT	
+jingyaogong/minimind	ok	no	no	0.5	0.7	30	light	39		ACCEPT	
+Fission-AI/OpenSpec	ok	no	no	0.5	0.2	30	light	15		ACCEPT	
+nestjs/nest	ok	no	yes	0.5	0.7	30	cloud	486		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+hiyouga/LlamaFactory	ok	no	no	0.36	2.9	15	light	14		ACCEPT	
+ai-job-search-dev/ai-job-search	disclose	no	no	0.42	2.5	22	light	6		ACCEPT WITH RULE	disclose AI use
+juliangarnier/anime	ok	no	no	0.5	30.1	29	light	182		ACCEPT	
+apache/superset	ok	no	yes	0.38	2.2	9	cloud	1603		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+Eugeny/tabby	ok	no	no	0.5	23.0	29	light	96		ACCEPT	
+typicode/json-server	ok	no	no	0.19	0.3	7	light	4		ACCEPT	
+danielmiessler/SecLists	ok	no	no	0.47	3.7	27	cloud	3686		ACCEPT WITH RULE	cloud builds only
+thedaviddias/Front-End-Checklist	ok	no	no	0.45	25.8	25	light	8		ACCEPT	
+asgeirtj/system_prompts_leaks	ok	no	no	0.48	1.1	27	light	32		ACCEPT	
+hindsightai/hindsight	ok	no	no	0.2	0.4	4	cloud	862		ACCEPT WITH RULE	cloud builds only
+HKUDS/CLI-Anything	ok	yes	no	0.47	9.7	25	light	41		ACCEPT WITH RULE	assignment first
+pallets/flask	ok	no	no	0.3	38.5	13	light	12		ACCEPT	
+nektos/act	ok	no	no	0.5	0.0	30	light	19		ACCEPT	
+dani-garcia/vaultwarden	ok	no	no	0.44	3.3	22	light	14		ACCEPT	
+moby/moby	disclose	no	yes	0.33	0.4	14	light	276		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+cline/cline	ok	no	no	0.4	2.4	20	cloud	626		ACCEPT WITH RULE	cloud builds only
+docling-project/docling	ok	no	no	0.45	10.1	25	cloud	519		ACCEPT WITH RULE	cloud builds only
+LadybirdBrowser/ladybird	ok	no	no	0.17		2	cloud	722		ACCEPT WITH RULE	cloud builds only
+shanraisshan/claude-code-best-practice	ok	no	no			0	light	83		ACCEPT	
+microsoft/AI-For-Beginners	ok	no	yes	0.32	0.1	14	cloud	1398		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+ansible/ansible	disclose	no	yes	0.19	14.7	6	light	261		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+BurntSushi/ripgrep	human-text	no	no	0.44	206.9	24	light	6		ACCEPT WITH RULE	human-written text
+Nutlope/hallmark	ok	yes	no	0.42	4.4	21	light	228		ACCEPT WITH RULE	assignment first
+swiftlang/swift	ok	no	no	0.53	0.9	26	cloud	1400	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI; cloud builds only
+mem0ai/mem0	disclose	yes	yes	0.47	1.2	27	light	68		ACCEPT WITH RULE	disclose AI use; assignment first; CLA or DCO
+concord-net/FlClash	disclose	no	no			0	light	95	flutter	ACCEPT WITH RULE	needs flutter to run: use CI; disclose AI use
+gorhill/uBlock	ok	no	no	0.44	0.4	19	light	157		ACCEPT	
+expressjs/express	ok	no	no	0.45	6.6	25	light	10		ACCEPT	
+Mintplex-Labs/anything-llm	ok	no	no	0.37	0.3	17	light	96		ACCEPT	
+openinterpreter/openinterpreter	ok	no	no	0.5	0.1	30	cloud	431		ACCEPT WITH RULE	cloud builds only
+scikit-learn/scikit-learn	ok	no	no	0.16	13.2	5	light	184		ACCEPT	
+prometheus/prometheus	disclose	no	yes	0.4	7.0	17	light	293		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+coollabsio/coolify	banned	yes	no	0.39	47.3	7	light	131		BLOCKED	AI contributions banned
+apache/echarts	ok	no	no	0.49	4.9	27	light	267		ACCEPT	
+2dust/v2rayNG	ok	no	no	0.5	1.5	30	light	265	android	ACCEPT WITH RULE	needs android to run: use CI
+ChrisTitusTech/winutil	ok	no	no	0.44	17.9	24	light	20		ACCEPT	
+chartjs/Chart.js	ok	no	no	0.14	0.4	4	light	44		ACCEPT	
+TheAlgorithms/Java	ok	no	no	0.5	0.8	30	light	8		ACCEPT	
+xtekky/gpt4free	ok	no	no	0.55	0.3	30	light	313		ACCEPT	
+meta/docusaurus	disclose	no	yes	0.43	1.8	10	cloud	1725		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+ayghri/i-have-adhd	disclose	no	no	0.48	31.8	28	light	1		ACCEPT WITH RULE	disclose AI use
+upstash/context7	ok	no	no	0.33	0.0	14	light	53		ACCEPT	
+leonardomso/33-js-concepts	ok	no	no	0.42	5.7	22	light	3		ACCEPT	
+alacritty/alacritty	ok	no	no	0.42	1.0	22	light	14	windows	ACCEPT WITH RULE	needs windows to run: use CI
+tashfeenahmed/freellmapi	ok	no	no	0.24	1.5	9	light	31		ACCEPT	
+warpdotdev/warp	ok	no	no	0.49	0.1	29	cloud	385	macos	ACCEPT WITH RULE	needs macos to run: use CI; cloud builds only
+webpack/webpack	disclose	no	no	0.19	0.3	5	cloud	453		ACCEPT WITH RULE	disclose AI use; cloud builds only
+traefik/traefik	disclose	yes	no	0.29	11.2	12	light	163		ACCEPT WITH RULE	disclose AI use; assignment first
+scrapy/scrapy	ok	no	no	0.36	4.5	17	light	33		ACCEPT	
+Raphire/Win11Debloat	ok	no	no	0.27	10.0	10	light	4	windows	ACCEPT WITH RULE	needs windows to run: use CI
+ghostty-org/ghostty	ok	no	no	0.48	0.0	23	light	95		ACCEPT	
+Niko1221/Strata	ok	no	no	0.5	1.5	30	cloud	178		ACCEPT WITH RULE	cloud builds only
+usememos/memos	ok	no	no	0.49	0.7	29	light	50		ACCEPT	
+virattt/ai-hedge-fund	ok	no	no	0.49	0.3	29	light	4		ACCEPT	
+rust-lang/rustlings	disclose	yes	no	0.48	1.4	28	light	4		ACCEPT WITH RULE	disclose AI use; assignment first
+marktext/marktext	ok	no	no	0.34	3.7	10	light	93	windows	ACCEPT WITH RULE	needs windows to run: use CI
+commaai/openpilot	ok	no	no	0.47	0.1	25	cloud	1596		ACCEPT WITH RULE	cloud builds only
+topjohnwu/Magisk	ok	no	no	0.35	11.6	16	light	64	android	ACCEPT WITH RULE	needs android to run: use CI
+bilibili/GPT-SoVITS	ok	no	no	0.5	2.1	30	light	15		ACCEPT	
+tw93/Pake	ok	no	no	0.51	1.3	30	light	87	windows	ACCEPT WITH RULE	needs windows to run: use CI
+keras-team/keras	ok	no	yes	0.28	9.6	9	light	59		ACCEPT WITH RULE	CLA or DCO
+jgraph/drawio-desktop	ok	no	no	0.5	0.0	30	light	3		ACCEPT	
+sansan0/TrendRadar	ok	no	no	0.27	8.4	11	light	36		ACCEPT	
+makeplane/plane	ok	no	no	0.33	6.7	13	light	217		ACCEPT	
+ultralytics/ultralytics	ok	no	yes	0.28	0.3	8	light	70		ACCEPT WITH RULE	CLA or DCO
+boykopovar/AnyPS5	ok	no	no	0.5	0.3	30	cloud	410		ACCEPT WITH RULE	cloud builds only
+ChromeDevTools/chrome-devtools-mcp	ok	no	yes	0.49	4.5	24	light	16		ACCEPT WITH RULE	CLA or DCO
+penpot/penpot	disclose	no	yes	0.45	1.9	22	cloud	445		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+socketio/socket.io	ok	no	no	0.5	22.2	30	light	33		ACCEPT	
+jamiepine/voicebox	ok	no	no	0.0		0	light	105		ACCEPT	
+crewAIInc/crewAI	disclose	no	no	0.49	0.2	25	light	307		ACCEPT WITH RULE	disclose AI use
+sharkdp/bat	ok	no	no	0.5	0.4	30	light	36		ACCEPT	
+rclone/rclone	ok	yes	no	0.47	14.0	27	light	257		ACCEPT WITH RULE	assignment first
+reduxjs/redux	ok	no	no	0.54	0.0	30	light	35		ACCEPT	
+FuelLabs/sway	ok	no	no	0.33	5.5	14	light	118		ACCEPT	
+starship/starship	disclose	no	no	0.38	0.4	18	light	47		ACCEPT WITH RULE	disclose AI use
+nuxt/nuxt	human-text	no	no	0.19	3.5	6	light	165		ACCEPT WITH RULE	human-written text
+MemPalace/mempalace	ok	yes	no	0.3	2.5	12	light	35		ACCEPT WITH RULE	assignment first
+router-for-me/CLIProxyAPI	ok	no	no	0.23	0.5	9	light	73		ACCEPT	
+ccch1mneyyy/dsh-Go	ok	no	no	0.0		0	cloud	1161	flutter	BLOCKED	approved-contributors list without us
+jellyfin/jellyfin	ok	no	no	0.36	29.5	17	light	78	windows	ACCEPT WITH RULE	needs windows to run: use CI
+spring-projects/spring-framework	ok	no	yes	0.48	4.5	28	light	249		ACCEPT WITH RULE	CLA or DCO
+jquery/jquery	ok	no	yes	0.2	1.6	7	light	36		ACCEPT WITH RULE	CLA or DCO
+go-gitea/gitea	disclose	no	yes	0.29	0.7	7	light	368		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+alibaba/open-code-review	disclose	yes	yes	0.5	0.8	30	light	62		ACCEPT WITH RULE	disclose AI use; assignment first; CLA or DCO
+pmndrs/zustand	ok	no	no	0.26	0.7	10	light	8		ACCEPT	
+FoundationAgents/OpenManus	ok	no	no	0.47	1.1	27	light	5		ACCEPT	
+rails/rails	ok	no	no	0.47	0.1	25	light	296		ACCEPT	
+appwrite/appwrite	ok	yes	no	0.5	1.5	4	cloud	1277	ios	ACCEPT WITH RULE	needs ios to run: use CI; assignment first; cloud builds only
+pathwaycom/serviette	ok	no	no	0.41	2.9	14	light	66		ACCEPT	
+ultralytics/yolov5	ok	no	no	0.27	1.5	11	light	18		ACCEPT	
+Textualize/rich	human-text	yes	no	0.33	3.4	14	light	49		ACCEPT WITH RULE	human-written text; assignment first
+freqtrade/freqtrade	human-text	no	no	0.48	0.2	28	cloud	816		ACCEPT WITH RULE	human-written text; cloud builds only
+typst/typst	human-text	no	no	0.29	4.5	11	light	140		ACCEPT WITH RULE	human-written text
+aaif-goose/goose	ok	no	no	0.48	8.1	26	cloud	985		ACCEPT WITH RULE	cloud builds only
+h5bp/html5-boilerplate	ok	no	no	0.42	1.8	22	light	22		ACCEPT	
+zylon-ai/private-gpt	ok	no	no	0.44	8.8	23	light	222		ACCEPT	
+JustVugg/colibri	ok	no	no	0.43	0.7	23	light	66		ACCEPT	
+FuelLabs/fuel-core	ok	no	no	0.45	4.0	24	cloud	891		ACCEPT WITH RULE	cloud builds only
+remix-run/react-router	ok	no	no	0.5	0.0	30	light	49		ACCEPT	
+PowerShell/PowerShell	ok	no	yes	0.45	3.9	9	light	110	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO
+lyswhut/lx-music-desktop	ok	no	no	0.5	2.4	30	light	90		ACCEPT	
+vercel-labs/agent-browser	ok	no	no	0.2	1.8	7	light	46		ACCEPT	
+WerWolv/ImHex	ok	no	no	0.31	32.6	13	light	55	windows	ACCEPT WITH RULE	needs windows to run: use CI
+ggml-org/whisper.cpp	human-text	no	no	0.38	5.4	16	light	56		ACCEPT WITH RULE	human-written text
+TryGhost/Ghost	ok	no	yes	0.36	0.1	16	cloud	654		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+gatsbyjs/gatsby	ok	no	no	0.5	2.7	30	cloud	1126		ACCEPT WITH RULE	cloud builds only
+herdrdev/herdr	ok	no	no	0.0		0	light	50		BLOCKED	approved-contributors list without us
+romkatv/powerlevel10k	ok	no	no	0.5	0.3	30	light	70		ACCEPT	
+vuejs/core	ok	no	no	0.17	0.2	4	light	52		ACCEPT	
+psf/requests	ok	no	yes	0.45	0.3	25	light	13		ACCEPT WITH RULE	CLA or DCO
+wagoodman/dive	ok	no	no	0.41	4.0	21	light	7		ACCEPT	
+KeygraphHQ/shannon	ok	no	no	0.04		1	light	93		ACCEPT	
+dockur/windows	ok	no	no	0.5	0.0	30	light	2	windows	ACCEPT WITH RULE	needs windows to run: use CI
+CherryHQ/cherry-studio	ok	no	yes	0.43	0.0	10	cloud	1118		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+upscayl/upscayl	ok	no	no	0.43	24.5	21	cloud	567		ACCEPT WITH RULE	cloud builds only
+mozilla/pdf.js	ok	no	no	0.47	0.6	26	light	226		ACCEPT	
+expo/expo	ok	no	no	0.38	12.1	15	cloud	3591	ios	ACCEPT WITH RULE	needs ios to run: use CI; cloud builds only
+QuantumNous/new-api	ok	no	no	0.31	13.8	13	light	101		ACCEPT	
+jesseduffield/lazydocker	ok	no	no	0.42	29.7	22	light	29		ACCEPT	
+storytold/craft-anything	ok	yes	no	0.5	3.0	27	light	32		ACCEPT WITH RULE	assignment first
+run-llama/llama_index	ok	no	no	0.5	0.2	30	cloud	571		ACCEPT WITH RULE	cloud builds only
+ionic-team/ionic-framework	ok	no	no	0.46	3.2	25	cloud	1924		ACCEPT WITH RULE	cloud builds only
+prettier/prettier	ok	no	no	0.48	0.2	27	light	182		ACCEPT	
+etcd-io/etcd	disclose	no	yes	0.32	1.9	12	light	101		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+dbeaver/dbeaver	disclose	no	no	0.38	1.6	10	light	264		ACCEPT WITH RULE	disclose AI use
+apple/container	ok	no	no	0.49	0.8	29	light	12	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+moeru-ai/airi	disclose	no	no	0.55	10.3	17	cloud	641		ACCEPT WITH RULE	disclose AI use; cloud builds only
+skylot/jadx	ok	no	no	0.52	2.6	30	light	27	android	ACCEPT WITH RULE	needs android to run: use CI
+roboflow/supervision	ok	yes	yes	0.38	0.1	17	cloud	5361		ACCEPT WITH RULE	assignment first; CLA or DCO; cloud builds only
+astral-sh/ruff	human-text	no	no	0.38	5.3	13	cloud	254		ACCEPT WITH RULE	human-written text; cloud builds only
+google/guava	ok	no	yes	0.5	0.0	30	cloud	1412		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+MHSanaei/3x-ui	ok	no	no	0.46	0.2	24	light	92		ACCEPT	
+ClickHouse/ClickHouse	disclose	no	yes	0.29	1.0	4	cloud	20723		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+ethereum/go-ethereum	ok	no	no	0.45	4.4	21	light	238		ACCEPT	
+team-spotube/spotube	ok	no	no	0.12	6.6	4	light	163	android	ACCEPT WITH RULE	needs android to run: use CI
+microsoft/qlib	ok	no	no	0.49	3.7	29	light	18		ACCEPT	
+nlohmann/json	ok	no	yes	0.49	4.1	22	cloud	324		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+justjavac/wechat-miniapp-radar	ok	no	no	0.12	1.0	4	light	2		ACCEPT	
+cypress-io/cypress	disclose	no	yes	0.19	0.7	6	cloud	610		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+tmux/tmux	ok	no	no	0.45	0.8	24	light	27		ACCEPT	
+mudler/LocalAI	disclose	yes	yes	0.53	0.1	26	light	303		ACCEPT WITH RULE	disclose AI use; assignment first; CLA or DCO
+calcom/cal.diy	ok	no	no	0.49	7.7	29	cloud	1135		ACCEPT WITH RULE	cloud builds only
+HKUDS/nanobot	ok	no	no	0.0		0	light	116		ACCEPT	
+pandas-dev/pandas	ok	no	no	0.29	1.9	11	cloud	422		ACCEPT WITH RULE	cloud builds only
+huginn/huginn	ok	no	no	0.48	1.6	26	light	12		ACCEPT	
+TanStack/query	human-text	no	no	0.15	0.0	3	light	149		ACCEPT WITH RULE	human-written text
+mastodon/mastodon	ok	no	no	0.5	0.1	30	cloud	470		ACCEPT WITH RULE	cloud builds only
+Homebrew/brew	human-text	no	no	0.21	0.1	5	light	135	macos	ACCEPT WITH RULE	needs macos to run: use CI; human-written text
+bevyengine/bevy	ok	no	no	0.47	4.2	27	cloud	181		ACCEPT WITH RULE	cloud builds only
+AlistGo/alist	ok	no	no	0.43	8.9	20	light	7		ACCEPT	
+DeusData/codebase-memory-mcp	human-text	yes	yes	0.51	0.6	28	cloud	384		ACCEPT WITH RULE	human-written text; assignment first; CLA or DCO; cloud builds only
+anthropics/claude-plugins-official	ok	no	no	0.51	0.5	30	light	22		ACCEPT	
+jgthms/bulma	ok	no	no	0.46	7.8	26	light	115		ACCEPT	
+slidevjs/slidev	ok	no	no	0.45	0.5	22	light	83		ACCEPT	
+yetone/magpie	ok	no	no	0.51	5.7	30	cloud	564	windows	ACCEPT WITH RULE	needs windows to run: use CI; cloud builds only
+paperless-ngx/paperless-ngx	disclose	no	no	0.18	1.1	6	light	238		ACCEPT WITH RULE	disclose AI use
+JuliaLang/julia	disclose	no	yes	0.21	0.4	6	light	395		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+pixijs/pixijs	ok	no	no	0.33	5.3	15	light	136		ACCEPT	
+usebruno/bruno	ok	no	no	0.32	4.4	12	light	70		ACCEPT	
+exo-explore/exo	ok	no	no	0.49	0.1	29	light	43		ACCEPT	
+jeecgboot/JeecgBoot	ok	no	no	0.52	0.7	28	light	101		ACCEPT	
+omacom/omarchy	ok	no	no	0.39	16.9	19	cloud	1315		ACCEPT WITH RULE	cloud builds only
+iamkun/dayjs	ok	no	no	0.38	4.5	18	light	6		ACCEPT	
+type-challenges/type-challenges	ok	no	no	0.49	9.5	29	light	3		ACCEPT	
+AstrBotDevs/AstrBot	ok	no	no	0.33	3.8	14	light	89		ACCEPT	
+zhayujie/CowAgent	ok	no	no	0.48	0.1	28	light	33		ACCEPT	
+nvm-windows/nvm	ok	no	yes	0.0		0	light	33	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO
+LibreChat-AI/LibreChat	disclose	yes	no	0.0		0	light	357		ACCEPT WITH RULE	disclose AI use; assignment first
+ReactiveX/RxJava	disclose	no	no	0.5	0.0	25	light	183		ACCEPT WITH RULE	disclose AI use
+acmesh-official/acme.sh	ok	no	no	0.43	6.0	23	light	9		ACCEPT	
+gogs/gogs	disclose	no	no	0.15	0.1	4	cloud	425		ACCEPT WITH RULE	disclose AI use; cloud builds only
+apache/airflow	ok	no	no	0.37	1.8	15	cloud	850		ACCEPT WITH RULE	cloud builds only
+prisma/orm	ok	yes	yes	0.45	0.1	25	light	338		ACCEPT WITH RULE	assignment first; CLA or DCO
+siyuan-note/siyuan	ok	no	no	0.5	0.2	27	cloud	896		ACCEPT WITH RULE	cloud builds only
+mitmproxy/mitmproxy	ok	no	no	0.45	0.4	24	light	68		ACCEPT	
+THU-MAIC/OpenMAIC	ok	no	no	0.4	0.3	14	light	272		ACCEPT	
+DIYgod/RSSHub	ok	no	no	0.49	0.0	28	cloud	1405		ACCEPT WITH RULE	cloud builds only
+9001/copyparty	human-text	no	yes	0.5	6.7	30	light	10		ACCEPT WITH RULE	human-written text; CLA or DCO
+Wei-Shaw/sub2api	ok	no	no	0.49	1.0	28	light	134		ACCEPT	
+cli/cli	ok	no	no	0.34	0.2	15	light	83		ACCEPT	
+iina/iina	disclose	no	no	0.41	1.0	20	light	247	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI; disclose AI use
+ifixai-ai/iFixAi	ok	no	no	0.58	2.8	30	light	30		ACCEPT	
+files-community/Files	ok	no	no	0.46	4.5	6	light	286	windows	ACCEPT WITH RULE	needs windows to run: use CI
+jgm/pandoc	ok	no	no	0.49	0.8	29	light	74		ACCEPT	
+helix-editor/helix	ok	no	no	0.49	10.0	29	light	89		ACCEPT	
+mifi/lossless-cut	ok	no	no	0.33	11.1	14	light	27		ACCEPT	
+lysine-dev/okhttp	ok	no	no	0.54	0.4	27	light	67	android	ACCEPT WITH RULE	needs android to run: use CI
+microsoft/monaco-editor	ok	no	no	0.42	8.2	21	light	139		ACCEPT	
+juanfont/headscale	human-text	no	no	0.0		0	light	76		ACCEPT WITH RULE	human-written text
+juspay/hyperswitch	ok	no	yes	0.5	2.4	30	cloud	507		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+milvus-io/milvus	disclose	no	yes	0.45	1.9	25	cloud	402		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+v2ray/v2ray-core	ok	no	no	0.5	0.0	30	light	54		ACCEPT	
+streamlit/streamlit	ok	no	no	0.32	0.0	13	cloud	1271		ACCEPT WITH RULE	cloud builds only
+vnpy/vnpy	ok	no	no	0.48	22.5	28	light	327		ACCEPT	
+reactive-resume/reactive-resume	ok	no	no	0.5	5.6	28	cloud	2369		ACCEPT WITH RULE	cloud builds only
+gkd-kit/gkd	ok	no	no	0.39	0.8	19	light	9	android	ACCEPT WITH RULE	needs android to run: use CI
+fastapi/full-stack-fastapi-template	ok	no	no	0.44	1.8	24	light	7		ACCEPT	
+langchain-ai/langgraph	ok	no	no	0.5	0.0	30	cloud	525		ACCEPT WITH RULE	cloud builds only
+zen-browser/desktop	ok	yes	no	0.52	0.2	25	cloud	5797		ACCEPT WITH RULE	assignment first; cloud builds only
+Predidit/Kazumi	ok	no	no	0.48	1.2	27	light	34	flutter	ACCEPT WITH RULE	needs flutter to run: use CI
+payloadcms/payload	ok	no	no	0.43	0.0	18	light	252		ACCEPT	
+charmbracelet/bubbletea	ok	no	no	0.41	34.2	20	light	6		ACCEPT	
+Leaflet/Leaflet	ok	no	no	0.51	0.1	29	light	61		ACCEPT	
+ziishaned/learn-regex	ok	no	no	0.47	629.7	27	light	1		ACCEPT	
+android/architecture-samples	ok	no	yes	0.41	3.8	21	light	13	android	ACCEPT WITH RULE	needs android to run: use CI; CLA or DCO
+logseq/logseq	ok	no	yes	0.12	0.0	3	cloud	486		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+google/zx	ok	yes	no	0.17	3.9	6	light	4		ACCEPT WITH RULE	assignment first
+ColorlibHQ/AdminLTE	ok	no	no	0.37	3.5	17	light	150		ACCEPT	
+Crosstalk-Solutions/project-nomad	ok	yes	no	0.38	34.1	17	light	15		ACCEPT WITH RULE	assignment first
+grpc/grpc	ok	no	yes	0.54	0.3	29	cloud	624		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+jestjs/jest	ok	no	yes	0.39	4.0	19	light	317		ACCEPT WITH RULE	CLA or DCO
+sharkdp/fd	ok	no	no	0.43	5.5	23	light	3		ACCEPT	
+ccxt/ccxt	ok	yes	no	0.22	0.6	5	cloud	8935		ACCEPT WITH RULE	assignment first; cloud builds only
+pyenv/pyenv	ok	no	no	0.48	1.4	23	light	7		ACCEPT	
+SunshineStream/Sunshine	ok	no	no	0.48	2.7	26	cloud	892		ACCEPT WITH RULE	cloud builds only
+spf13/cobra	ok	no	yes	0.42	2.4	22	light	2		ACCEPT WITH RULE	CLA or DCO
+danielmiessler/Fabric	ok	yes	no	0.45	1.4	25	light	165		ACCEPT WITH RULE	assignment first
+react-hook-form/react-hook-form	ok	no	no	0.44	0.1	23	light	32		ACCEPT	
+NaiboWang/EasySpider	ok	no	no	0.47	0.6	27	light	153		ACCEPT	
+apache/spark	ok	no	no	0.19	1.4	6	cloud	661		ACCEPT WITH RULE	cloud builds only
+AykutSarac/jsoncrack.com	ok	no	no	0.43	1.3	23	light	41		ACCEPT	
+BaaRai/ARTEX	ok	no	no	0.48	0.9	27	light	33		ACCEPT	
+colinhacks/zod	ok	no	yes	0.07		1	light	27		ACCEPT WITH RULE	CLA or DCO
+ray-project/ray	disclose	no	yes	0.46	17.0	26	cloud	876		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+Kong/kong	ok	no	no	0.5	1.3	14	light	96		ACCEPT	
+lyogavin/airllm	ok	no	no	0.53	6.1	20	light	19		ACCEPT	
+HeyPuter/puter	disclose	no	no	0.29	0.0	12	light	77		ACCEPT WITH RULE	disclose AI use
+gradio-app/gradio	ok	no	no		5.0	3	light	140		ACCEPT	
+ManimCommunity/manim	ok	no	no	0.39	3.8	19	light	51		ACCEPT	
+OpenBMB/VoxCPM	ok	no	no	0.59	2.2	29	light	4		ACCEPT	
+sxyazi/yazi	ok	no	no	0.07		2	light	10	windows	ACCEPT WITH RULE	needs windows to run: use CI
+babel/babel	human-text	no	no	0.37	1.2	16	light	153		ACCEPT WITH RULE	human-written text
+exelban/stats	ok	no	no	0.5	6.0	30	light	62	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+duckdb/duckdb	human-text	no	no	0.36	1.4	10	cloud	609		ACCEPT WITH RULE	human-written text; cloud builds only
+parcel-bundler/parcel	ok	no	no	0.32	4.5	12	light	70		ACCEPT	
+gitroomhq/postiz-app	ok	no	yes	0.03		1	light	74		ACCEPT WITH RULE	CLA or DCO
+GyulyVGC/sniffnet	disclose	no	no	0.43	0.0	23	cloud	360	windows	ACCEPT WITH RULE	needs windows to run: use CI; disclose AI use; cloud builds only
+lysine-dev/retrofit	ok	no	yes	0.48	0.0	26	light	12	android	ACCEPT WITH RULE	needs android to run: use CI; CLA or DCO
+wshobson/agents	disclose	no	no	0.42	3.3	22	light	7		ACCEPT WITH RULE	disclose AI use
+storytold/artcraft	ok	yes	no	0.19	6.8	7	cloud	1343		ACCEPT WITH RULE	assignment first; cloud builds only
+volcengine/OpenViking	ok	no	no	0.36	0.1	12	cloud	464		ACCEPT WITH RULE	cloud builds only
+hmjz100/LinkSwift	ok	no	no	0.46	1.9	11	light	1		ACCEPT	
+XTLS/Xray-core	disclose	no	no	0.36	2.4	16	light	11		ACCEPT WITH RULE	disclose AI use
+agno-agi/agno	ok	yes	no	0.49	0.5	27	light	343		ACCEPT WITH RULE	assignment first
+Donchitos/Claude-Code-Game-Studios	ok	no	no	0.0		0	light	5		ACCEPT	
+ziglang/zig	ok	no	no	0.33	5.2	14	cloud	433		ACCEPT WITH RULE	cloud builds only
+deepspeedai/DeepSpeed	ok	no	yes	0.47	2.0	25	light	250		ACCEPT WITH RULE	CLA or DCO
+lightpanda-io/browser	human-text	yes	yes	0.36	0.6	13	light	53		ACCEPT WITH RULE	human-written text; assignment first; CLA or DCO
+saadeghi/daisyui	ok	no	no	0.49	6.5	29	cloud	12194		ACCEPT WITH RULE	cloud builds only
+tinyhumansai/openhuman	human-text	no	no	0.0		0	cloud	447		ACCEPT WITH RULE	human-written text; cloud builds only
+cjpais/Handy	human-text	no	no	0.43	11.9	23	light	27		ACCEPT WITH RULE	human-written text
+FuelLabs/fuels-rs	ok	no	no	0.41	1.8	21	light	20		ACCEPT	
+mingrammer/diagrams	ok	no	no	0.46	36.0	25	light	77		ACCEPT	
+FuelLabs/fuels-ts	ok	no	no	0.49	5.2	29	light	113		ACCEPT	
+chatboxai/chatbox	ok	no	no	0.5	1.8	30	light	77		ACCEPT	
+fastlane/fastlane	ok	yes	no	0.33	1.0	9	light	86	ios	ACCEPT WITH RULE	needs ios to run: use CI; assignment first
+patchy631/ai-engineering-hub	ok	no	no	0.46	1.8	25	light	303		ACCEPT	
+Alamofire/Alamofire	human-text	no	yes	0.5	1.3	30	light	45	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI; human-written text; CLA or DCO
+ShareX/ShareX	ok	no	no	0.48	1.3	13	light	164	windows	ACCEPT WITH RULE	needs windows to run: use CI
+psf/black	ok	no	no	0.45	0.9	25	light	9		ACCEPT	
+tabler/tabler	ok	no	no	0.06		1	cloud	424		ACCEPT WITH RULE	cloud builds only
+frappe/erpnext	ok	yes	no	0.48	0.2	25	cloud	2108		ACCEPT WITH RULE	assignment first; cloud builds only
+facebookresearch/faiss	ok	no	yes	0.5	2.2	30	cloud	295		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+soxoj/maigret	ok	no	yes	0.42	0.7	22	light	44		ACCEPT WITH RULE	CLA or DCO
+anthropics/financial-services	ok	no	no	0.17	8.4	6	light	1		ACCEPT	
+nolimits4web/swiper	ok	yes	no	0.49	9.1	29	light	83		ACCEPT WITH RULE	assignment first
+php/php-src	ok	no	no	0.41	14.2	13	cloud	685		ACCEPT WITH RULE	cloud builds only
+hexojs/hexo	ok	no	no	0.37	47.0	17	light	7		ACCEPT	
+dcloudio/uni-app	ok	no	no	0.09		2	cloud	8609	ios	ACCEPT WITH RULE	needs ios to run: use CI; cloud builds only
+h4ckf0r0day/obscura	ok	yes	no	0.28	1.0	11	light	33		ACCEPT WITH RULE	assignment first
+apache/dubbo	ok	no	yes	0.49	1.1	24	light	62		ACCEPT WITH RULE	CLA or DCO
+CorentinTh/it-tools	ok	no	no	0.36	3.1	17	light	13		ACCEPT	
+TeamNewPipe/NewPipe	ok	no	no	0.39	3.8	17	light	91	android	ACCEPT WITH RULE	needs android to run: use CI
+AlexsJones/llmfit	ok	no	no	0.48	1.2	27	light	43		ACCEPT	
+hpcaitech/ColossalAI	ok	no	no	0.0		0	light	69		ACCEPT	
+ToolJet/ToolJet	ok	yes	no	0.25	14.3	3	cloud	1790		ACCEPT WITH RULE	assignment first; cloud builds only
+appsmithorg/appsmith	ok	no	no	0.48	0.1	28	cloud	805		ACCEPT WITH RULE	cloud builds only
+Yeachan-Heo/oh-my-claudecode	ok	no	no	0.0		0	light	184		ACCEPT	
+ashishpatel26/500-AI-Agents-Projects	ok	no	no	0.28	27.4	11	light	2		ACCEPT	
+VectifyAI/PageIndex	ok	no	no	0.15	0.0	3	light	33		ACCEPT	
+can1357/oh-my-pi	human-text	no	yes	0.47	1.1	27	cloud	942		ACCEPT WITH RULE	human-written text; CLA or DCO; cloud builds only
+datalab-to/marker	ok	no	no	0.45	1.9	25	light	24		ACCEPT	
+nushell/nushell	ok	no	no	0.5	0.5	30	light	74		ACCEPT	
+codewhale-hq/Codewhale	disclose	no	no	0.57	6.7	20	cloud	445		ACCEPT WITH RULE	disclose AI use; cloud builds only
+JCodesMore/ai-website-cloner-template	ok	no	no	0.23	5.3	9	light	2		ACCEPT	
+HKUDS/LightRAG	ok	no	no	0.48	0.1	28	light	116		ACCEPT	
+maboloshi/github-chinese	ok	no	no	0.48	0.4	27	light	79		ACCEPT	
+schollz/croc	ok	no	no	0.27	0.1	10	light	14		ACCEPT	
+microsoft/playwright-mcp	ok	no	yes	0.35	0.1	15	light	2		ACCEPT WITH RULE	CLA or DCO
+nwjs/nw.js	ok	no	no	0.47	12.8	26	light	133		ACCEPT	
+ajeetdsouza/zoxide	ok	no	no	0.41	4.2	21	light	5		ACCEPT	
+phaserjs/phaser	ok	no	no	0.5	86.3	30	cloud	476		ACCEPT WITH RULE	cloud builds only
+YunaiV/ruoyi-vue-pro	ok	no	no	0.5	5.3	30	light	215		ACCEPT	
+hyprwm/Hyprland	disclose	no	no	0.38	3.2	15	light	84		ACCEPT WITH RULE	disclose AI use
+tailscale/tailscale	ok	no	yes	0.36	0.8	13	light	96		ACCEPT WITH RULE	CLA or DCO
+styled-components/styled-components	ok	no	no	0.5	0.1	30	light	42		ACCEPT	
+trpc/trpc	ok	no	no	0.55	1.4	29	light	129		ACCEPT	
+umami-software/umami	ok	no	no	0.5	6.2	30	light	35		ACCEPT	
+gofiber/fiber	ok	no	no	0.41	0.5	19	light	58		ACCEPT	
+pingcap/tidb	ok	no	no	0.52	3.4	26	cloud	918		ACCEPT WITH RULE	cloud builds only
+chakra-ui/chakra-ui	ok	no	no	0.36	4.1	17	light	292		ACCEPT	
+pola-rs/polars	disclose	no	no	0.11	1.7	3	cloud	247		ACCEPT WITH RULE	disclose AI use; cloud builds only
+halo-dev/halo	ok	no	no			0	light	93		ACCEPT	
+aquasecurity/trivy	ok	no	no	0.49	6.2	29	cloud	929		ACCEPT WITH RULE	cloud builds only
+searxng/searxng	ok	no	no	0.03		1	light	128		ACCEPT	
+drawdb-io/drawdb	ok	no	no	0.44	1.9	22	light	8		ACCEPT	
+koalaman/shellcheck	ok	no	no	0.51	18.0	28	light	6		ACCEPT	
+vadimdemedes/ink	ok	no	no	0.51	0.1	30	light	2		ACCEPT	
+Kong/insomnia	ok	no	no	0.29	6.5	10	light	166		ACCEPT	
+HKUDS/Vibe-Trading	disclose	no	yes	0.4	2.4	20	light	112		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+DioxusLabs/dioxus	ok	no	no	0.11	1.7	3	light	57	ios	ACCEPT WITH RULE	needs ios to run: use CI
+go-gorm/gorm	ok	no	no	0.49	20.2	25	light	5		ACCEPT	
+sgl-project/sglang	ok	no	no	0.75	9.4	12	cloud	633		ACCEPT WITH RULE	cloud builds only
+mindsdb/mindshub	ok	no	no	0.48	0.5	27	light	275		ACCEPT	
+google/googletest	ok	no	yes	0.5	3.8	29	light	14		ACCEPT WITH RULE	CLA or DCO
+spacedriveapp/spacedrive	ok	no	yes	0.0		0	cloud	286		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+google-research/google-research	ok	no	yes	0.5	15.2	30	cloud	1192		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+freeCodeCamp/devdocs	ok	no	no	0.5	0.8	30	light	33		ACCEPT	
+google/langextract	ok	no	yes	0.17	12.8	6	light	13		ACCEPT WITH RULE	CLA or DCO
+huiyadanli/RevokeMsgPatcher	ok	no	no	0.39	0.2	9	light	4	windows	ACCEPT WITH RULE	needs windows to run: use CI
+The-Vibe-Company/quivr	ok	no	no	0.0		0	light	264		ACCEPT	
+google/leveldb	ok	no	yes	0.52	141.3	30	light	2		ACCEPT WITH RULE	CLA or DCO
+ahujasid/mcp-for-blender	ok	no	no	0.44	3.1	22	light	5		ACCEPT	
+stanfordnlp/dspy	human-text	no	no	0.06		2	light	186		ACCEPT WITH RULE	human-written text
+TriliumNext/Trilium	disclose	no	yes	0.48	1.6	28	cloud	749		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+RSSNext/Folo	ok	no	no	0.4	0.0	17	light	78		ACCEPT	
+xyflow/xyflow	ok	no	no	0.38	9.4	16	light	47		ACCEPT	
+AdguardTeam/AdGuardHome	ok	yes	no	0.49	3.0	29	light	51		ACCEPT WITH RULE	assignment first
+ueberdosis/tiptap	disclose	no	no	0.45	5.0	23	light	93		ACCEPT WITH RULE	disclose AI use
+CopilotKit/CopilotKit	ok	no	no	0.5	0.1	30	cloud	930		ACCEPT WITH RULE	cloud builds only
+docker/compose	disclose	no	yes	0.51	2.9	29	light	30		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+lapce/lapce	ok	no	no	0.31	42.0	12	light	29		ACCEPT	
+Anil-matcha/Open-Generative-AI	ok	no	no	0.47	1.9	27	light	113		ACCEPT	
+harness/harness	ok	no	yes	0.5	11.3	30	light	61		ACCEPT WITH RULE	CLA or DCO
+elementalsouls/Claude-BugHunter	ok	yes	no	0.35	0.9	16	light	8		ACCEPT WITH RULE	assignment first
+PDFMathTranslate/PDFMathTranslate	ok	no	no	0.43	7.4	22	light	230		ACCEPT	
+vorssaint/vorssaint-utils	ok	no	no	0.09	8.3	3	light	107	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+preactjs/preact	human-text	no	no	0.12	1.3	3	light	20		ACCEPT WITH RULE	human-written text
+ant-design/ant-design-pro	ok	no	no	0.46	6.5	25	light	42		ACCEPT	
+portainer/portainer	ok	no	yes	0.41	0.2	19	light	59		ACCEPT WITH RULE	CLA or DCO
+servo/servo	ok	no	no	0.43	0.4	21	cloud	2050		ACCEPT WITH RULE	cloud builds only
+pbatard/rufus	disclose	no	no	0.03		1	light	44	windows	ACCEPT WITH RULE	needs windows to run: use CI; disclose AI use
+glanceapp/glance	ok	no	no	0.5	3.8	30	light	20		ACCEPT	
+blakeblackshear/frigate	human-text	no	no	0.37	0.1	17	light	134		ACCEPT WITH RULE	human-written text
+musistudio/claude-code-router	ok	no	no	0.44	18.5	24	light	48		ACCEPT	
+istio/istio	ok	no	no	0.2	1.4	5	light	308		ACCEPT	
+dotnet/aspnetcore	ok	no	yes	0.54	11.3	13	cloud	410	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO; cloud builds only
+firecracker-microvm/firecracker	disclose	no	yes	0.46	2.4	26	light	45		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+ItzCrazyKns/Vane	ok	no	no	0.44	1.1	24	light	110		ACCEPT	
+webadderallorg/Recordly	ok	no	no	0.32	3.9	13	cloud	450	windows	ACCEPT WITH RULE	needs windows to run: use CI; cloud builds only
+agentscope-ai/QwenPaw	ok	no	no	0.26	7.2	8	light	167		ACCEPT	
+microsoft/Data-Science-For-Beginners	ok	no	yes	0.47	0.0	26	cloud	1989		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+keycloak/keycloak	disclose	no	yes	0.43	3.7	20	cloud	624		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+anthropics/knowledge-work-plugins	ok	no	no	0.38	0.5	18	light	7		ACCEPT	
+vlang/v	ok	no	no	1.0	0.2	11	light	285		ACCEPT	
+google-ai-edge/mediapipe	ok	no	yes	0.24	25.1	8	cloud	602	android	ACCEPT WITH RULE	needs android to run: use CI; CLA or DCO; cloud builds only
+block/buzz	disclose	yes	yes	0.44	1.1	22	cloud	720		ACCEPT WITH RULE	disclose AI use; assignment first; CLA or DCO; cloud builds only
+restic/restic	ok	yes	no	0.41	2.1	21	light	70		ACCEPT WITH RULE	assignment first
+Textualize/textual	human-text	no	no	0.15	3.7	5	cloud	485		ACCEPT WITH RULE	human-written text; cloud builds only
+nextcloud/server	disclose	no	yes	0.42	6.5	19	cloud	7683		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+anywhere-labs/dsh-desktop	ok	no	no	0.07		2	cloud	1415		ACCEPT WITH RULE	cloud builds only
+IceWhaleTech/CasaOS	ok	no	no	0.5	0.0	30	light	177		ACCEPT	
+agentscope-ai/agentscope	ok	yes	no	0.47	3.0	27	light	70		ACCEPT WITH RULE	assignment first
+1Panel-dev/1Panel	ok	no	no	0.26	0.9	6	light	122		ACCEPT	
+alibaba/arthas	ok	no	no	0.41	2.6	19	light	73		ACCEPT	
+DayuanJiang/next-ai-draw-io	ok	yes	no	0.33	4.2	13	light	14		ACCEPT WITH RULE	assignment first
+fastify/fastify	ok	no	yes	0.41	0.0	16	light	11		ACCEPT WITH RULE	CLA or DCO
+utmapp/UTM	disclose	no	no	0.12	0.1	4	light	51	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI; disclose AI use
+wailsapp/wails	ok	no	yes	0.45	40.4	18	cloud	601	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO; cloud builds only
+permissionlesstech/bitchat	ok	no	no	0.46	2.1	22	light	153	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+huggingface/pytorch-image-models	disclose	no	no	0.39	1.2	19	light	33		ACCEPT WITH RULE	disclose AI use
+rustfs/rustfs	ok	no	yes	0.18	0.1	3	cloud	210		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+yuliskov/SmartTube	ok	no	no	0.5	1.5	30	light	112	android	ACCEPT WITH RULE	needs android to run: use CI
+pnpm/pnpm	ok	no	no	0.25	0.2	7	cloud	323		ACCEPT WITH RULE	cloud builds only
+KnifeLemon/Filee	ok	no	no	0.37	0.2	14	light	64	windows	ACCEPT WITH RULE	needs windows to run: use CI
+jdx/mise	ok	no	no			0	cloud	182		ACCEPT WITH RULE	cloud builds only
+microsoft/graphrag	ok	no	yes	0.49	0.6	27	light	204		ACCEPT WITH RULE	CLA or DCO
+casey/just	ok	no	no	0.0		0	light	18		ACCEPT	
+solidjs/solid	ok	no	no	0.38	0.8	18	light	47		ACCEPT	
+SillyTavern/SillyTavern	ok	no	no	0.23	21.3	9	light	213		ACCEPT	
+motiondivision/motion	ok	no	no		0.2	4	cloud	1631		ACCEPT WITH RULE	cloud builds only
+jax-ml/jax	ok	no	yes	0.5	0.6	29	light	207		ACCEPT WITH RULE	CLA or DCO
+gchq/CyberChef	ok	no	yes	0.47	0.3	23	light	148		ACCEPT WITH RULE	CLA or DCO
+MetaCubeX/mihomo	ok	no	no	0.5	0.4	30	light	14		ACCEPT	
+typeorm/typeorm	ok	no	no	0.36	29.4	16	light	42		ACCEPT	
+continuedev/continue	ok	no	yes	0.5	0.2	30	cloud	852		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+zellij-org/zellij	ok	yes	no	0.42	0.1	20	cloud	380		ACCEPT WITH RULE	assignment first; cloud builds only
+FreeCAD/FreeCAD	banned	no	no	0.46	2.4	25	cloud	3012	windows	BLOCKED	AI contributions banned
+seaweedfs/seaweedfs	ok	no	no	0.63	0.2	12	light	283		ACCEPT	
+drizzle-team/drizzle-orm	ok	no	no	0.0		0	light	73		ACCEPT	
+hankcs/HanLP	ok	no	no	0.5	0.3	30	light	71		ACCEPT	
+meta/astryx	ok	no	yes	0.5	0.2	30	cloud	1441		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+dgtlmoon/changedetection.io	ok	no	no	0.23	0.4	7	light	154		ACCEPT	
+google-research/timesfm	ok	no	no	0.5	48.4	30	light	4		ACCEPT	
+geekan/HowToLiveLonger	ok	no	no	0.54	2.2	13	light	6		ACCEPT	
+NandhaKishorM/laya	ok	no	no	0.51	3.7	30	light	25		ACCEPT	
+vxcontrol/pentagi	ok	no	no	0.49	34.9	29	light	60		ACCEPT	
+trycua/cua	disclose	no	yes	0.33	0.1	15	cloud	821	windows	ACCEPT WITH RULE	needs windows to run: use CI; disclose AI use; CLA or DCO; cloud builds only
+binwiederhier/ntfy	ok	no	no	0.41	2.0	17	light	44		ACCEPT	
+kovidgoyal/kitty	ok	no	no	0.5	0.1	30	light	82		ACCEPT	
+AgriciDaniel/claude-seo	ok	no	no	0.09	43.6	3	light	12		ACCEPT	
+qdrant/qdrant	disclose	no	no	0.32	1.3	10	light	80		ACCEPT WITH RULE	disclose AI use
+lerna/lerna	ok	no	no	0.49	0.1	29	light	53		ACCEPT	
+raysan5/raylib	ok	no	no	0.5	0.7	30	cloud	412	android	ACCEPT WITH RULE	needs android to run: use CI; cloud builds only
+CloakHQ/CloakBrowser	ok	no	no	0.51	0.8	29	light	8		ACCEPT	
+lissy93/web-check	disclose	no	no	0.37	0.2	17	light	30		ACCEPT WITH RULE	disclose AI use
+junegunn/vim-plug	ok	no	no	0.43	0.9	23	light	9		ACCEPT	
+aristocratos/btop	human-text	no	no	0.48	1.2	28	light	10		ACCEPT WITH RULE	human-written text
+koajs/koa	ok	no	no	0.43	4.3	20	light	4		ACCEPT	
+ocrmypdf/OCRmyPDF	ok	no	no	0.48	5.1	28	light	71		ACCEPT	
+geekcomputers/Python	ok	no	yes	0.5	1.0	30	light	49		ACCEPT WITH RULE	CLA or DCO
+laravel/framework	ok	no	no	0.4	0.8	20	light	110		ACCEPT	
+github/github-mcp-server	ok	no	no	0.44	1.2	24	light	57		ACCEPT	
+alvarotrigo/fullPage.js	ok	no	no	0.17	0.0	6	light	17		ACCEPT	
+sahat/hackathon-starter	ok	no	no	0.47	0.0	24	light	18		ACCEPT	
+derailed/k9s	ok	no	no	0.47	0.3	27	light	68		ACCEPT	
+hiddify/hiddify-app	ok	no	no	0.41	0.4	20	light	78	flutter	ACCEPT WITH RULE	needs flutter to run: use CI
+huggingface/diffusers	ok	no	no	0.47	1.6	26	light	119		ACCEPT	
+davila7/claude-code-templates	ok	no	no	0.48	2.1	28	light	347		ACCEPT	
+netty/netty	human-text	no	yes	0.41	0.7	14	light	121		ACCEPT WITH RULE	human-written text; CLA or DCO
+backstage/backstage	ok	no	yes	0.52	0.8	23	cloud	9499		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+NginxProxyManager/nginx-proxy-manager	ok	no	no	0.46	5.7	26	light	24		ACCEPT	
+facebookresearch/detectron2	ok	yes	yes	0.0		0	light	7		ACCEPT WITH RULE	assignment first; CLA or DCO
+OpenBMB/ChatDev	ok	no	no	0.38	5.8	18	light	382		ACCEPT	
+balena-io/etcher	ok	no	no	0.45	0.2	25	light	101		ACCEPT	
+iOfficeAI/AionUi	ok	no	no	0.37	0.6	17	cloud	684		ACCEPT WITH RULE	cloud builds only
+qishibo/AnotherRedisDesktopManager	ok	no	no	0.28	0.4	11	light	7		ACCEPT	
+v2fly/v2ray-core	ok	no	no	0.5	4.8	30	light	68		ACCEPT	
+xai-org/x-algorithm	ok	no	no	0.03		1	light	10		ACCEPT	
+Fincept-Corporation/FinceptTerminal	ok	yes	no	0.5	4.5	30	cloud	809		ACCEPT WITH RULE	assignment first; cloud builds only
+78/xiaozhi-esp32	ok	no	no	0.45	1.0	25	light	13		ACCEPT	
+k3s-io/k3s	disclose	no	yes	0.42	0.2	21	cloud	579		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+SeleniumHQ/selenium	disclose	no	yes	0.58	3.7	19	cloud	2373		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+microsoft/WSL	ok	no	yes	0.56	2.4	20	light	117		ACCEPT WITH RULE	CLA or DCO
+valinet/ExplorerPatcher	ok	no	no	0.44	0.9	21	light	9		ACCEPT	
+VSCodium/vscodium	disclose	no	no	0.37	7.4	16	light	34		ACCEPT WITH RULE	disclose AI use
+nginx/nginx	ok	no	yes	0.5	16.0	29	light	75		ACCEPT WITH RULE	CLA or DCO
+shadps4-emu/shadPS4	human-text	no	no	0.43	1.1	20	light	77	windows	ACCEPT WITH RULE	needs windows to run: use CI; human-written text
+apache/kafka	disclose	no	yes	0.44	5.0	18	light	332		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+garrytan/gbrain	disclose	yes	no	0.0		0	cloud	2740		ACCEPT WITH RULE	disclose AI use; assignment first; cloud builds only
+pmndrs/react-three-fiber	ok	no	no	0.29	22.9	9	light	31		ACCEPT	
+zxing/zxing	ok	no	no	0.5	0.0	30	light	239	android	ACCEPT WITH RULE	needs android to run: use CI
+pcottle/learnGitBranching	ok	no	no	0.54	0.1	29	light	32		ACCEPT	
+python-poetry/poetry	ok	no	no	0.43	19.1	22	light	26		ACCEPT	
+pear-devs/pear-desktop	ok	no	no	0.49	0.2	29	light	25	windows	ACCEPT WITH RULE	needs windows to run: use CI
+tinygrad/tinygrad	ok	no	no	0.0		0	light	140		ACCEPT	
+swc-project/swc	ok	no	no	0.23	0.0	5	cloud	465		ACCEPT WITH RULE	cloud builds only
+explosion/spaCy	ok	no	no	0.48	25.9	26	light	200		ACCEPT	
+iOfficeAI/OfficeCLI	disclose	no	no	0.5	1.8	30	light	315	windows	ACCEPT WITH RULE	needs windows to run: use CI; disclose AI use
+gethomepage/homepage	disclose	no	no	0.41	0.0	21	light	57		ACCEPT WITH RULE	disclose AI use
+SerenityOS/serenity	ok	yes	no	0.19	19.4	6	cloud	231		ACCEPT WITH RULE	assignment first; cloud builds only
+qier222/YesPlayMusic	ok	no	no	0.21	0.0	7	light	58	flutter	ACCEPT WITH RULE	needs flutter to run: use CI
+topoteretes/cognee	ok	no	yes	0.43	0.2	16	light	310		ACCEPT WITH RULE	CLA or DCO
+tokio-rs/tokio	ok	no	no	0.36	4.5	16	light	18		ACCEPT	
+Yeachan-Heo/oh-my-codex	ok	no	no			1	light	43		ACCEPT	
+vbenjs/vue-vben-admin	ok	no	no	0.5	1.3	30	light	49		ACCEPT	
+telegramdesktop/tdesktop	ok	no	no	0.49	15.5	29	cloud	286		ACCEPT WITH RULE	cloud builds only
+projectdiscovery/nuclei	ok	no	no	0.48	5.0	28	light	51		ACCEPT	
+zeroclaw-labs/zeroclaw	disclose	no	yes	0.04		1	cloud	357		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+lutzroeder/netron	ok	no	no	0.03		1	light	104		ACCEPT	
+BigPizzaV3/CodexPlusPlus	disclose	no	no	0.5	0.8	28	light	137		ACCEPT WITH RULE	disclose AI use
+t8y2/dbx	ok	no	no	0.17	0.5	6	cloud	411		ACCEPT WITH RULE	cloud builds only
+k1tbyte/Wand-Enhancer	ok	no	no	0.46	5.0	26	light	2	windows	ACCEPT WITH RULE	needs windows to run: use CI
+baidu/Unlimited-OCR	ok	no	no	0.0		0	light	78		ACCEPT	
+getzep/graphiti	ok	no	yes	0.43	1.1	21	light	18		ACCEPT WITH RULE	CLA or DCO
+alibaba/nacos	disclose	yes	yes	0.44	5.0	20	light	114		ACCEPT WITH RULE	disclose AI use; assignment first; CLA or DCO
+jackwener/OpenCLI	ok	no	no	0.23	38.0	9	light	25		ACCEPT	
+Zackriya-Solutions/meetily	ok	no	no	0.0		0	light	46	windows	ACCEPT WITH RULE	needs windows to run: use CI
+podman-container-tools/podman	human-text	no	yes	0.49	4.8	26	light	193		ACCEPT WITH RULE	human-written text; CLA or DCO
+decolua/9router	ok	no	no	0.5	0.4	30	light	21		ACCEPT	
+remix-run/remix	ok	no	no	0.37	0.1	13	cloud	741		ACCEPT WITH RULE	cloud builds only
+zeromicro/go-zero	ok	no	no	0.5	4.8	30	light	33		ACCEPT	
+honojs/hono	ok	no	no	0.43	0.0	21	light	10		ACCEPT	
+binarywang/WxJava	ok	no	no	0.42	2.3	20	light	21		ACCEPT	
+tirth8205/code-review-graph	ok	no	yes	0.38	26.3	15	light	29		ACCEPT WITH RULE	CLA or DCO
+dandavison/delta	ok	no	no	0.32	2.1	12	light	11		ACCEPT	
+immutable-js/immutable-js	ok	no	yes	0.33	1.2	14	light	184		ACCEPT WITH RULE	CLA or DCO
+atuinsh/atuin	ok	no	no	0.2	0.6	4	light	92		ACCEPT	
+datawhalechina/self-llm	ok	no	no	0.49	1.3	26	light	215		ACCEPT	
+floating-ui/floating-ui	ok	no	no	0.38	8.1	15	light	41		ACCEPT	
+lovell/sharp	human-text	no	no	0.5	0.4	30	light	60		ACCEPT WITH RULE	human-written text
+jj-vcs/jj	disclose	no	yes	0.46	0.4	25	cloud	241		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+labstack/echo	ok	no	no	0.41	17.3	20	light	7		ACCEPT	
+emilk/egui	ok	no	no	0.22	0.8	8	light	95		ACCEPT	
+yewstack/yew	ok	no	no	0.29	3.6	12	light	22		ACCEPT	
+feder-cr/Jobs_Applier_AI_Agent	ok	no	no	0.03		1	light	138		ACCEPT	
+shadowsocks/ShadowsocksX-NG	ok	no	no	0.46	1.5	24	light	55	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+googleworkspace/cli	ok	no	yes	0.46	0.0	19	light	10		ACCEPT WITH RULE	CLA or DCO
+filamentphp/filament	ok	no	no	0.34	0.1	14	cloud	616		ACCEPT WITH RULE	cloud builds only
+dream-num/univer	ok	no	no	0.06		1	light	183		ACCEPT	
+refined-github/refined-github	ok	no	no	0.26	4.2	6	light	29		ACCEPT	
+milind-soni/OpenMausBot	ok	yes	yes	0.54	1.4	29	cloud	1022		ACCEPT WITH RULE	assignment first; CLA or DCO; cloud builds only
+deskflow/deskflow	ok	no	no	0.27	6.7	11	cloud	181		ACCEPT WITH RULE	cloud builds only
+conductor-oss/conductor	ok	no	no	0.51	1.3	27	light	75		ACCEPT	
+floci-io/floci	disclose	no	no	0.5	0.1	30	light	205		ACCEPT WITH RULE	disclose AI use
+grafana/k6	ok	no	yes	0.5	4.9	30	light	87		ACCEPT WITH RULE	CLA or DCO
+alchaincyf/huashu-design	ok	no	no	0.28	3.9	5	light	229		ACCEPT	
+meta/rocksdb	ok	no	yes	0.49	0.1	29	cloud	255		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+openai/openai-python	ok	no	no	0.5	0.1	30	light	30		ACCEPT	
+nautechsystems/nautilus_trader	disclose	no	yes	0.49	2.7	29	cloud	331		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+iced-rs/iced	ok	no	no	0.36	6.2	17	light	24		ACCEPT	
+kubernetes/minikube	ok	no	no	0.32	0.9	8	light	299		ACCEPT	
+dokku/dokku	ok	no	no	0.38	0.1	18	light	28		ACCEPT	
+supermemoryai/supermemory	ok	no	no	0.21	0.4	5	light	211		ACCEPT	
+jumpserver/jumpserver	ok	no	no	0.54	0.0	29	light	207		ACCEPT	
+mantinedev/mantine	ok	no	no	0.49	1.9	29	light	378		ACCEPT	
+hasura/graphql-engine	ok	no	yes	0.41	2.5	21	cloud	5158		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+tobi/qmd	ok	no	no	0.36	5.9	16	light	9		ACCEPT	
+langchain-ai/deepagents	ok	no	no	0.52	0.4	24	cloud	425		ACCEPT WITH RULE	cloud builds only
+alpinejs/alpine	ok	no	no	0.46	3.4	18	light	9		ACCEPT	
+codex-team/editor.js	ok	no	no	0.46	5.6	24	light	21		ACCEPT	
+AvaloniaUI/Avalonia	ok	no	yes	0.4	28.2	17	light	233	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO
+flameshot-org/flameshot	ok	no	no	0.43	2.7	23	light	27		ACCEPT	
+gitleaks/gitleaks	ok	no	no	0.44	6.4	24	light	6		ACCEPT	
+influxdata/influxdb	ok	no	yes	0.45	0.1	25	cloud	210		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+koreader/koreader	ok	no	no	0.47	1.6	24	light	74		ACCEPT	
+ianstormtaylor/slate	ok	no	no	0.49	1.1	28	light	29		ACCEPT	
+nvim-lua/kickstart.nvim	ok	no	no	0.33	9.8	15	light	1		ACCEPT	
+ReactiveX/rxjs	ok	no	no	0.38	9.5	15	light	52		ACCEPT	
+openssl/openssl	disclose	no	yes	0.07		2	cloud	379		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+wheresryan22/anatomy	ok	yes	no	0.62	0.4	23	light	13		ACCEPT WITH RULE	assignment first
+JunkFood02/Seal	ok	no	no	0.49	0.0	28	light	11	android	ACCEPT WITH RULE	needs android to run: use CI
+docsifyjs/docsify	ok	no	no	0.48	8.1	28	light	31		ACCEPT	
+ComposioHQ/composio	ok	yes	no	0.35	0.2	14	cloud	567		ACCEPT WITH RULE	assignment first; cloud builds only
+StevenBlack/hosts	ok	no	no	0.5	1.8	30	cloud	1874		ACCEPT WITH RULE	cloud builds only
+fabricjs/fabric.js	ok	yes	no	0.42	17.2	19	light	257		ACCEPT WITH RULE	assignment first
+Lightning-AI/pytorch-lightning	ok	no	no	0.44	47.6	24	light	131		ACCEPT	
+webtorrent/webtorrent	ok	no	no	0.52	1.1	27	light	53		ACCEPT	
+vercel/turborepo	ok	no	no	0.5	0.1	30	cloud	841		ACCEPT WITH RULE	cloud builds only
+symfony/symfony	ok	no	no	0.29	0.5	11	light	374		ACCEPT	
+heroui-inc/heroui	disclose	no	no	0.18	0.5	5	light	112		ACCEPT WITH RULE	disclose AI use
+QwenLM/qwen-code	disclose	no	no	0.06		1	cloud	2000		ACCEPT WITH RULE	disclose AI use; cloud builds only
+GoogleChrome/lighthouse	ok	no	yes	0.4	45.3	4	light	330		ACCEPT WITH RULE	CLA or DCO
+openai/openai-agents-python	ok	no	no	0.5	0.0	25	light	166		ACCEPT	
+parallax/jsPDF	ok	no	no	0.44	2.7	21	light	141		ACCEPT	
+nanocoai/nanoclaw	ok	no	yes	0.35	2.9	15	light	38		ACCEPT WITH RULE	CLA or DCO
+librepods-org/librepods	ok	no	no	0.48	0.9	28	light	196	android	ACCEPT WITH RULE	needs android to run: use CI
+youhunwl/TVAPP	ok	no	no	0.78	0.5	7	cloud	36356	android	ACCEPT WITH RULE	needs android to run: use CI; cloud builds only
+karakeep-app/karakeep	human-text	no	no	0.09	0.3	3	light	158		ACCEPT WITH RULE	human-written text
+opentofu/opentofu	banned	no	no	0.34	4.8	14	light	285		BLOCKED	AI contributions banned
+assafelovic/gpt-researcher	ok	no	no	0.5	12.0	30	light	58		ACCEPT	
+ente/ente	ok	no	no	0.48	0.0	24	cloud	785	flutter	ACCEPT WITH RULE	needs flutter to run: use CI; cloud builds only
+better-auth/better-auth	ok	no	no	0.4	0.1	19	light	181		ACCEPT	
+transloadit/uppy	ok	no	no	0.42	0.1	19	cloud	452		ACCEPT WITH RULE	cloud builds only
+microsoft/calculator	ok	no	yes	0.5	1.0	30	light	40	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO
+rohitg00/agentmemory	disclose	no	yes	0.07		2	light	55		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+actualbudget/actual	human-text	no	no	0.46	1.8	23	cloud	816		ACCEPT WITH RULE	human-written text; cloud builds only
+chubin/wttr.in	ok	no	no	0.39	0.3	19	light	14		ACCEPT	
+huggingface/smolagents	ok	no	no	0.32	5.3	14	light	7		ACCEPT	
+wrong-nebula/sculta	ok	no	no			0	light	30		ACCEPT	
+every-app/open-seo	ok	no	no	0.5	1.8	30	light	47		ACCEPT	
+helm/helm	ok	no	yes	0.48	0.8	28	light	30		ACCEPT WITH RULE	CLA or DCO
+guillaumemeyer/watermarks-remover	ok	no	no	0.4	16.6	20	light	2		ACCEPT	
+TelegramMessenger/Telegram-Android	ok	no	no	0.5	11.4	30	cloud	979		ACCEPT WITH RULE	cloud builds only
+statelyai/xstate	ok	no	no	0.48	5.3	16	light	275		ACCEPT	
+spf13/viper	ok	no	no	0.46	4.3	26	light	2		ACCEPT	
+layui/layui	ok	no	no	0.21	35.2	4	light	34		ACCEPT	
+meta/folly	ok	no	yes	0.36	0.0	17	light	67		ACCEPT WITH RULE	CLA or DCO
+cheeriojs/cheerio	ok	no	no	0.46	2.4	26	light	24		ACCEPT	
+kestra-io/kestra	ok	yes	no	0.43	10.8	23	light	168		ACCEPT WITH RULE	assignment first
+trailofbits/algo	ok	no	no	0.38	0.6	18	light	5		ACCEPT	
+opendataloader-project/opendataloader-pdf	ok	no	yes	0.5	0.0	30	light	90		ACCEPT WITH RULE	CLA or DCO
+Genesis-Embodied-AI/genesis-world	ok	no	no	0.05		1	light	146		ACCEPT	
+jitsi/jitsi-meet	ok	no	no	0.46	0.9	25	light	387		ACCEPT	
+sequelize/sequelize	ok	no	no	0.55	0.8	30	light	80		ACCEPT	
+community-scripts/ProxmoxVE	ok	no	no	0.28	0.1	11	light	76		ACCEPT	
+subframe7536/maple-font	ok	no	no	0.34	0.2	13	light	140		ACCEPT	
+simstudioai/sim	ok	no	yes	0.17	0.0	4	cloud	850		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+JaidedAI/EasyOCR	ok	no	no	0.5	21.5	30	light	158		ACCEPT	
+sipeed/picoclaw	human-text	yes	no	0.06		2	light	41		ACCEPT WITH RULE	human-written text; assignment first
+goharbor/harbor	ok	no	yes	0.5	1.0	27	light	262		ACCEPT WITH RULE	CLA or DCO
+trufflesecurity/trufflehog	ok	no	yes	0.5	1.0	30	light	56		ACCEPT WITH RULE	CLA or DCO
+Anuken/Mindustry	human-text	no	no	0.5	2.8	30	cloud	1967	android	ACCEPT WITH RULE	needs android to run: use CI; human-written text; cloud builds only
+plausible/analytics	ok	no	no	0.43	1.0	16	cloud	739		ACCEPT WITH RULE	cloud builds only
+micro-editor/micro	ok	no	no	0.41	2.9	21	light	14		ACCEPT	
+GopeedLab/gopeed	ok	no	no	0.41	1.5	19	light	31	windows	ACCEPT WITH RULE	needs windows to run: use CI
+google-labs-code/design.md	ok	no	yes	0.43	27.0	23	light	0		ACCEPT WITH RULE	CLA or DCO
+square/leakcanary	ok	no	no	0.18	0.5	4	light	155	android	ACCEPT WITH RULE	needs android to run: use CI
+yamadashy/repomix	ok	no	no	0.39	0.9	15	light	31		ACCEPT	
+pydantic/pydantic	ok	no	no	0.41	0.0	20	cloud	464		ACCEPT WITH RULE	cloud builds only
+authelia/authelia	ok	yes	no	0.47	0.0	17	light	94		ACCEPT WITH RULE	assignment first
+sampotts/plyr	ok	no	no	0.21	0.0	8	light	65		ACCEPT	
+maotoumao/MusicFree	ok	no	no	0.5	0.0	28	light	28		ACCEPT	
+NVIDIA/SkillSpector	ok	no	yes	0.12	6.6	4	light	20		ACCEPT WITH RULE	CLA or DCO
+asmvik/yabai	ok	no	no			0	light	7		ACCEPT	
+chroma-core/chroma	ok	no	no	0.5	0.2	30	cloud	870		ACCEPT WITH RULE	cloud builds only
+hagezi/dns-blocklists	ok	no	no			0	cloud	1297		ACCEPT WITH RULE	cloud builds only
+apolloconfig/apollo	ok	no	yes	0.26	3.9	8	light	57		ACCEPT WITH RULE	CLA or DCO
+signalapp/Signal-Android	ok	no	yes	0.5	2.6	30	cloud	2711	android	ACCEPT WITH RULE	needs android to run: use CI; CLA or DCO; cloud builds only
+alibaba/page-agent	ok	no	no	0.41	18.1	21	light	3		ACCEPT	
+yikart/AiToEarn	ok	no	no	0.5	0.0	30	light	369		ACCEPT	
+alibaba/canal	ok	no	no	0.5	35.9	29	light	22		ACCEPT	
+gastownhall/beads	ok	no	no	0.44	31.5	24	light	225		ACCEPT	
+python-telegram-bot/python-telegram-bot	ok	no	no	0.44	0.0	23	light	20		ACCEPT	
+pppscn/SmsForwarder	ok	no	no	0.6	1.4	30	cloud	460	android	ACCEPT WITH RULE	needs android to run: use CI; cloud builds only
+srbhr/Resume-Matcher	ok	no	no	0.31	1.0	11	light	179		ACCEPT	
+grafana/loki	ok	no	no	0.48	0.1	27	cloud	577		ACCEPT WITH RULE	cloud builds only
+niri-wm/niri	banned	no	no	0.5	3.7	29	light	11		BLOCKED	AI contributions banned
+composer/composer	ok	no	no	0.38	1.3	16	light	31		ACCEPT	
+huggingface/lerobot	disclose	no	no	0.3	4.5	9	light	275		ACCEPT WITH RULE	disclose AI use
+ml-explore/mlx	human-text	no	no	0.5	2.6	28	light	71		ACCEPT WITH RULE	human-written text
+ossrs/srs	ok	no	no	0.12	5.6	4	cloud	268		ACCEPT WITH RULE	cloud builds only
+requarks/wiki	ok	no	no	0.49	1.3	29	light	56		ACCEPT	
+sharkdp/hyperfine	ok	no	no	0.15	31.5	5	light	2		ACCEPT	
+nrwl/nx	ok	no	no	0.35	0.5	13	cloud	1024		ACCEPT WITH RULE	cloud builds only
+jarrodwatts/claude-hud	ok	no	no	0.56	0.0	30	light	4		ACCEPT	
+envoyproxy/envoy	disclose	no	yes	0.42	2.2	18	cloud	398		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+pmndrs/react-spring	ok	no	no	0.47	5.0	27	cloud	655		ACCEPT WITH RULE	cloud builds only
+invoke-ai/InvokeAI	ok	no	no	0.22	6.5	6	cloud	485	windows	ACCEPT WITH RULE	needs windows to run: use CI; cloud builds only
+mlflow/mlflow	disclose	no	yes	0.37	0.0	16	cloud	1501		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+ArchiveBox/ArchiveBox	ok	no	no	0.6	0.9	9	light	178		ACCEPT	
+google-research/harness2	ok	no	yes	0.39	15.9	17	light	7		ACCEPT WITH RULE	CLA or DCO
+koodo-reader/koodo-reader	ok	no	no	0.0		0	light	99		ACCEPT	
+vercel-labs/agent-desktop	disclose	no	no	0.0		0	light	80	macos	ACCEPT WITH RULE	needs macos to run: use CI; disclose AI use
+fanmingming/live	ok	no	no	0.5	0.3	30	cloud	1806		ACCEPT WITH RULE	cloud builds only
+alibaba/spring-cloud-alibaba	ok	no	no	0.34	6.3	14	light	55		ACCEPT	
+swagger-api/swagger-ui	ok	no	no	0.5	8.6	30	cloud	625		ACCEPT WITH RULE	cloud builds only
+cloudreve/cloudreve	ok	yes	yes	0.45	7.4	19	light	9		ACCEPT WITH RULE	assignment first; CLA or DCO
+dmlc/xgboost	ok	no	no	0.28	1.2	11	light	39		ACCEPT	
+reflex-dev/reflex	ok	no	no	0.32	0.1	11	light	147		ACCEPT	
+PrefectHQ/fastmcp	disclose	yes	yes	0.17	0.6	6	light	77		ACCEPT WITH RULE	disclose AI use; assignment first; CLA or DCO
+BloopAI/vibe-kanban	ok	no	no	0.1	46.7	3	light	102		ACCEPT	
+fingerprintjs/fingerprintjs	ok	no	no	0.5	8.2	30	light	4		ACCEPT	
+immerjs/immer	ok	no	no	0.38	7.1	18	light	8		ACCEPT	
+postcss/postcss	ok	no	no	0.5	0.4	30	light	11		ACCEPT	
+earthtojake/text-to-cad	ok	no	no	0.29	3.1	6	cloud	414		ACCEPT WITH RULE	cloud builds only
+getredash/redash	ok	no	no	0.29	13.1	11	light	67		ACCEPT	
+fyne-io/fyne	ok	no	no	0.39	4.2	16	light	120	ios	ACCEPT WITH RULE	needs ios to run: use CI
+Ebazhanov/linkedin-skill-assessments-quizzes	ok	no	no	0.5	0.1	30	light	152		ACCEPT	
+HumanSignal/label-studio	ok	no	no	0.38	0.1	17	cloud	2877		ACCEPT WITH RULE	cloud builds only
+microsoft/semantic-kernel	ok	no	no	0.36	49.0	16	light	106	windows	ACCEPT WITH RULE	needs windows to run: use CI
+resemble-ai/chatterbox	ok	no	no	0.46	0.1	26	light	2		ACCEPT	
+TanStack/table	ok	no	no	0.3	0.1	13	light	57		ACCEPT	
+voideditor/void	ok	no	no	0.49	0.0	29	light	55		ACCEPT	
+OthmanAdi/planning-with-files	ok	no	no	0.47	2.4	27	light	31		ACCEPT	
+NvChad/NvChad	ok	no	no	0.49	0.2	28	light	2		ACCEPT	
+vernesong/OpenClash	ok	no	no	0.5	0.4	30	cloud	50437		ACCEPT WITH RULE	cloud builds only
+deezer/spleeter	ok	no	no	0.28	16.8	11	light	9		ACCEPT	
+bagisto/bagisto	ok	yes	no	0.46	2.6	23	cloud	434		ACCEPT WITH RULE	assignment first; cloud builds only
+promptfoo/promptfoo	disclose	no	no	0.51	0.4	30	cloud	843		ACCEPT WITH RULE	disclose AI use; cloud builds only
+ungoogled-software/ungoogled-chromium	ok	no	no	0.49	2.3	29	light	19		ACCEPT	
+tj/commander.js	ok	yes	no	0.27	3.4	11	light	4		ACCEPT WITH RULE	assignment first
+charmbracelet/glow	ok	no	no	0.42	0.0	20	light	3		ACCEPT	
+cloudflare/pingora	ok	no	no	0.29	0.1	12	light	7		ACCEPT	
+BeyondDimension/SteamTools	ok	no	no	0.47	0.6	26	light	265	windows	ACCEPT WITH RULE	needs windows to run: use CI
+onlook-dev/onlook	ok	yes	no	0.5	0.0	30	light	94		ACCEPT WITH RULE	assignment first
+hcengineering/platform	ok	no	no	0.48	15.2	28	light	321		ACCEPT	
+locustio/locust	ok	no	no	0.6	4.2	29	light	39		ACCEPT	
+citrolabs/ego-lite	ok	no	no	0.48	0.0	28	light	10		ACCEPT	
+Kilo-Org/kilocode	ok	no	no	0.05		1	cloud	888		ACCEPT WITH RULE	cloud builds only
+fastai/fastai	ok	no	no	0.41	2.1	21	cloud	836		ACCEPT WITH RULE	cloud builds only
+GraphiteEditor/Graphite	human-text	no	no	0.05		1	light	69		ACCEPT WITH RULE	human-written text
+tokio-rs/axum	human-text	no	yes	0.42	25.8	21	light	6		ACCEPT WITH RULE	human-written text; CLA or DCO
+mobxjs/mobx	ok	no	no	0.38	0.2	18	light	23		ACCEPT	
+henrygd/beszel	ok	yes	no	0.41	2.9	18	light	15		ACCEPT WITH RULE	assignment first
+deepseek-ai/DeepInfer	ok	no	no	0.12	0.3	4	light	3		ACCEPT	
+caolan/async	ok	no	no	0.5	18.1	30	light	8		ACCEPT	
+jub0t/Concat	ok	no	yes	0.5	1.4	30	light	104		ACCEPT WITH RULE	CLA or DCO
+valkey-io/valkey	ok	no	yes	0.42	11.2	18	cloud	317		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+jashkenas/backbone	ok	no	no	0.33	6.9	13	light	27		ACCEPT	
+LazyVim/LazyVim	ok	no	no	0.5	28.1	30	light	5		ACCEPT	
+recharts/recharts	ok	yes	no	0.37	0.4	13	cloud	6811		ACCEPT WITH RULE	assignment first; cloud builds only
+element-plus/element-plus	human-text	no	no	0.45	0.5	25	cloud	990		ACCEPT WITH RULE	human-written text; cloud builds only
+Wox-launcher/Wox	ok	no	no	0.5	0.0	28	cloud	482		ACCEPT WITH RULE	cloud builds only
+LibreSpark/LibreTV	ok	no	no	0.4	0.8	20	light	4		ACCEPT	
+Devolutions/UniGetUI	ok	no	no	0.51	0.2	30	cloud	939	windows	ACCEPT WITH RULE	needs windows to run: use CI; cloud builds only
+PostgREST/postgrest	ok	no	no	0.61	0.4	11	light	19		ACCEPT	
+tree-sitter/tree-sitter	disclose	no	no	0.21	0.0	7	light	24		ACCEPT WITH RULE	disclose AI use
+wg-easy/wg-easy	disclose	no	no	0.43	0.3	23	light	16		ACCEPT WITH RULE	disclose AI use
+Fosowl/agenticSeek	ok	no	no	0.41	12.0	21	light	26		ACCEPT	
+eslint/eslint	disclose	no	yes	0.49	4.1	24	light	56		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+squidfunk/mkdocs-material	ok	no	no	0.41	0.2	21	light	145		ACCEPT	
+microsoft/vcpkg	ok	no	yes	0.51	0.6	29	light	117	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO
+Schniz/fnm	ok	no	no	0.45	30.2	20	light	4		ACCEPT	
+iBotPeaches/Apktool	ok	no	no	0.35	0.7	15	light	353	android	ACCEPT WITH RULE	needs android to run: use CI
+Vincentwei1021/video-shotcraft	ok	no	no	0.31	3.3	9	light	204		ACCEPT	
+mihomo-party-org/clash-party	ok	no	no	0.5	0.0	30	light	20		ACCEPT	
+Molunerfinn/PicGo	ok	no	no	0.27	1.3	10	light	8		ACCEPT	
+oldj/SwitchHosts	ok	no	no	0.49	0.6	29	light	36		ACCEPT	
+SYSTRAN/faster-whisper	ok	no	no	0.3	22.0	13	light	40		ACCEPT	
+lxgw/LxgwWenKai	ok	no	no	0.72	0.5	13	cloud	2005		ACCEPT WITH RULE	cloud builds only
+xerj-org/xerj	disclose	no	yes	0.0		0	cloud	673		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+badges/shields	ok	no	no	0.46	7.4	25	cloud	526		ACCEPT WITH RULE	cloud builds only
+google/elephant-goldfish-model	ok	no	yes	0.48	3.7	16	light	14		ACCEPT WITH RULE	CLA or DCO
+Automattic/mongoose	ok	no	no	0.47	2.9	24	light	167		ACCEPT	
+readest/readest	disclose	yes	no	0.45	0.2	24	cloud	519		ACCEPT WITH RULE	disclose AI use; assignment first; cloud builds only
+OpenZeppelin/openzeppelin-contracts	ok	yes	yes	0.32	2.5	12	light	53		ACCEPT WITH RULE	assignment first; CLA or DCO
+nilbuild/driver.js	ok	no	no	0.47	5.2	27	light	9		ACCEPT	
+libuv/libuv	ok	no	no	0.47	4.9	25	light	18	windows	ACCEPT WITH RULE	needs windows to run: use CI
+icsharpcode/ILSpy	disclose	no	yes	0.14	6.8	3	light	58	windows	ACCEPT WITH RULE	needs windows to run: use CI; disclose AI use; CLA or DCO
+OpenBMB/MiniCPM-V	ok	no	no	0.45	0.2	22	cloud	796		ACCEPT WITH RULE	cloud builds only
+typesense/typesense	ok	no	no	0.5	3.9	30	light	15		ACCEPT	
+deepset-ai/haystack	ok	no	yes	0.46	0.1	26	cloud	553		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+walkinglabs/learn-harness-engineering	ok	no	no	0.83	5.3	30	light	28		ACCEPT	
+hashicorp/vagrant	ok	no	yes	0.46	8.9	25	light	82		ACCEPT WITH RULE	CLA or DCO
+quasarframework/quasar	ok	no	no	0.52	3.3	27	cloud	580	ios	ACCEPT WITH RULE	needs ios to run: use CI; cloud builds only
+NixOS/nixpkgs	human-text	no	no	0.54	0.3	26	cloud	3615		ACCEPT WITH RULE	human-written text; cloud builds only
+spotDL/spotify-downloader	ok	no	no	0.35	39.0	16	light	164		ACCEPT	
+philc/vimium	ok	no	no	0.44	20.2	24	light	7		ACCEPT	
+AprilNEA/OpenLogi	disclose	no	no	0.41	11.3	21	light	30		ACCEPT WITH RULE	disclose AI use
+ai/nanoid	ok	no	no	0.39	0.4	19	light	6		ACCEPT	
+ggreer/the_silver_searcher	ok	no	no	0.48	44.7	28	light	2		ACCEPT	
+marmelab/react-admin	ok	yes	no	0.51	0.9	28	cloud	449		ACCEPT WITH RULE	assignment first; cloud builds only
+cmderdev/cmder	ok	no	no	0.52	0.0	24	light	4	windows	ACCEPT WITH RULE	needs windows to run: use CI
+angular/angular-cli	ok	no	yes	0.48	0.5	20	light	212		ACCEPT WITH RULE	CLA or DCO
+a2aproject/A2A	ok	no	no	0.48	6.2	22	light	37		ACCEPT	
+airbnb/lottie-ios	ok	no	no	0.51	0.7	30	light	198	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+ApolloAuto/apollo	ok	no	yes	0.5	2.8	30	cloud	3651		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+OpenAPITools/openapi-generator	ok	no	no	0.53	2.7	28	cloud	1007		ACCEPT WITH RULE	cloud builds only
+DuarteSantos8/openGym	ok	no	yes	0.5	7.5	30	cloud	413		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+m-bain/whisperX	ok	no	no	0.27	25.6	10	light	41		ACCEPT	
+discordjs/discord.js	ok	no	no	0.46	6.5	16	light	69		ACCEPT	
+jenkinsci/jenkins	ok	no	yes	0.29	1.1	12	light	172		ACCEPT WITH RULE	CLA or DCO
+elixir-lang/elixir	disclose	no	yes	0.47	0.2	26	light	74		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+apify/crawlee	ok	no	no	0.5	2.8	27	light	180		ACCEPT	
+kovidgoyal/calibre	ok	no	no	0.5	0.1	30	light	338		ACCEPT	
+microsoft/winget-cli	disclose	no	yes	0.34	3.8	14	light	46	windows	ACCEPT WITH RULE	needs windows to run: use CI; disclose AI use; CLA or DCO
+google/flatbuffers	disclose	no	yes	0.29	38.8	11	light	22		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+BabylonJS/Babylon.js	ok	no	no	0.59	1.3	29	cloud	1470		ACCEPT WITH RULE	cloud builds only
+remy/nodemon	ok	no	no	0.44	16.9	23	light	3		ACCEPT	
+apache/flink	banned	no	yes	0.53	1.4	30	cloud	553		BLOCKED	AI contributions banned
+huggingface/open-r1	ok	no	no	0.13	24.6	4	light	7		ACCEPT	
+anomalyco/sst	ok	no	no	0.41	7.9	21	light	166		ACCEPT	
+EveryInc/compound-engineering-plugin	ok	yes	yes	0.27	2.3	10	light	43		ACCEPT WITH RULE	assignment first; CLA or DCO
+zulip/zulip	ok	yes	no	0.32	4.5	7	cloud	655		ACCEPT WITH RULE	assignment first; cloud builds only
+rancher/rancher	ok	no	no	0.48	1.0	24	light	186		ACCEPT	
+iv-org/invidious	ok	no	no	0.36	4.8	15	light	26		ACCEPT	
+Wilfred/difftastic	disclose	no	no	0.31	2.9	10	cloud	1666		ACCEPT WITH RULE	disclose AI use; cloud builds only
+biomejs/biome	disclose	no	no	0.45	11.2	25	cloud	309		ACCEPT WITH RULE	disclose AI use; cloud builds only
+simple-icons/simple-icons	disclose	no	no	0.36	1.2	17	light	67		ACCEPT WITH RULE	disclose AI use
+bendlang/bend	human-text	no	no	0.86	0.7	25	light	210		ACCEPT WITH RULE	human-written text
+browserbase/stagehand	ok	no	no	0.29	4.2	9	light	204		ACCEPT	
+QL-Win/QuickLook	ok	no	no	0.46	5.7	26	light	341	windows	ACCEPT WITH RULE	needs windows to run: use CI
+GoogleChromeLabs/squoosh	ok	no	yes	0.49	1.2	26	light	177		ACCEPT WITH RULE	CLA or DCO
+TheAlgorithms/Rust	ok	no	no	0.35	3.4	16	light	2		ACCEPT	
+mihonapp/mihon	human-text	no	no	0.47	0.8	25	light	82	android	ACCEPT WITH RULE	needs android to run: use CI; human-written text
+pascalorg/editor	ok	no	no	0.26	5.3	10	light	199		ACCEPT	
+stretchr/testify	ok	no	no	0.43	17.1	22	light	2		ACCEPT	
+OpenListTeam/OpenList	disclose	no	no	0.51	36.2	26	light	10		ACCEPT WITH RULE	disclose AI use
+dapr/dapr	ok	no	yes	0.31	4.2	11	light	214		ACCEPT WITH RULE	CLA or DCO
+d2lang/d2	ok	no	no	0.0		0	cloud	823		ACCEPT WITH RULE	cloud builds only
+danielgatis/rembg	ok	no	no	0.42	1.5	22	light	88		ACCEPT	
+vapor/vapor	human-text	no	no	0.51	1.0	20	light	19	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI; human-written text
+bazelbuild/bazel	ok	no	yes	0.62	0.8	29	cloud	1023		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+ranaroussi/yfinance	ok	no	no	0.5	2.4	30	light	11		ACCEPT	
+monicahq/monica	ok	no	no	0.48	1.4	13	light	218		ACCEPT	
+Redocly/redoc	ok	no	no	0.42	0.5	22	light	108		ACCEPT	
+go-kratos/kratos	ok	no	no	0.3	36.7	9	light	10		ACCEPT	
+cilium/cilium	disclose	no	yes	0.5	0.6	20	cloud	572		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+fmtlib/fmt	ok	no	no	0.5	7.3	30	light	18		ACCEPT	
+pulumi/pulumi	ok	no	no	0.49	1.0	21	light	400		ACCEPT	
+apache/incubator-seata	ok	no	yes	0.38	8.2	15	light	33		ACCEPT WITH RULE	CLA or DCO
+shap/shap	disclose	no	no	0.4	2.1	20	light	286		ACCEPT WITH RULE	disclose AI use
+spicetify/cli	ok	no	no	0.43	3.4	21	light	11	windows	ACCEPT WITH RULE	needs windows to run: use CI
+jundot/omlx	human-text	no	no	0.46	0.8	26	light	108	macos	ACCEPT WITH RULE	needs macos to run: use CI; human-written text
+select2/select2	ok	no	no	0.42	13.7	21	light	14		ACCEPT	
+XiaoYouChR/Ghost-Downloader-3	disclose	no	yes	0.48	0.1	28	light	114		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+ycm-core/YouCompleteMe	ok	no	no	0.35	74.6	12	light	36		ACCEPT	
+argotorg/solidity	ok	no	no	0.46	0.2	26	light	87		ACCEPT	
+sirupsen/logrus	ok	no	no	0.2	27.5	7	light	1		ACCEPT	
+google-ai-edge/gallery	ok	no	no	0.49	0.0	29	light	20	android	ACCEPT WITH RULE	needs android to run: use CI
+toon-format/toon	ok	no	no	0.3	28.9	13	light	3		ACCEPT	
+NativeScript/NativeScript	ok	no	yes	0.52	0.1	30	light	208	ios	ACCEPT WITH RULE	needs ios to run: use CI; CLA or DCO
+HKUDS/RAG-Anything	ok	no	no	0.44	3.1	24	light	6		ACCEPT	
+Modernizr/Modernizr	ok	no	no	0.39	0.4	18	light	20		ACCEPT	
+dnshe/DNSHE-FreeDomains	ok	no	no			1	light	0		ACCEPT	
+fastfetch-cli/fastfetch	ok	yes	no	0.49	0.4	29	light	22		ACCEPT WITH RULE	assignment first
+asdf-vm/asdf	ok	no	no	0.38	0.5	17	light	4		ACCEPT	
+responsively-org/responsively-app	ok	no	no	0.21	2.6	7	light	126		ACCEPT	
+libgdx/libgdx	ok	no	yes	0.44	21.6	23	cloud	1082	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO; cloud builds only
+gocolly/colly	human-text	no	no	0.48	0.3	28	light	9		ACCEPT WITH RULE	human-written text
+lucidrains/vit-pytorch	ok	no	no	0.64	0.4	23	light	11		ACCEPT	
+keon/algorithms	ok	no	no	0.37	3.8	17	light	2		ACCEPT	
+homebridge/homebridge	ok	no	no	0.5	0.0	30	light	6		ACCEPT	
+tursodatabase/turso	human-text	no	no	0.41	0.1	7	cloud	330		ACCEPT WITH RULE	human-written text; cloud builds only
+deepseek-ai/dsh-superagent-prototype	ok	no	no			0	light	0		ACCEPT	
+kataras/iris	ok	no	no	0.5	1.0	30	light	20		ACCEPT	
+firefly-iii/firefly-iii	ok	no	no	0.51	0.0	30	light	318		ACCEPT	
+zloirock/core-js	ok	no	no	0.24	1.6	8	light	159		ACCEPT	
+docmirror/dev-sidecar	disclose	no	no	0.42	3.4	18	light	13		ACCEPT WITH RULE	disclose AI use
+gpakosz/.tmux	ok	no	no	0.23	5.1	9	light	1		ACCEPT	
+langbot-app/LangBot	ok	no	yes	0.33	0.7	5	light	182		ACCEPT WITH RULE	CLA or DCO
+Dao-AILab/flash-attention	ok	no	no	0.44	6.3	20	light	24		ACCEPT	
+lvgl/lvgl	human-text	no	no	0.31	32.4	10	cloud	614		ACCEPT WITH RULE	human-written text; cloud builds only
+navidrome/navidrome	human-text	no	yes	0.12	7.3	4	light	74		ACCEPT WITH RULE	human-written text; CLA or DCO
+anefzaoui/misterdownloadmanager	ok	no	no	0.74	0.1	25	cloud	1925		ACCEPT WITH RULE	cloud builds only
+tsenart/vegeta	ok	no	no	0.4	2.0	20	light	5		ACCEPT	
+ayangweb/BongoCat	ok	no	no	0.23	0.1	5	light	24	windows	ACCEPT WITH RULE	needs windows to run: use CI
+taosdata/TDengine	ok	no	no	0.46	1.7	25	cloud	827		ACCEPT WITH RULE	cloud builds only
+lexmount/moli	ok	no	no			0	cloud	177		ACCEPT WITH RULE	cloud builds only
+komi-store/komi-store	disclose	yes	no			1	light	106	android	ACCEPT WITH RULE	needs android to run: use CI; disclose AI use; assignment first
+flipped-aurora/gin-vue-admin	ok	no	no	0.32	2.8	14	light	17		ACCEPT	
+modelcontextprotocol/python-sdk	human-text	yes	no	0.5	0.0	30	light	20		ACCEPT WITH RULE	human-written text; assignment first
+dolthub/dolt	ok	no	no	0.48	0.8	26	light	188		ACCEPT	
+MaaAssistantArknights/MaaAssistantArknights	ok	no	no	0.4	1.1	19	cloud	1365		ACCEPT WITH RULE	cloud builds only
+nextai-translator/nextai-translator	ok	no	no	0.39	0.0	19	light	25		ACCEPT	
+neoclide/coc.nvim	ok	no	no	0.27	0.4	6	light	89		ACCEPT	
+temporalio/temporal	ok	no	yes	0.5	4.0	30	light	184		ACCEPT WITH RULE	CLA or DCO
+slopus/happy	ok	yes	no	0.5	0.2	30	cloud	572	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI; assignment first; cloud builds only
+browser-use/jev-ultrafast	ok	no	no	0.06		2	light	4		ACCEPT	
+arendst/Tasmota	ok	no	yes	0.55	0.8	29	cloud	281		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+Droid-Deck/DroidDeck	disclose	no	no	0.43	2.8	9	cloud	630	android	ACCEPT WITH RULE	needs android to run: use CI; disclose AI use; cloud builds only
+angular/components	ok	no	yes	0.36	3.6	17	light	157		ACCEPT WITH RULE	CLA or DCO
+apache/skywalking	ok	no	no	0.33	0.8	12	light	180		ACCEPT	
+actix/actix-web	ok	no	no	0.37	2.9	11	light	19		ACCEPT	
+highlightjs/highlight.js	disclose	no	no	0.46	0.6	26	light	16		ACCEPT WITH RULE	disclose AI use
+louislam/dockge	ok	no	no	0.43	169.0	23	light	1		ACCEPT	
+pypa/pipenv	ok	no	yes	0.72	0.2	21	light	237		ACCEPT WITH RULE	CLA or DCO
+go-delve/delve	ok	no	no	0.36	2.1	12	light	35		ACCEPT	
+TecharoHQ/anubis	disclose	no	no	0.5	0.5	30	light	31		ACCEPT WITH RULE	disclose AI use
+FiloSottile/age	ok	no	no	0.47	25.7	25	light	2		ACCEPT	
+simdjson/simdjson	ok	no	no	0.04		1	light	116		ACCEPT	
+timqian/chinese-independent-blogs	ok	no	no	0.48	0.0	28	light	12		ACCEPT	
+argoproj/argo-cd	ok	no	yes	0.5	1.3	28	light	236		ACCEPT WITH RULE	CLA or DCO
+charmbracelet/gum	ok	no	no	0.43	0.0	23	light	1		ACCEPT	
+QwenAudio/CosyVoice	ok	no	no	0.42	5.9	22	light	3		ACCEPT	
+super-productivity/super-productivity	ok	no	no	0.07		2	light	169	macos	ACCEPT WITH RULE	needs macos to run: use CI
+qeeqbox/social-analyzer	ok	no	no	0.5	0.3	29	light	61		ACCEPT	
+HBAI-Ltd/Toonflow-app	ok	no	no	0.35	1.8	16	light	373		ACCEPT	
+antirez/ds4	ok	no	no	0.5	11.0	30	light	61		ACCEPT	
+ReactiveX/RxSwift	ok	no	yes	0.46	92.5	24	light	94	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI; CLA or DCO
+verl-project/verl	disclose	no	yes	0.47	3.1	26	light	39		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+syl20bnr/spacemacs	ok	no	no	0.41	0.3	17	light	62		ACCEPT	
+plotly/dash	human-text	no	no	0.5	1.0	30	light	235		ACCEPT WITH RULE	human-written text
+CymChad/BaseRecyclerViewAdapterHelper	ok	no	no	0.28	13.2	11	light	70	android	ACCEPT WITH RULE	needs android to run: use CI
+uutils/coreutils	human-text	no	no	0.46	2.7	26	light	53		ACCEPT WITH RULE	human-written text
+norvig/pytudes	ok	no	no	0.5	29.8	30	light	149		ACCEPT	
+redisson/redisson	ok	no	yes	0.51	1.2	30	light	38		ACCEPT WITH RULE	CLA or DCO
+youzan/vant	ok	no	no	0.5	34.4	29	light	122		ACCEPT	
+onevcat/Kingfisher	ok	no	no	0.39	0.3	16	light	8	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+zhouxiaoka/autoclip	ok	no	no	0.16	2.4	4	light	146		ACCEPT	
+latent-spaces/brag	ok	no	no	0.49	6.1	29	light	49		ACCEPT	
+krayin/laravel-crm	ok	no	no	0.19	3.1	7	light	55		ACCEPT	
+PrefectHQ/prefect	ok	no	no	0.6	0.0	29	light	254		ACCEPT	
+urfave/cli	ok	no	no	0.52	1.3	30	light	13		ACCEPT	
+hammerjs/hammer.js	ok	no	no	0.0		0	light	14		ACCEPT	
+MagicMirrorOrg/MagicMirror	ok	no	no	0.28	1.1	11	light	27		ACCEPT	
+thesysdev/openui	ok	no	no	0.5	0.8	30	cloud	486		ACCEPT WITH RULE	cloud builds only
+magicuidesign/magicui	ok	no	no	0.35	1.1	16	light	82		ACCEPT	
+yorukot/superfile	ok	no	no	0.44	1.0	23	light	91		ACCEPT	
+google/gson	ok	no	no	0.46	6.7	24	light	23		ACCEPT	
+electron-react-boilerplate/electron-react-boilerplate	ok	no	no	0.45	32.3	21	light	18		ACCEPT	
+semantic-release/semantic-release	ok	no	no	0.5	3.6	28	light	9		ACCEPT	
+RealKai42/qwerty-learner	ok	no	no	0.21	150.9	8	light	210		ACCEPT	
+Delgan/loguru	ok	no	no	0.44	1.8	24	light	2		ACCEPT	
+pyg-team/pytorch_geometric	ok	no	no	0.47	8.0	27	light	25		ACCEPT	
+air-verse/air	ok	no	no	0.43	1.1	20	light	33		ACCEPT	
+PaddlePaddle/Paddle	disclose	no	yes	0.73	0.9	24	cloud	549		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+nikitabobko/AeroSpace	ok	no	no	0.36	0.2	17	light	14	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+coleam00/Archon	ok	no	no	0.67	0.0	29	light	127		ACCEPT	
+meta/lexical	ok	no	yes	0.5	6.1	20	light	165		ACCEPT WITH RULE	CLA or DCO
+getsops/sops	ok	no	no	0.5	23.6	30	light	142		ACCEPT	
+firecrawl/anydoc	ok	no	no	0.1	0.8	3	light	1		ACCEPT	
+SuperClaude-Org/SuperClaude_Framework	ok	no	yes	0.57	0.2	23	light	4		ACCEPT WITH RULE	CLA or DCO
+experientiallabs/experiential	ok	no	no	0.5	0.0	30	light	129		ACCEPT	
+marimo-team/marimo	ok	no	yes	0.2	2.4	6	light	274		ACCEPT WITH RULE	CLA or DCO
+quii/learn-go-with-tests	ok	no	no	0.5	24.0	30	light	9		ACCEPT	
+node-red/node-red	ok	no	yes	0.24	5.7	9	light	75		ACCEPT WITH RULE	CLA or DCO
+imputnet/helium	ok	no	no	0.08		2	light	34		ACCEPT	
+SpotX-Official/SpotX	ok	no	no	0.57	0.1	25	light	25	windows	ACCEPT WITH RULE	needs windows to run: use CI
+Ray-lea/Argus	ok	no	no	0.5	1.9	30	light	61	windows	ACCEPT WITH RULE	needs windows to run: use CI
+JanDeDobbeleer/oh-my-posh	ok	no	no	0.46	0.0	21	light	116		ACCEPT	
+oxc-project/oxc	disclose	no	no	0.49	0.0	25	cloud	235		ACCEPT WITH RULE	disclose AI use; cloud builds only
+copy/v86	ok	no	no	0.47	8.1	26	light	16		ACCEPT	
+serengil/deepface	ok	no	no	0.46	0.8	26	light	58		ACCEPT	
+steipete/CodexBar	ok	no	no	0.25	0.3	8	light	390	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+andrewyng/openworker	ok	no	no	0.0		0	light	53		ACCEPT	
+akfamily/akshare	ok	no	no	0.38	0.6	18	light	11		ACCEPT	
+kriasoft/react-starter-kit	ok	no	yes	0.14	12.1	5	light	34		ACCEPT WITH RULE	CLA or DCO
+storytold/pdfcraft	ok	yes	no	0.49	5.1	28	cloud	153		ACCEPT WITH RULE	assignment first; cloud builds only
+AlDanial/cloc	ok	no	no	0.55	0.6	30	light	8		ACCEPT	
+Skyvern-AI/skyvern	ok	no	no	0.49	0.0	29	cloud	686		ACCEPT WITH RULE	cloud builds only
+xifangczy/cat-catch	ok	no	no	0.67	0.3	30	light	7		ACCEPT	
+saleor/saleor	ok	no	no	0.24	1.5	6	light	247		ACCEPT	
+wechaty/wechaty	disclose	no	yes			2	light	18		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+pranshuparmar/witr	ok	no	no	0.49	5.1	25	light	10	windows	ACCEPT WITH RULE	needs windows to run: use CI
+comet-ml/opik	disclose	no	yes	0.54	0.9	27	cloud	917		ACCEPT WITH RULE	disclose AI use; CLA or DCO; cloud builds only
+jquense/yup	ok	no	no	0.47	20.2	27	light	4		ACCEPT	
+chaitin/SafeLine	ok	no	no	0.33	0.0	12	light	78		ACCEPT	
+openjdk/jdk	ok	no	no	0.09		2	cloud	1477		ACCEPT WITH RULE	cloud builds only
+ratatui/ratatui	human-text	no	no	0.56	0.7	24	light	141		ACCEPT WITH RULE	human-written text
+android/compose-samples	ok	no	yes	0.51	2.0	23	light	205	android	ACCEPT WITH RULE	needs android to run: use CI; CLA or DCO
+livewire/livewire	ok	no	no	0.18	12.4	6	light	53		ACCEPT	
+be5invis/Iosevka	ok	no	no	0.51	0.5	30	cloud	24178		ACCEPT WITH RULE	cloud builds only
+renovatebot/renovate	human-text	no	yes	0.61	0.0	28	light	170		ACCEPT WITH RULE	human-written text; CLA or DCO
+jaegertracing/jaeger	human-text	no	yes	0.28	4.1	11	light	46		ACCEPT WITH RULE	human-written text; CLA or DCO
+valyala/fasthttp	ok	no	no	0.45	1.1	24	light	5		ACCEPT	
+chidiwilliams/buzz	ok	no	no	0.59	0.9	20	light	50		ACCEPT	
+mlc-ai/mlc-llm	ok	no	no	0.52	4.6	30	light	37		ACCEPT	
+pubkey/rxdb	ok	no	no	0.62	0.2	21	cloud	739		ACCEPT WITH RULE	cloud builds only
+openobserve/openobserve	ok	no	no	0.43	0.4	21	cloud	1324		ACCEPT WITH RULE	cloud builds only
+guzzle/guzzle	ok	no	no	0.0		0	light	16		ACCEPT	
+reduxjs/react-redux	ok	no	no	0.5	15.6	26	light	15		ACCEPT	
+HyNetworks/hysteria	ok	no	no	0.46	11.5	26	light	11		ACCEPT	
+1Panel-dev/MaxKB	ok	no	no	0.46	0.0	25	light	98		ACCEPT	
+czlonkowski/n8n-mcp	ok	no	no	0.0		0	cloud	1104		ACCEPT WITH RULE	cloud builds only
+GoogleContainerTools/distroless	ok	no	yes	0.16	0.7	5	light	10		ACCEPT WITH RULE	CLA or DCO
+img2threejs/img2threejs	ok	yes	no	0.0		0	light	47		ACCEPT WITH RULE	assignment first
+chalk/chalk	ok	no	no	0.47	0.5	27	light	1		ACCEPT	
+walidboulanouar/freefall	ok	no	no	0.3	0.0	13	light	13	macos	ACCEPT WITH RULE	needs macos to run: use CI
+dotnet/maui	ok	no	yes	0.49	0.2	28	cloud	2380	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO; cloud builds only
+conwnet/github1s	ok	no	no	0.42	1.4	21	light	20		ACCEPT	
+go-chi/chi	ok	no	no	0.49	0.4	29	light	4		ACCEPT	
+pqrs-org/Karabiner-Elements	ok	no	no	0.37	3.5	17	light	142	macos	ACCEPT WITH RULE	needs macos to run: use CI
+chartdb/chartdb	ok	no	no	0.4	83.6	18	light	67		ACCEPT	
+phoenixframework/phoenix	ok	no	no	0.49	0.4	23	light	26		ACCEPT	
+NVIDIA/NemoClaw	ok	no	yes	0.39	1.9	12	cloud	449		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+gildas-lormeau/SingleFile	ok	no	no	0.5	0.1	30	light	356		ACCEPT	
+magic-wormhole/magic-wormhole	ok	no	no	0.53	0.4	21	light	4		ACCEPT	
+grpc/grpc-go	ok	no	no	0.45	30.4	24	light	46		ACCEPT	
+vectordotdev/vector	human-text	no	yes	0.37	0.4	13	light	144		ACCEPT WITH RULE	human-written text; CLA or DCO
+zsh-users/zsh-syntax-highlighting	ok	no	no	0.33	15.6	13	light	2		ACCEPT	
+micro/go-micro	ok	no	no	0.35	0.1	11	light	41		ACCEPT	
+wwebjs/whatsapp-web.js	ok	no	no	0.38	11.4	18	light	7		ACCEPT	
+DarkFlippers/unleashed-firmware	ok	no	no	0.28	0.8	11	light	106		ACCEPT	
+QuantConnect/Lean	ok	yes	no	0.31	0.1	13	cloud	577	windows	ACCEPT WITH RULE	needs windows to run: use CI; assignment first; cloud builds only
+tabler/tabler-icons	ok	no	no	0.36	3.6	13	cloud	1126		ACCEPT WITH RULE	cloud builds only
+wandb/openui	ok	no	no	0.56	0.5	30	light	25		ACCEPT	
+ag-ui-protocol/ag-ui	ok	yes	yes	0.47	0.1	26	light	99		ACCEPT WITH RULE	assignment first; CLA or DCO
+mochajs/mocha	human-text	no	yes	0.42	6.7	22	light	32		ACCEPT WITH RULE	human-written text; CLA or DCO
+svg/svgo	ok	no	no	0.12	0.1	3	light	7		ACCEPT	
+doomemacs/core	ok	no	no	0.5	0.6	30	light	36		ACCEPT	
+websockets/ws	ok	no	no	0.46	0.9	25	light	16		ACCEPT	
+forem/forem	ok	no	no	0.5	0.0	30	cloud	2016		ACCEPT WITH RULE	cloud builds only
+wavetermdev/waveterm	ok	no	yes	0.41	0.0	21	light	60	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO
+m1k1o/neko	ok	no	no	0.54	0.3	30	light	90		ACCEPT	
+iovisor/bcc	ok	no	no	0.49	19.3	29	light	23		ACCEPT	
+jnMetaCode/agency-agents-zh	ok	no	no	0.46	2.5	12	light	8		ACCEPT	
+newsnext/newsnow	ok	no	no	0.5	1.6	30	light	6		ACCEPT	
+anthropics/claude-quickstarts	ok	no	no	0.06		2	light	8		ACCEPT	
+FreeTubeApp/FreeTube	ok	no	no	0.43	0.1	20	light	43		ACCEPT	
+livekit/livekit	ok	no	no	0.5	0.7	28	light	21		ACCEPT	
+p0deje/Maccy	ok	no	no	0.47	0.5	27	light	85	macos/ios	ACCEPT WITH RULE	needs macos/ios to run: use CI
+ImranR98/Obtainium	ok	no	no	0.49	11.6	29	light	21	flutter	ACCEPT WITH RULE	needs flutter to run: use CI
+google/adk-python	disclose	no	yes	0.17	5.5	6	light	99		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+mack-a/v2ray-agent	ok	no	no	0.29	1.2	12	light	37		ACCEPT	
+darkreader/darkreader	ok	no	no	0.36	0.8	17	light	44		ACCEPT	
+lima-vm/lima	ok	no	no	0.55	1.7	22	light	20	macos	ACCEPT WITH RULE	needs macos to run: use CI
+docmost/docmost	ok	no	no	0.0		0	light	33		ACCEPT	
+apache/rocketmq	ok	no	no	0.47	1.1	26	light	47		ACCEPT	
+1jehuang/jcode	ok	no	no	0.47	1.1	27	cloud	478		ACCEPT WITH RULE	cloud builds only
+Atlas-OS/Atlas	ok	no	no	0.26	4.5	10	cloud	421	windows	ACCEPT WITH RULE	needs windows to run: use CI; cloud builds only
+open-ani/animeko	ok	no	no	0.4	12.9	10	light	353	android	ACCEPT WITH RULE	needs android to run: use CI
+react-bootstrap/react-bootstrap	ok	no	no	0.29	14.1	12	light	34		ACCEPT	
+twpayne/chezmoi	ok	no	no	0.17	0.1	4	light	97	windows	ACCEPT WITH RULE	needs windows to run: use CI
+typicode/lowdb	ok	no	no			0	light	1		ACCEPT	
+emberjs/ember.js	ok	no	no	0.5	0.7	30	light	114		ACCEPT	
+js-cookie/js-cookie	ok	no	no			0	light	2		ACCEPT	
+RustPython/RustPython	disclose	no	no	0.52	0.2	27	light	130		ACCEPT WITH RULE	disclose AI use
+MobSF/Mobile-Security-Framework-MobSF	ok	no	no	0.41	0.8	14	cloud	1513		ACCEPT WITH RULE	cloud builds only
+Open-Dev-Society/OpenStock	ok	no	no	0.31	1.5	10	light	5		ACCEPT	
+ai-openshell/openshell	human-text	yes	yes	0.45	0.5	23	light	118		ACCEPT WITH RULE	human-written text; assignment first; CLA or DCO
+react-grid-layout/react-grid-layout	ok	no	no	0.13	12.4	4	light	19		ACCEPT	
+winfunc/opcode	ok	no	no	0.33	3.8	15	light	3		ACCEPT	
+jhipster/generator-jhipster	disclose	yes	no	0.56	0.0	23	light	203		ACCEPT WITH RULE	disclose AI use; assignment first
+vueuse/vueuse	ok	yes	no	0.43	22.7	23	light	18		ACCEPT WITH RULE	assignment first
+redux-saga/redux-saga	ok	no	no	0.39	7.7	18	light	10		ACCEPT	
+Usagi-org/ai-goofish-monitor	ok	no	no	0.43	6.8	10	light	9		ACCEPT	
+PHPMailer/PHPMailer	ok	no	no	0.51	0.2	30	light	40		ACCEPT	
+Homebrew/homebrew-cask	disclose	no	no	0.51	0.0	30	cloud	547		ACCEPT WITH RULE	disclose AI use; cloud builds only
+appium/appium	ok	no	yes	0.44	0.9	22	light	269	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO
+meta/flow	ok	no	yes	0.49	0.0	29	cloud	203		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+open-jarvis/OpenJarvis	ok	yes	no	0.43	1.5	23	light	89		ACCEPT WITH RULE	assignment first
+redis/go-redis	ok	no	no	0.49	1.6	26	light	24		ACCEPT	
+palantir/blueprint	ok	no	no	0.5	1.0	30	cloud	401		ACCEPT WITH RULE	cloud builds only
+huggingface/datasets	human-text	yes	no	0.36	8.4	16	light	114		ACCEPT WITH RULE	human-written text; assignment first
+bggRGjQaUbCoE/PiliPlus	ok	no	no	0.48	0.6	28	light	51	flutter	ACCEPT WITH RULE	needs flutter to run: use CI
+microsoft/unilm	ok	no	yes	0.38	0.0	18	light	75		ACCEPT WITH RULE	CLA or DCO
+desktop/desktop	ok	no	no	0.18	1.1	6	light	117		ACCEPT	
+t4t5/sweetalert	ok	no	no	0.42	32.4	22	light	4		ACCEPT	
+android/nowinandroid	ok	no	yes	0.33	10.5	14	light	137	android	ACCEPT WITH RULE	needs android to run: use CI; CLA or DCO
+react/react-native-web	ok	no	yes	0.24	0.5	9	light	95		ACCEPT WITH RULE	CLA or DCO
+postcss/autoprefixer	ok	no	no	0.5	0.5	30	light	8		ACCEPT	
+tornadoweb/tornado	human-text	no	no	0.08		2	light	13		ACCEPT WITH RULE	human-written text
+jarun/nnn	ok	no	no	0.49	1.5	27	light	7		ACCEPT	
+tiann/KernelSU	ok	no	no	0.38	0.8	18	light	30	android	ACCEPT WITH RULE	needs android to run: use CI
+gleam-lang/gleam	ok	no	no	0.22	5.4	8	light	31		ACCEPT	
+netbox-community/netbox	human-text	yes	no	0.32	1.7	12	light	239		ACCEPT WITH RULE	human-written text; assignment first
+dockur/macos	ok	no	no	0.5	0.0	30	light	2	macos	ACCEPT WITH RULE	needs macos to run: use CI
+matomo-org/matomo	ok	no	no	0.45	4.7	25	light	399		ACCEPT	
+markdown-it/markdown-it	ok	yes	no	0.48	7.4	28	light	4		ACCEPT WITH RULE	assignment first
+QwikDev/qwik	ok	yes	no	0.29	2.9	11	light	114		ACCEPT WITH RULE	assignment first
+dotnet/core	ok	no	no	0.39	0.0	11	light	71		ACCEPT	
+huggingface/peft	ok	no	no	0.45	8.6	24	light	34		ACCEPT	
+tangency-labs/solidcraft	ok	yes	no	0.63	3.1	24	cloud	1682		ACCEPT WITH RULE	assignment first; cloud builds only
+EastWorld/wechat-app-mall	ok	no	no	0.5	0.4	30	light	9		ACCEPT	
+Evil0ctal/Douyin_TikTok_Download_API	ok	yes	no	0.5	1.2	30	light	25		ACCEPT WITH RULE	assignment first
+jart/cosmopolitan	disclose	no	no	0.28	4.6	10	cloud	320	windows	ACCEPT WITH RULE	needs windows to run: use CI; disclose AI use; cloud builds only
+putyy/res-downloader	ok	no	no	0.19	5.3	3	light	28		ACCEPT	
+lit/lit	ok	no	yes	0.41	21.6	20	light	62		ACCEPT WITH RULE	CLA or DCO
+chriskiehl/Gooey	ok	no	no	0.48	0.5	28	light	4		ACCEPT	
+lewagon/dotfiles	ok	no	no	0.49	0.8	27	light	0		ACCEPT	
+aidenybai/react-scan	ok	no	no	0.43	1.6	22	light	44		ACCEPT	
+elunez/eladmin	ok	no	no	0.49	14.6	29	light	14		ACCEPT	
+dgraph-io/dgraph	ok	no	no	0.5	10.2	30	cloud	648		ACCEPT WITH RULE	cloud builds only
+onnx/onnx	disclose	no	yes	0.38	9.6	8	light	79		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+bee-san/Ciphey	ok	no	no	0.47	5.1	20	light	81		ACCEPT	
+eclipse-theia/theia	ok	no	yes	0.43	22.0	23	light	211		ACCEPT WITH RULE	CLA or DCO
+AI4Finance-Foundation/FinGPT	ok	no	no	0.65	0.2	30	light	13		ACCEPT	
+hummingbot/hummingbot	ok	no	no	0.5	4.5	30	cloud	557		ACCEPT WITH RULE	cloud builds only
+pydantic/pydantic-ai	disclose	no	no	0.45	1.1	25	cloud	564		ACCEPT WITH RULE	disclose AI use; cloud builds only
+git-tips/tips	ok	no	no	0.5	25.8	30	light	1		ACCEPT	
+datalab-to/surya	ok	no	yes	0.35	0.2	16	light	80		ACCEPT WITH RULE	CLA or DCO
+game1024/OpenSpeedy	ok	no	no	0.58	0.2	15	light	102	windows	ACCEPT WITH RULE	needs windows to run: use CI
+catchorg/Catch2	ok	no	no	0.49	2.3	29	light	33		ACCEPT	
+SBoudrias/Inquirer.js	ok	no	no	0.56	0.0	14	cloud	4682		ACCEPT WITH RULE	cloud builds only
+leptos-rs/leptos	ok	yes	no	0.36	3.6	16	light	19		ACCEPT WITH RULE	assignment first
+xbmc/xbmc	human-text	no	no	0.5	3.5	23	cloud	1644	macos	ACCEPT WITH RULE	needs macos to run: use CI; human-written text; cloud builds only
+rough-stuff/rough	ok	no	no	0.09		2	light	6		ACCEPT	
+charmbracelet/vhs	ok	no	no	0.28	12.4	11	light	40		ACCEPT	
+containerd/containerd	ok	no	yes	0.34	2.9	11	light	143		ACCEPT WITH RULE	CLA or DCO
+ColorlibHQ/gentelella	ok	no	no	0.27	2.6	11	light	73		ACCEPT	
+vulhub/vulhub	ok	no	no	0.21	3.0	7	light	183		ACCEPT	
+huggingface/candle	ok	no	no	0.44	11.6	24	light	20		ACCEPT	
+magnitudedev/magnitude	human-text	no	no	0.5	0.4	30	cloud	220		ACCEPT WITH RULE	human-written text; cloud builds only
+CarGuo/GSYVideoPlayer	ok	no	no	0.41	0.0	19	cloud	518	android	ACCEPT WITH RULE	needs android to run: use CI; cloud builds only
+samber/lo	ok	no	no	0.47	4.4	27	light	9		ACCEPT	
+vitessio/vitess	ok	no	no	0.51	0.4	26	cloud	560		ACCEPT WITH RULE	cloud builds only
+Renhuai123/ziwei-doushu	ok	no	no	0.57	4.9	23	light	67		ACCEPT	
+xtermjs/xterm.js	ok	no	no	0.53	14.2	25	light	36		ACCEPT	
+RasaHQ/rasa	ok	no	yes	0.4	1.3	19	cloud	1667		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+pmndrs/jotai	ok	no	no	0.25	0.6	3	light	15		ACCEPT	
+valeriansaliou/sonic	ok	no	no	0.32	1.8	10	light	5		ACCEPT	
+parse-community/parse-server	ok	no	no	0.0		0	light	155		ACCEPT	
+Seldaek/monolog	ok	no	no	0.45	2.5	25	light	5		ACCEPT	
+nats-io/nats-server	human-text	yes	yes	0.25	1.5	9	light	66		ACCEPT WITH RULE	human-written text; assignment first; CLA or DCO
+openai/math	ok	no	no			1	cloud	1064		ACCEPT WITH RULE	cloud builds only
+modelscope/FunASR	ok	yes	no	0.36	7.8	14	light	123		ACCEPT WITH RULE	assignment first
+wasmerio/wasmer	ok	no	no	0.05		1	cloud	672	windows	ACCEPT WITH RULE	needs windows to run: use CI; cloud builds only
+GoogleCloudPlatform/microservices-demo	ok	no	yes	0.47	4.0	25	light	38		ACCEPT WITH RULE	CLA or DCO
+apify/apify-mcp-server	human-text	no	no	0.49	6.2	28	light	13		ACCEPT WITH RULE	human-written text
+allinurl/goaccess	ok	no	no	0.5	0.7	30	light	10		ACCEPT	
+TranslucentTB/TranslucentTB	ok	no	no	0.5	1.7	30	light	13	windows	ACCEPT WITH RULE	needs windows to run: use CI
+gravitational/teleport	ok	no	no	0.51	5.8	27	cloud	1549		ACCEPT WITH RULE	cloud builds only
+monkeytypegame/monkeytype	human-text	no	no	0.14	0.5	3	light	178		ACCEPT WITH RULE	human-written text
+wekan/wekan	disclose	no	no	0.5	0.2	30	cloud	643		ACCEPT WITH RULE	disclose AI use; cloud builds only
+qax-os/excelize	ok	yes	yes	0.5	3.2	30	light	9		ACCEPT WITH RULE	assignment first; CLA or DCO
+SWE-agent/SWE-agent	ok	no	no	0.5	1.1	30	light	70		ACCEPT	
+wanshuiyin/Auto-claude-code-research-in-sleep	ok	no	no	0.41	0.9	21	light	35		ACCEPT	
+danielmiessler/LifeOS	ok	no	no	0.49	2.1	29	cloud	508		ACCEPT WITH RULE	cloud builds only
+voyager-crew/voyager	ok	no	no	0.28	0.4	5	light	90		BLOCKED	approved-contributors list without us
+bee-san/RustScan	ok	no	no	0.45	18.7	24	light	15		ACCEPT	
+sveltejs/kit	ok	no	no	0.44	5.9	19	light	47		ACCEPT	
+bluenviron/mediamtx	ok	no	no	0.36	0.5	13	light	11		ACCEPT	
+mikf/gallery-dl	ok	no	no	0.49	0.4	29	light	13		ACCEPT	
+google/filament	ok	no	yes	0.53	1.4	26	cloud	1198	android	ACCEPT WITH RULE	needs android to run: use CI; CLA or DCO; cloud builds only
+qmk/qmk_firmware	ok	no	no	0.24	29.9	9	cloud	537		ACCEPT WITH RULE	cloud builds only
+videolan/vlc	ok	no	no			0	cloud	688		ACCEPT WITH RULE	cloud builds only
+apache/shardingsphere	disclose	no	no	0.31	5.0	11	cloud	694		ACCEPT WITH RULE	disclose AI use; cloud builds only
+fullcalendar/fullcalendar	ok	no	no	0.5	44.9	30	light	30		ACCEPT	
+avajs/ava	ok	yes	no	0.32	30.0	14	light	15		ACCEPT WITH RULE	assignment first
+dotnet/roslyn	ok	no	yes	0.44	1.8	17	cloud	2671	windows	ACCEPT WITH RULE	needs windows to run: use CI; CLA or DCO; cloud builds only
+pure-admin/vue-pure-admin	ok	no	no	0.15	1.9	5	cloud	441		ACCEPT WITH RULE	cloud builds only
+wagtail/wagtail	disclose	no	no	0.42	2.6	21	light	260		ACCEPT WITH RULE	disclose AI use
+triton-lang/triton	ok	no	no	0.52	3.6	28	cloud	866		ACCEPT WITH RULE	cloud builds only
+jasontaylordev/CleanArchitecture	ok	no	no	0.47	0.5	24	light	10	windows	ACCEPT WITH RULE	needs windows to run: use CI
+gofr-dev/gofr	ok	no	no	0.52	6.3	24	light	33		ACCEPT	
+iDvel/rime-ice	ok	no	no	0.35	4.2	16	light	244		ACCEPT	
+antonmedv/fx	ok	no	no	0.42	1.0	20	light	8		ACCEPT	
+linkwarden/linkwarden	ok	no	no	0.17	4.7	6	light	43		ACCEPT	
+refactoringhq/tolaria	ok	yes	no	0.44	2.6	24	light	117		ACCEPT WITH RULE	assignment first
+astral-sh/ty	ok	no	no	0.55	0.0	26	light	9		ACCEPT	
+RPCS3/rpcs3	disclose	no	no	0.51	3.6	29	cloud	159		ACCEPT WITH RULE	disclose AI use; cloud builds only
+dataelement/dsh-desktop	ok	no	no	0.31	0.1	12	light	269		ACCEPT	
+openai/gpt-oss	ok	no	no	0.4	1.0	19	light	11		ACCEPT	
+KaTeX/KaTeX	ok	no	yes	0.46	0.1	23	light	92		ACCEPT WITH RULE	CLA or DCO
+teng-lin/notebooklm-py	ok	no	no	0.28	3.0	10	light	56		ACCEPT	
+fastapi/typer	ok	no	no	0.26	0.0	10	light	5		ACCEPT	
+brunodev85/winlator	ok	no	no	0.21	0.7	8	cloud	586		ACCEPT WITH RULE	cloud builds only
+motdotla/dotenv	ok	no	no	0.43	1.1	21	light	3		ACCEPT	
+Atmosphere-NX/Atmosphere	ok	no	no	0.46	0.9	26	light	27		ACCEPT	
+you-dont-need/You-Dont-Need-JavaScript	ok	no	no	0.5	0.7	30	cloud	677		ACCEPT WITH RULE	cloud builds only
+rrweb-io/rrweb	ok	no	no	0.46	15.8	13	light	15		ACCEPT	
+apache/casbin	ok	no	no	0.46	0.7	26	light	5		ACCEPT	
+meta/prophet	ok	no	no	0.47	8.9	27	light	67		ACCEPT	
+krisk/Fuse	ok	no	no	0.41	18.5	21	light	13		ACCEPT	
+crystal-lang/crystal	ok	no	no	0.24	17.9	8	light	64		ACCEPT	
+bokeh/bokeh	ok	no	no	0.4	2.1	14	cloud	418		ACCEPT WITH RULE	cloud builds only
+lively-community/lively	ok	no	no	0.5	0.0	30	light	355	windows	ACCEPT WITH RULE	needs windows to run: use CI
+eosphoros-ai/DB-GPT	ok	no	no	0.42	3.3	21	cloud	592		ACCEPT WITH RULE	cloud builds only
+mybatis/mybatis-3	ok	no	no	0.49	1.7	29	light	156		ACCEPT	
+NVIDIA/auto-ontology	disclose	no	yes	0.44	6.9	14	light	26		ACCEPT WITH RULE	disclose AI use; CLA or DCO
+didi/DoKit	ok	no	no	0.43	0.0	18	light	58	ios	ACCEPT WITH RULE	needs ios to run: use CI
+rizinorg/cutter	disclose	no	no	0.33	17.2	12	light	16		ACCEPT WITH RULE	disclose AI use
+firecrawl/pdf-inspector	ok	no	no	0.04		1	light	14		ACCEPT	
+graphql/graphql-js	ok	no	no	0.51	0.2	30	light	37		ACCEPT	
+gvisor/gvisor	ok	no	yes	0.47	1.9	23	cloud	1380		ACCEPT WITH RULE	CLA or DCO; cloud builds only
+sandboxie-plus/Sandboxie	ok	no	no	0.42	2.3	22	cloud	236		ACCEPT WITH RULE	cloud builds only
+confident-ai/deepeval	ok	no	no	0.49	4.8	28	light	275		ACCEPT	
+moonlight-stream/moonlight-qt	ok	no	no	0.5	1.4	30	cloud	348		ACCEPT WITH RULE	cloud builds only
+keploy/keploy	ok	no	yes	0.11		1	light	305		ACCEPT WITH RULE	CLA or DCO
+go-playground/validator	disclose	no	no	0.5	1.8	30	light	3		ACCEPT WITH RULE	disclose AI use
+ahmedkhaleel2004/gitdiagram	ok	no	no	0.28	2.2	11	light	71		ACCEPT	
+lyswhut/lx-music-mobile	ok	no	no	0.5	0.9	30	light	12		ACCEPT	
+whyour/qinglong	ok	no	no	0.24	1.4	9	light	23		ACCEPT	
+dailydotdev/daily	ok	no	no	0.46	0.0	13	light	21		ACCEPT	
+nexu-io/openmotion	ok	no	no	0.53	0.0	29	cloud	981		ACCEPT WITH RULE	cloud builds only
+vercel-labs/json-render	ok	no	no	0.43	0.8	22	light	10		ACCEPT	
+jianchang512/pyvideotrans	ok	no	no	0.5	0.1	30	cloud	489		ACCEPT WITH RULE	cloud builds only
+camsong/You-Dont-Need-jQuery	ok	no	no	0.39	4.5	12	light	1		ACCEPT	
+ActivityWatch/activitywatch	ok	no	no	0.46	4.5	24	light	2		ACCEPT	
+resend/react-email	ok	no	no	0.51	6.2	25	light	171		ACCEPT	
+sebastianbergmann/phpunit	disclose	no	no	0.53	0.0	28	cloud	536		ACCEPT WITH RULE	disclose AI use; cloud builds only
+microsoft/SkillOpt	ok	no	no	0.5	10.8	30	light	25		ACCEPT	
+huggingface/trl	banned	yes	no	0.0		0	light	56		BLOCKED	AI contributions banned
+storytold/filmcraft	ok	yes	no	0.5	1.5	29	light	63		ACCEPT WITH RULE	assignment first
+basecamp/trix	ok	no	no	0.34	3.8	15	light	9		ACCEPT	
+grpc-ecosystem/grpc-gateway	ok	no	no	0.5	0.1	30	light	17		ACCEPT	
