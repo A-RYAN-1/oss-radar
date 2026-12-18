@@ -17,7 +17,6 @@
 | 27020 | angular/angular-cli | [#28994](https://github.com/angular/angular-cli/issues/28994) WebWorkers problem in Angular related to Vite `optimizeDeps` | bug | CONFIRMED-BUG | 10.0 |
 | 26063 | Redocly/redoc | [#367](https://github.com/Redocly/redoc/issues/367) Add the ability to change the display language | feature | WANTED | 10.0 |
 | 25720 | NativeScript/NativeScript | [#59](https://github.com/NativeScript/NativeScript/issues/59) Add multipart/form-data support to http module | feature | FEATURE | 10.0 |
-| 24721 | super-productivity/super-productivity | [#2719](https://github.com/super-productivity/super-productivity/issues/2719) Support DAVx5. | feature | WANTED | 10.0 |
 | 24245 | google/gson | [#232](https://github.com/google/gson/issues/232) Read and write Json properties using methods (ie. getters & setters) | feature | FEATURE | 10.0 |
 | 24245 | google/gson | [#61](https://github.com/google/gson/issues/61) Provide an @Required annotation to indicate that a field must be prese | feature | FEATURE | 10.0 |
 | 23747 | kriasoft/react-starter-kit | [#1649](https://github.com/kriasoft/react-starter-kit/issues/1649) PWA Feature required  | feature | WANTED | 10.3 |
@@ -26,10 +25,8 @@
 | 130863 | shadcn-ui/ui | [#7736](https://github.com/shadcn-ui/ui/issues/7736) [bug]: Components are exporting constants and functions causing Fast R | bug | AGED | 8.3 |
 | 124386 | electron/electron | [#39633](https://github.com/electron/electron/issues/39633) [Enhancement]: support new documentPictureInPicture M116 Feature | feature | AGED | 8.5 |
 | 121468 | mrdoob/three.js | [#26673](https://github.com/mrdoob/three.js/issues/26673) WebGPURenderer: Increase performance | feature | AGED | 8.5 |
-| 112565 | nexu-io/open-design | [#6771](https://github.com/nexu-io/open-design/issues/6771) Add dark mode support across the UI | feature | AGED | 9.5 |
 | 112565 | nexu-io/open-design | [#6568](https://github.com/nexu-io/open-design/issues/6568) Why did you change to light mode only? | feature | AGED | 8.3 |
 | 105678 | microsoft/terminal | [#18691](https://github.com/microsoft/terminal/issues/18691) Alt+tab switching windows will make the input method abnormal | bug | CONFIRMED-BUG | 8.4 |
-| 101569 | angular/angular | [#50510](https://github.com/angular/angular/issues/50510) Allow host binding to feed inputs to host directives | feature | AGED | 8.5 |
 | 99500 | mui/material-ui | [#29345](https://github.com/mui/material-ui/issues/29345) Adopt Material Design 3 / Material You | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#2389](https://github.com/louislam/uptime-kuma/issues/2389) Ability to show "upcoming" scheduled maintenance on status pages prior | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#3387](https://github.com/louislam/uptime-kuma/issues/3387) [groups] Boolean OR operand to get notification for total failure of r | feature | AGED | 8.5 |
@@ -62,3 +59,6 @@
 | 52818 | ionic-team/ionic-framework | [#30466](https://github.com/ionic-team/ionic-framework/issues/30466) feat: ios 26 style support | feature | AGED | 8.5 |
 | 52818 | ionic-team/ionic-framework | [#28628](https://github.com/ionic-team/ionic-framework/issues/28628) feat: add optgroup to select option | feature | AGED | 8.5 |
 | 52818 | ionic-team/ionic-framework | [#24282](https://github.com/ionic-team/ionic-framework/issues/24282) feat: Add Material Design 3 (Material You) support | feature | AGED | 8.5 |
+| 52818 | prettier/prettier | [#6517](https://github.com/prettier/prettier/issues/6517) Support Helm’s template + yaml language | feature | AGED | 8.5 |
+| 52818 | prettier/prettier | [#265](https://github.com/prettier/prettier/issues/265) Wrap comments | other | WANTED | 8.0 |
+| 52419 | apple/container | [#1511](https://github.com/apple/container/issues/1511) [Request] Add --gpus GPU passthrough support to container run/create | feature | AGED | 9.2 |
