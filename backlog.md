@@ -1,9 +1,8 @@
-# Backlog top 60 (coverage 911/1215 universe repos, 2026-12-17)
+# Backlog top 60 (coverage 911/1215 universe repos, 2026-12-18)
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
 | 251457 | react/react | [#33038](https://github.com/react/react/issues/33038) Bug: New Customizable Select: option containing span, Select containin | bug | CONFIRMED-BUG | 10.0 |
-| 181660 | flutter/flutter | [#44690](https://github.com/flutter/flutter/issues/44690) Video Player Plugin - Change to different Url dynamically | feature | FEATURE | 10.0 |
 | 72781 | dani-garcia/vaultwarden | [#246](https://github.com/dani-garcia/vaultwarden/issues/246) [META] Feature Requests | feature | WANTED | 10.0 |
 | 66344 | warpdotdev/warp | [#9024](https://github.com/warpdotdev/warp/issues/9024) [Feature Request] Richer markdown rendering in Warp — Mermaid diagrams | feature | FEATURE | 10.1 |
 | 66344 | warpdotdev/warp | [#6391](https://github.com/warpdotdev/warp/issues/6391) iPhone (iOS) support | feature | FEATURE | 10.0 |
@@ -62,3 +61,4 @@
 | 44036 | parcel-bundler/parcel | [#2991](https://github.com/parcel-bundler/parcel/issues/2991) Assets output path | feature | FEATURE | 9.0 |
 | 44036 | parcel-bundler/parcel | [#4548](https://github.com/parcel-bundler/parcel/issues/4548) Directory as entry point & Better management of (static) assets and di | feature | FEATURE | 8.1 |
 | 43537 | XTLS/Xray-core | [#4846](https://github.com/XTLS/Xray-core/issues/4846) [feature request] XHTTP Support packet down & retransmission | feature | AGED | 8.5 |
+| 43537 | XTLS/Xray-core | [#6710](https://github.com/XTLS/Xray-core/issues/6710) [Feature Request] Enhance finalmask (or add AWG 3.1 support) to allow  | feature | WANTED | 8.2 |
