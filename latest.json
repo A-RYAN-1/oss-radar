@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T05:18:13Z",
+ "generated_at": "2026-12-18T12:41:05Z",
  "params_version": "2026-12-03",
  "window_hours": 72,
  "dataset_latest": "2026-12-16 14:59:56",
  "funnel": {
-  "dataset": 3868,
-  "repo_ok_stars_license": 225,
-  "checked": 225,
-  "no_assignee_no_pr_quiet": 61,
-  "final": 37
+  "dataset": 3404,
+  "repo_ok_stars_license": 195,
+  "checked": 195,
+  "no_assignee_no_pr_quiet": 44,
+  "final": 27
  },
  "leads": [
   {
@@ -22,7 +22,7 @@
     "to-triage"
    ],
    "comments": 2,
-   "age_hours": 44.1,
+   "age_hours": 51.5,
    "stars": 116042,
    "lang": "TypeScript",
    "license": "Apache-2.0",
@@ -32,8 +32,8 @@
    "has_repro": false,
    "body_len": 728,
    "strict": false,
-   "outside_share": 0.8,
-   "outside_authors": 19,
+   "outside_share": 0.85,
+   "outside_authors": 21,
    "score": 14.56,
    "score_parts": {
     "fresh": 2.0,
@@ -73,7 +73,7 @@
     "area: config"
    ],
    "comments": 0,
-   "age_hours": 178.3,
+   "age_hours": 185.7,
    "stars": 22646,
    "lang": "Rust",
    "license": "MIT",
@@ -114,54 +114,6 @@
    ]
   },
   {
-   "repo_name": "Project-HAMi/HAMi",
-   "number": 3744,
-   "title": "Compute soft slicing on Ascend 310P1: provisioning and quota injection work, but the fixed share is not enforced under dual-Pod contention (v2.11.0)",
-   "labels": [
-    "kind/bug"
-   ],
-   "comments": 0,
-   "age_hours": 45.4,
-   "stars": 5464,
-   "lang": "Go",
-   "license": "Apache-2.0",
-   "author": "SarahLu9999",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 6553,
-   "strict": false,
-   "outside_share": 0.75,
-   "outside_authors": 6,
-   "score": 12.74,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.24,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "dev_topic": 2.5
-   },
-   "topics": [
-    "vgpu",
-    "gpu-virtualization",
-    "device-plugin",
-    "gpu-management",
-    "kubernetes-gpu-cluster",
-    "ascend",
-    "cambricon",
-    "gpu-shareable",
-    "kubernetes",
-    "metax",
-    "nvidia",
-    "hygon"
-   ]
-  },
-  {
    "repo_name": "spiceai/spiceai",
    "number": 17558,
    "title": "OpenTelemetry ingestion errors link to the observability page, which does not describe the fix",
@@ -170,7 +122,7 @@
     "area/observability"
    ],
    "comments": 0,
-   "age_hours": 45.2,
+   "age_hours": 52.6,
    "stars": 3145,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -181,7 +133,7 @@
    "body_len": 2170,
    "strict": false,
    "outside_share": 1.0,
-   "outside_authors": 8,
+   "outside_authors": 9,
    "score": 12.5,
    "score_parts": {
     "fresh": 2.0,
@@ -208,98 +160,6 @@
    ]
   },
   {
-   "repo_name": "bigcapitalhq/bigcapital",
-   "number": 1959,
-   "title": "Editing or suspending a workspace member changes their shared account",
-   "labels": [
-    "bug",
-    "Urgent",
-    "Multiple Organizations"
-   ],
-   "comments": 0,
-   "age_hours": 67.9,
-   "stars": 4334,
-   "lang": "TypeScript",
-   "license": "AGPL-3.0",
-   "author": "abouolia",
-   "author_assoc": "CONTRIBUTOR",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 726,
-   "strict": false,
-   "outside_share": 0.975,
-   "outside_authors": 6,
-   "score": 11.64,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.14,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "dev_topic": 2.5
-   },
-   "topics": [
-    "accounting",
-    "financial",
-    "inventory",
-    "bills",
-    "expenses",
-    "double-entry-accounting",
-    "payments",
-    "invoicing"
-   ]
-  },
-  {
-   "repo_name": "Qiskit/qiskit",
-   "number": 17817,
-   "title": "qs_decomposition is off by about 1e-5 for some 3-qubit matrices",
-   "labels": [
-    "bug",
-    "mod: synthesis"
-   ],
-   "comments": 2,
-   "age_hours": 68.2,
-   "stars": 8062,
-   "lang": "Python",
-   "license": "Apache-2.0",
-   "author": "KaziShadmanSakib",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 2720,
-   "strict": false,
-   "outside_share": 0.7,
-   "outside_authors": 14,
-   "score": 11.41,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 0.5,
-    "stars": 1.41,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "dev_topic": 2.5
-   },
-   "topics": [
-    "quantum-computing",
-    "qiskit",
-    "sdk",
-    "quantum-programming-language",
-    "quantum-circuit",
-    "quantum",
-    "python",
-    "c",
-    "rust"
-   ]
-  },
-  {
    "repo_name": "spack/spack",
    "number": 53490,
    "title": "`source_cache` paths using a `*_ROOT` environment variable are not expanded during `spack install`",
@@ -308,7 +168,7 @@
     "impact-low"
    ],
    "comments": 1,
-   "age_hours": 44.1,
+   "age_hours": 51.5,
    "stars": 5196,
    "lang": "Python",
    "license": "Apache-2.0",
@@ -348,51 +208,53 @@
    ]
   },
   {
-   "repo_name": "ChurchCRM/CRM",
-   "number": 13454,
-   "title": "Serve a member their own credited gifts instead of a false \u201cno contributions\u201d statement",
+   "repo_name": "l0ng-ai/openidea",
+   "number": 10596,
+   "title": "AI\u65e0\u6cd5\u770b\u5230\u548c\u64cd\u4f5c\u5df2\u5728OpenIDEA\u4e2d\u914d\u7f6e\u7684SSH\u8fde\u63a5",
    "labels": [
-    "help wanted"
+    "enhancement",
+    "needs-decision"
    ],
    "comments": 0,
-   "age_hours": 73.5,
-   "stars": 1020,
-   "lang": "PHP",
-   "license": "MIT",
-   "author": "churchcrm-hazel",
-   "author_assoc": "CONTRIBUTOR",
-   "lane_hint": "wanted",
-   "has_repro": false,
-   "body_len": 866,
+   "age_hours": 57.6,
+   "stars": 15111,
+   "lang": "TypeScript",
+   "license": "Apache-2.0",
+   "author": "PassingByThs",
+   "author_assoc": "NONE",
+   "lane_hint": "kind",
+   "has_repro": true,
+   "body_len": 768,
    "strict": false,
-   "outside_share": 0.825,
-   "outside_authors": 6,
-   "score": 10.01,
+   "outside_share": 0.5,
+   "outside_authors": 15,
+   "score": 10.18,
    "score_parts": {
-    "fresh": 1.5,
+    "fresh": 2.0,
     "quiet": 2.0,
-    "stars": 0.51,
+    "stars": 1.68,
     "outside": 2.0,
-    "kind": 0.0,
-    "wanted": 1.0,
-    "repro": 0.0,
+    "kind": 1.5,
+    "wanted": 0.0,
+    "repro": 1.0,
     "body": 0.5,
     "fit": 0.0,
-    "dev_topic": 2.5
+    "dev_topic": 2.5,
+    "non_english": -3.0
    },
    "topics": [
-    "church",
-    "crm",
-    "calendar",
-    "church-management",
-    "churchcrm",
-    "church-crm",
-    "membership-management",
-    "open-source",
-    "volunteer-management",
-    "docker",
-    "hacktoberfest",
-    "javascript"
+    "code-editor",
+    "cross-platform",
+    "dap",
+    "database-client",
+    "debugger",
+    "desktop-app",
+    "developer-tools",
+    "git",
+    "http-client",
+    "ide",
+    "intellij",
+    "lsp"
    ]
   },
   {
@@ -404,7 +266,7 @@
     "help wanted"
    ],
    "comments": 0,
-   "age_hours": 132.8,
+   "age_hours": 140.1,
    "stars": 1020,
    "lang": "PHP",
    "license": "MIT",
@@ -453,7 +315,7 @@
     "nixos"
    ],
    "comments": 0,
-   "age_hours": 56.4,
+   "age_hours": 63.8,
    "stars": 2442,
    "lang": "C++",
    "license": "MIT",
@@ -488,7 +350,7 @@
     "Housekeeping:ToClose"
    ],
    "comments": 0,
-   "age_hours": 163.4,
+   "age_hours": 170.8,
    "stars": 2843,
    "lang": "C",
    "license": "AGPL-3.0",
@@ -526,31 +388,38 @@
    ]
   },
   {
-   "repo_name": "pt-plugins/PT-depiler",
-   "number": 1828,
-   "title": "[RFC] \u5c06 contentScript.position \u4ece configStorage \u4e2d\u62c6\u51fa\uff0c\u5e76\u65b0\u589e initPosition\uff08Anchor\uff09",
+   "repo_name": "elsa-workflows/elsa-core",
+   "number": 9484,
+   "title": "Benchmark allocations and latency across workflow suspension, state serialization and bookmark resume",
    "labels": [
-    "enhancement"
+    "enhancement",
+    "performance",
+    "elsa 3",
+    "test",
+    "triaged",
+    "area:runtime",
+    "type:feature",
+    "size:S"
    ],
-   "comments": 0,
-   "age_hours": 61.9,
-   "stars": 2787,
-   "lang": "TypeScript",
+   "comments": 1,
+   "age_hours": 70.9,
+   "stars": 7951,
+   "lang": "C#",
    "license": "MIT",
-   "author": "Rhilip",
-   "author_assoc": "COLLABORATOR",
+   "author": "NeluQi",
+   "author_assoc": "NONE",
    "lane_hint": "kind",
    "has_repro": true,
-   "body_len": 11075,
+   "body_len": 10127,
    "strict": false,
-   "outside_share": 0.325,
-   "outside_authors": 6,
-   "score": 9.25,
+   "outside_share": 0.5,
+   "outside_authors": 3,
+   "score": 9.4,
    "score_parts": {
     "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 0.95,
-    "outside": 1.3,
+    "quiet": 1.0,
+    "stars": 1.4,
+    "outside": 2.0,
     "kind": 1.5,
     "wanted": 0.0,
     "repro": 1.0,
@@ -558,7 +427,10 @@
     "fit": 0.0
    },
    "topics": [
-    "private-tracker"
+    "elsa",
+    "workflows",
+    "dotnet",
+    "csharp"
    ]
   },
   {
@@ -570,7 +442,7 @@
     "ready-for-agent"
    ],
    "comments": 0,
-   "age_hours": 63.7,
+   "age_hours": 71.1,
    "stars": 5051,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -580,7 +452,7 @@
    "has_repro": false,
    "body_len": 2508,
    "strict": false,
-   "outside_share": 0.95,
+   "outside_share": 0.975,
    "outside_authors": 5,
    "score": 9.2,
    "score_parts": {
@@ -615,7 +487,7 @@
     "ENHANCEMENT"
    ],
    "comments": 0,
-   "age_hours": 40.0,
+   "age_hours": 47.4,
    "stars": 9510,
    "lang": "Kotlin",
    "license": "GPL-3.0",
@@ -655,31 +527,31 @@
    ]
   },
   {
-   "repo_name": "edde746/plezy",
-   "number": 3320,
-   "title": "[BUG] Custom sub-fonts-dir in mpv.conf dropped on surface refresh on NVIDIA Shield TV Pro (2.26.0)",
+   "repo_name": "pt-plugins/PT-depiler",
+   "number": 1828,
+   "title": "[RFC] \u5c06 contentScript.position \u4ece configStorage \u4e2d\u62c6\u51fa\uff0c\u5e76\u65b0\u589e initPosition\uff08Anchor\uff09",
    "labels": [
-    "bug"
+    "enhancement"
    ],
-   "comments": 1,
-   "age_hours": 71.3,
-   "stars": 4425,
-   "lang": "Dart",
-   "license": "GPL-3.0",
-   "author": "wapkaplet",
-   "author_assoc": "NONE",
+   "comments": 0,
+   "age_hours": 69.3,
+   "stars": 2787,
+   "lang": "TypeScript",
+   "license": "MIT",
+   "author": "Rhilip",
+   "author_assoc": "COLLABORATOR",
    "lane_hint": "kind",
    "has_repro": true,
-   "body_len": 2888,
+   "body_len": 11075,
    "strict": false,
-   "outside_share": 0.775,
-   "outside_authors": 23,
+   "outside_share": 0.3,
+   "outside_authors": 6,
    "score": 9.15,
    "score_parts": {
     "fresh": 2.0,
-    "quiet": 1.0,
-    "stars": 1.15,
-    "outside": 2.0,
+    "quiet": 2.0,
+    "stars": 0.95,
+    "outside": 1.2,
     "kind": 1.5,
     "wanted": 0.0,
     "repro": 1.0,
@@ -687,63 +559,7 @@
     "fit": 0.0
    },
    "topics": [
-    "cross-platform",
-    "flutter",
-    "plex",
-    "plex-api",
-    "plex-media-server",
-    "plexmediaserver",
-    "plex-client",
-    "jellyfin",
-    "jellyfin-client",
-    "emby",
-    "emby-client"
-   ]
-  },
-  {
-   "repo_name": "elsa-workflows/elsa-core",
-   "number": 9484,
-   "title": "Benchmark allocations and latency across workflow suspension, state serialization and bookmark resume",
-   "labels": [
-    "enhancement",
-    "performance",
-    "elsa 3",
-    "test",
-    "triaged",
-    "area:runtime",
-    "type:feature",
-    "size:S"
-   ],
-   "comments": 1,
-   "age_hours": 63.5,
-   "stars": 7951,
-   "lang": "C#",
-   "license": "MIT",
-   "author": "NeluQi",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 10127,
-   "strict": false,
-   "outside_share": 0.425,
-   "outside_authors": 3,
-   "score": 9.1,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 1.0,
-    "stars": 1.4,
-    "outside": 1.7,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0
-   },
-   "topics": [
-    "elsa",
-    "workflows",
-    "dotnet",
-    "csharp"
+    "private-tracker"
    ]
   },
   {
@@ -754,7 +570,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 61.1,
+   "age_hours": 68.5,
    "stars": 2626,
    "lang": "C++",
    "license": "GPL-3.0",
@@ -788,7 +604,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 45.5,
+   "age_hours": 52.9,
    "stars": 1951,
    "lang": "TypeScript",
    "license": "Apache-2.0",
@@ -798,7 +614,7 @@
    "has_repro": false,
    "body_len": 4890,
    "strict": false,
-   "outside_share": 1.0,
+   "outside_share": 0.75,
    "outside_authors": 4,
    "score": 8.79,
    "score_parts": {
@@ -835,7 +651,7 @@
     "coming in 0.1.35"
    ],
    "comments": 0,
-   "age_hours": 48.3,
+   "age_hours": 55.7,
    "stars": 1299,
    "lang": "C++",
    "license": "AGPL-3.0",
@@ -883,7 +699,7 @@
     "file-compat"
    ],
    "comments": 0,
-   "age_hours": 430.8,
+   "age_hours": 438.1,
    "stars": 9066,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -917,7 +733,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 1641.9,
+   "age_hours": 1649.3,
    "stars": 9066,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -944,57 +760,6 @@
    "topics": []
   },
   {
-   "repo_name": "l0ng-ai/openidea",
-   "number": 10596,
-   "title": "AI\u65e0\u6cd5\u770b\u5230\u548c\u64cd\u4f5c\u5df2\u5728OpenIDEA\u4e2d\u914d\u7f6e\u7684SSH\u8fde\u63a5",
-   "labels": [
-    "enhancement",
-    "needs-decision"
-   ],
-   "comments": 0,
-   "age_hours": 50.2,
-   "stars": 15111,
-   "lang": "TypeScript",
-   "license": "Apache-2.0",
-   "author": "PassingByThs",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 768,
-   "strict": false,
-   "outside_share": 0.9,
-   "outside_authors": 5,
-   "score": 8.18,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.68,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "dev_topic": 2.5,
-    "young_hype": -2.0,
-    "non_english": -3.0
-   },
-   "topics": [
-    "code-editor",
-    "cross-platform",
-    "dap",
-    "database-client",
-    "debugger",
-    "desktop-app",
-    "developer-tools",
-    "git",
-    "http-client",
-    "ide",
-    "intellij",
-    "lsp"
-   ]
-  },
-  {
    "repo_name": "gelenmedya/rustyfiles",
    "number": 3240,
    "title": "Windows Open/Save file dialogs fail to open after manually deleting app files",
@@ -1002,7 +767,7 @@
     "bug"
    ],
    "comments": 3,
-   "age_hours": 41.9,
+   "age_hours": 49.3,
    "stars": 13012,
    "lang": "Rust",
    "license": "MIT",
@@ -1013,7 +778,7 @@
    "body_len": 1482,
    "strict": false,
    "outside_share": 1.0,
-   "outside_authors": 15,
+   "outside_authors": 16,
    "score": 7.61,
    "score_parts": {
     "fresh": 2.0,
@@ -1049,7 +814,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 44.0,
+   "age_hours": 51.4,
    "stars": 8579,
    "lang": "Dart",
    "license": "LGPL-3.0",
@@ -1093,7 +858,7 @@
     "feature"
    ],
    "comments": 0,
-   "age_hours": 59.7,
+   "age_hours": 67.1,
    "stars": 5650,
    "lang": "Java",
    "license": "GPL-3.0",
@@ -1133,7 +898,7 @@
     "ui"
    ],
    "comments": 0,
-   "age_hours": 38002.3,
+   "age_hours": 38009.7,
    "stars": 15971,
    "lang": "TypeScript",
    "license": "GPL-2.0",
@@ -1170,7 +935,7 @@
     "bug"
    ],
    "comments": 1,
-   "age_hours": 42.4,
+   "age_hours": 49.7,
    "stars": 12761,
    "lang": "HLSL",
    "license": "GPL-3.0",
@@ -1198,42 +963,6 @@
    "topics": []
   },
   {
-   "repo_name": "skuza-oss/vodka",
-   "number": 2659,
-   "title": "\u041f\u0440\u043e\u043f\u0430\u0434\u0430\u043d\u0438\u0435 \u043c\u0430\u0448\u0438\u043d, \u0442\u0435\u043a\u0441\u0442\u0443\u0440 \u0438 \u0444\u0440\u0438\u0437\u044b \u043d\u0430 8GB VRAM / 16GB RAM / Textures/vehicles not loading + stutters on 8GB VRAM / 16GB RAM",
-   "labels": [
-    "bug",
-    "needs-logs"
-   ],
-   "comments": 1,
-   "age_hours": 69.9,
-   "stars": 12761,
-   "lang": "HLSL",
-   "license": "GPL-3.0",
-   "author": "jsxxjbdjs",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 1654,
-   "strict": false,
-   "outside_share": 1.0,
-   "outside_authors": 7,
-   "score": 6.61,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 1.0,
-    "stars": 1.61,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "young_hype": -2.0
-   },
-   "topics": []
-  },
-  {
    "repo_name": "AnInsomniacy/rayburst",
    "number": 882,
    "title": "[BUG]: \u6bcf\u6b21\u6253\u5f00\u90fd\u6709\u4e00\u4e2aerror\u4efb\u52a1",
@@ -1241,7 +970,7 @@
     "bug"
    ],
    "comments": 0,
-   "age_hours": 49.3,
+   "age_hours": 56.7,
    "stars": 11985,
    "lang": "TypeScript",
    "license": "MIT",
@@ -1276,7 +1005,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 46.6,
+   "age_hours": 54.0,
    "stars": 2171,
    "lang": "Kotlin",
    "license": "GPL-3.0",
@@ -1325,7 +1054,7 @@
     "playback"
    ],
    "comments": 0,
-   "age_hours": 59.8,
+   "age_hours": 67.2,
    "stars": 3850,
    "lang": "Rust",
    "license": "GPL-3.0",
@@ -1364,48 +1093,39 @@
    ]
   },
   {
-   "repo_name": "metasequoiaime/msime-windows",
-   "number": 1755,
-   "title": "[Feat] \u5e0c\u671b\u80fd\u52a0\u5f3a\u4e0b\u5168\u62fc\u4e0b\u7684\u7b80\u62fc\u80fd\u529b",
+   "repo_name": "skuza-oss/vodka",
+   "number": 3360,
+   "title": "LINUX PERFORMANCE DROP",
    "labels": [
-    "enhancement"
+    "bug"
    ],
-   "comments": 0,
-   "age_hours": 68.1,
-   "stars": 3743,
-   "lang": "C++",
+   "comments": 2,
+   "age_hours": 52.5,
+   "stars": 12761,
+   "lang": "HLSL",
    "license": "GPL-3.0",
-   "author": "GF-Huang",
+   "author": "Daddy900",
    "author_assoc": "NONE",
    "lane_hint": "kind",
    "has_repro": false,
-   "body_len": 763,
+   "body_len": 2613,
    "strict": false,
-   "outside_share": 0.55,
-   "outside_authors": 11,
-   "score": 6.07,
+   "outside_share": 1.0,
+   "outside_authors": 7,
+   "score": 6.11,
    "score_parts": {
     "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.07,
+    "quiet": 0.5,
+    "stars": 1.61,
     "outside": 2.0,
     "kind": 1.5,
     "wanted": 0.0,
     "repro": 0.0,
     "body": 0.5,
     "fit": 0.0,
-    "non_english": -3.0
+    "young_hype": -2.0
    },
-   "topics": [
-    "chinese",
-    "ime",
-    "input-method",
-    "japanese",
-    "tsf",
-    "metasequoia",
-    "windows",
-    "windows-11"
-   ]
+   "topics": []
   },
   {
    "repo_name": "PCSX2/pcsx2",
@@ -1416,7 +1136,7 @@
     "GS: Hardware"
    ],
    "comments": 4,
-   "age_hours": 60.7,
+   "age_hours": 68.1,
    "stars": 16283,
    "lang": "C++",
    "license": "GPL-3.0",
@@ -1447,185 +1167,6 @@
     "cpp",
     "ps2",
     "pcsx2"
-   ]
-  },
-  {
-   "repo_name": "tiann/iDroid",
-   "number": 2215,
-   "title": "interface of ios freezes evry time after playing the game",
-   "labels": [
-    "bug",
-    "triage:bug"
-   ],
-   "comments": 3,
-   "age_hours": 63.9,
-   "stars": 6172,
-   "lang": "C++",
-   "license": "GPL-3.0",
-   "author": "hamza491956864",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 867,
-   "strict": false,
-   "outside_share": 0.95,
-   "outside_authors": 19,
-   "score": 4.79,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 0.0,
-    "stars": 1.29,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "consumer_topic": -2.5
-   },
-   "topics": [
-    "android",
-    "ios",
-    "virtual-machine"
-   ]
-  },
-  {
-   "repo_name": "yuan278501381/Tools3000",
-   "number": 263,
-   "title": "[Feature] \u5360\u7528\u5185\u5b58\u6709\u4e9b\u9ad8\uff0c\u4f18\u5316\u4e0b\u4f1a\u66f4\u597d",
-   "labels": [
-    "enhancement"
-   ],
-   "comments": 1,
-   "age_hours": 40.2,
-   "stars": 1394,
-   "lang": "C++",
-   "license": "GPL-3.0",
-   "author": "Anthony-981",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 269,
-   "strict": false,
-   "outside_share": 0.7777777777777778,
-   "outside_authors": 6,
-   "score": 4.64,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 1.0,
-    "stars": 0.64,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "non_english": -3.0
-   },
-   "topics": [
-    "cpp",
-    "file-search",
-    "mouse-gestures",
-    "ocr",
-    "productivity",
-    "rust",
-    "screenshot",
-    "windows",
-    "clipboard-manager",
-    "image-viewer",
-    "quicklook",
-    "screen-recorder"
-   ]
-  },
-  {
-   "repo_name": "yuan278501381/Tools3000",
-   "number": 252,
-   "title": "[Feature] \u5e0c\u671b\u589e\u52a0pixpin\u540c\u6b3e\u7684\u7bad\u5934\uff0c\u4f18\u5316\u622a\u56fe\u7684\u5feb\u6377\u952e\u63d0\u793a\u7a97",
-   "labels": [
-    "enhancement"
-   ],
-   "comments": 1,
-   "age_hours": 51.6,
-   "stars": 1394,
-   "lang": "C++",
-   "license": "GPL-3.0",
-   "author": "DarkDance007",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 602,
-   "strict": false,
-   "outside_share": 0.7777777777777778,
-   "outside_authors": 6,
-   "score": 4.64,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 1.0,
-    "stars": 0.64,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "non_english": -3.0
-   },
-   "topics": [
-    "cpp",
-    "file-search",
-    "mouse-gestures",
-    "ocr",
-    "productivity",
-    "rust",
-    "screenshot",
-    "windows",
-    "clipboard-manager",
-    "image-viewer",
-    "quicklook",
-    "screen-recorder"
-   ]
-  },
-  {
-   "repo_name": "bggRGjQaUbCoE/PiliPlus",
-   "number": 3708,
-   "title": "[FR] \u65e0\u6cd5\u540c\u610f\u8054\u5408\u6295\u7a3f",
-   "labels": [
-    "enhancement"
-   ],
-   "comments": 0,
-   "age_hours": 65.3,
-   "stars": 22239,
-   "lang": "Dart",
-   "license": "GPL-3.0",
-   "author": "watercold-Lin0s",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 259,
-   "strict": false,
-   "outside_share": 0.875,
-   "outside_authors": 27,
-   "score": 4.35,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.85,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "consumer_topic": -2.5,
-    "non_english": -3.0
-   },
-   "topics": [
-    "android",
-    "flutter",
-    "ios",
-    "windows",
-    "macos",
-    "linux-desktop"
    ]
   }
  ]
