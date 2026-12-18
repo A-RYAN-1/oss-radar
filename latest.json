@@ -1,67 +1,17 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T12:41:05Z",
+ "generated_at": "2026-12-18T19:45:09Z",
  "params_version": "2026-12-03",
  "window_hours": 72,
  "dataset_latest": "2026-12-16 14:59:56",
  "funnel": {
-  "dataset": 3404,
-  "repo_ok_stars_license": 195,
-  "checked": 195,
-  "no_assignee_no_pr_quiet": 44,
-  "final": 27
+  "dataset": 2804,
+  "repo_ok_stars_license": 160,
+  "checked": 160,
+  "no_assignee_no_pr_quiet": 35,
+  "final": 20
  },
  "leads": [
-  {
-   "repo_name": "supabase/supabase",
-   "number": 55343,
-   "title": "Supabase Custom SMTP Not Sending Password Recovery Emails (Northwest SMTP)",
-   "labels": [
-    "bug",
-    "external-issue",
-    "to-triage"
-   ],
-   "comments": 2,
-   "age_hours": 51.5,
-   "stars": 116042,
-   "lang": "TypeScript",
-   "license": "Apache-2.0",
-   "author": "nagsadbindu-hue",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 728,
-   "strict": false,
-   "outside_share": 0.85,
-   "outside_authors": 21,
-   "score": 14.56,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 0.5,
-    "stars": 2.56,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 3.0,
-    "dev_topic": 2.5
-   },
-   "topics": [
-    "firebase",
-    "supabase",
-    "realtime",
-    "postgrest",
-    "postgres",
-    "postgresql",
-    "websockets",
-    "deno",
-    "embeddings",
-    "vectors",
-    "alternative",
-    "auth"
-   ]
-  },
   {
    "repo_name": "1jehuang/jcode",
    "number": 2682,
@@ -73,7 +23,7 @@
     "area: config"
    ],
    "comments": 0,
-   "age_hours": 185.7,
+   "age_hours": 192.7,
    "stars": 22646,
    "lang": "Rust",
    "license": "MIT",
@@ -122,7 +72,7 @@
     "area/observability"
    ],
    "comments": 0,
-   "age_hours": 52.6,
+   "age_hours": 59.7,
    "stars": 3145,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -160,54 +110,6 @@
    ]
   },
   {
-   "repo_name": "spack/spack",
-   "number": 53490,
-   "title": "`source_cache` paths using a `*_ROOT` environment variable are not expanded during `spack install`",
-   "labels": [
-    "bug",
-    "impact-low"
-   ],
-   "comments": 1,
-   "age_hours": 51.5,
-   "stars": 5196,
-   "lang": "Python",
-   "license": "Apache-2.0",
-   "author": "alalazo",
-   "author_assoc": "MEMBER",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 2092,
-   "strict": false,
-   "outside_share": 0.15,
-   "outside_authors": 5,
-   "score": 10.32,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 1.0,
-    "stars": 1.22,
-    "outside": 0.6,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "dev_topic": 2.5
-   },
-   "topics": [
-    "python",
-    "spack",
-    "package-manager",
-    "hpc",
-    "build-tools",
-    "radiuss",
-    "scientific-computing",
-    "macos",
-    "linux",
-    "hpsf",
-    "windows"
-   ]
-  },
-  {
    "repo_name": "l0ng-ai/openidea",
    "number": 10596,
    "title": "AI\u65e0\u6cd5\u770b\u5230\u548c\u64cd\u4f5c\u5df2\u5728OpenIDEA\u4e2d\u914d\u7f6e\u7684SSH\u8fde\u63a5",
@@ -216,7 +118,7 @@
     "needs-decision"
    ],
    "comments": 0,
-   "age_hours": 57.6,
+   "age_hours": 64.7,
    "stars": 15111,
    "lang": "TypeScript",
    "license": "Apache-2.0",
@@ -226,8 +128,8 @@
    "has_repro": true,
    "body_len": 768,
    "strict": false,
-   "outside_share": 0.5,
-   "outside_authors": 15,
+   "outside_share": 0.55,
+   "outside_authors": 12,
    "score": 10.18,
    "score_parts": {
     "fresh": 2.0,
@@ -266,7 +168,7 @@
     "help wanted"
    ],
    "comments": 0,
-   "age_hours": 140.1,
+   "age_hours": 147.2,
    "stars": 1020,
    "lang": "PHP",
    "license": "MIT",
@@ -276,8 +178,8 @@
    "has_repro": false,
    "body_len": 2716,
    "strict": false,
-   "outside_share": 0.825,
-   "outside_authors": 6,
+   "outside_share": 0.85,
+   "outside_authors": 7,
    "score": 10.01,
    "score_parts": {
     "fresh": 1.5,
@@ -315,7 +217,7 @@
     "nixos"
    ],
    "comments": 0,
-   "age_hours": 63.8,
+   "age_hours": 70.9,
    "stars": 2442,
    "lang": "C++",
    "license": "MIT",
@@ -325,8 +227,8 @@
    "has_repro": true,
    "body_len": 10902,
    "strict": false,
-   "outside_share": 0.65,
-   "outside_authors": 9,
+   "outside_share": 0.7,
+   "outside_authors": 13,
    "score": 9.89,
    "score_parts": {
     "fresh": 2.0,
@@ -350,7 +252,7 @@
     "Housekeeping:ToClose"
    ],
    "comments": 0,
-   "age_hours": 170.8,
+   "age_hours": 177.9,
    "stars": 2843,
    "lang": "C",
    "license": "AGPL-3.0",
@@ -388,98 +290,6 @@
    ]
   },
   {
-   "repo_name": "elsa-workflows/elsa-core",
-   "number": 9484,
-   "title": "Benchmark allocations and latency across workflow suspension, state serialization and bookmark resume",
-   "labels": [
-    "enhancement",
-    "performance",
-    "elsa 3",
-    "test",
-    "triaged",
-    "area:runtime",
-    "type:feature",
-    "size:S"
-   ],
-   "comments": 1,
-   "age_hours": 70.9,
-   "stars": 7951,
-   "lang": "C#",
-   "license": "MIT",
-   "author": "NeluQi",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 10127,
-   "strict": false,
-   "outside_share": 0.5,
-   "outside_authors": 3,
-   "score": 9.4,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 1.0,
-    "stars": 1.4,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0
-   },
-   "topics": [
-    "elsa",
-    "workflows",
-    "dotnet",
-    "csharp"
-   ]
-  },
-  {
-   "repo_name": "withcoral/coral",
-   "number": 3972,
-   "title": "Add coral-ee-scim: Enterprise Feature gating, request hardening, and discovery endpoints",
-   "labels": [
-    "enhancement",
-    "ready-for-agent"
-   ],
-   "comments": 0,
-   "age_hours": 71.1,
-   "stars": 5051,
-   "lang": "Rust",
-   "license": "Apache-2.0",
-   "author": "sauldhernandez",
-   "author_assoc": "COLLABORATOR",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 2508,
-   "strict": false,
-   "outside_share": 0.975,
-   "outside_authors": 5,
-   "score": 9.2,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.2,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0
-   },
-   "topics": [
-    "agent-security",
-    "ai-agents",
-    "code-mode",
-    "mcp",
-    "mcp-gateway",
-    "mcp-server",
-    "model-context-protocol",
-    "rust",
-    "self-hosted",
-    "typescript"
-   ]
-  },
-  {
    "repo_name": "rukamori/ArchiveTune",
    "number": 1688,
    "title": "Feature Request: Add Audio Effects (Reverb, Echo, Bass Boost, etc.)",
@@ -487,7 +297,7 @@
     "ENHANCEMENT"
    ],
    "comments": 0,
-   "age_hours": 47.4,
+   "age_hours": 54.4,
    "stars": 9510,
    "lang": "Kotlin",
    "license": "GPL-3.0",
@@ -527,67 +337,66 @@
    ]
   },
   {
-   "repo_name": "pt-plugins/PT-depiler",
-   "number": 1828,
-   "title": "[RFC] \u5c06 contentScript.position \u4ece configStorage \u4e2d\u62c6\u51fa\uff0c\u5e76\u65b0\u589e initPosition\uff08Anchor\uff09",
+   "repo_name": "storytold/cadcraft",
+   "number": 3671,
+   "title": "[Feature Request] Support importing Siemens NX (.prt) and CATIA (.CATPart/.CATProduct) files",
    "labels": [
-    "enhancement"
+    "enhancement",
+    "file-compat"
    ],
    "comments": 0,
-   "age_hours": 69.3,
-   "stars": 2787,
-   "lang": "TypeScript",
-   "license": "MIT",
-   "author": "Rhilip",
-   "author_assoc": "COLLABORATOR",
+   "age_hours": 445.2,
+   "stars": 9066,
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "author": "shuyueW1991",
+   "author_assoc": "NONE",
    "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 11075,
+   "has_repro": false,
+   "body_len": 1553,
    "strict": false,
-   "outside_share": 0.3,
-   "outside_authors": 6,
-   "score": 9.15,
+   "outside_share": 0.475,
+   "outside_authors": 10,
+   "score": 8.86,
    "score_parts": {
-    "fresh": 2.0,
+    "fresh": 1.5,
     "quiet": 2.0,
-    "stars": 0.95,
-    "outside": 1.2,
+    "stars": 1.46,
+    "outside": 1.9,
     "kind": 1.5,
     "wanted": 0.0,
-    "repro": 1.0,
+    "repro": 0.0,
     "body": 0.5,
     "fit": 0.0
    },
-   "topics": [
-    "private-tracker"
-   ]
+   "topics": []
   },
   {
-   "repo_name": "CutWire-Studios/Drift",
-   "number": 715,
-   "title": "[Feature]: Caption generation options and a cue-list editor",
+   "repo_name": "storytold/cadcraft",
+   "number": 278,
+   "title": "Green energy blocks: solar panels, EV charger, home battery",
    "labels": [
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 68.5,
-   "stars": 2626,
-   "lang": "C++",
-   "license": "GPL-3.0",
-   "author": "Kalana-Pankaja",
-   "author_assoc": "MEMBER",
+   "age_hours": 1656.4,
+   "stars": 9066,
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "author": "Vey27",
+   "author_assoc": "NONE",
    "lane_hint": "kind",
    "has_repro": false,
-   "body_len": 1886,
+   "body_len": 423,
    "strict": false,
-   "outside_share": 0.925,
-   "outside_authors": 8,
-   "score": 8.92,
+   "outside_share": 0.475,
+   "outside_authors": 10,
+   "score": 8.86,
    "score_parts": {
-    "fresh": 2.0,
+    "fresh": 1.5,
     "quiet": 2.0,
-    "stars": 0.92,
-    "outside": 2.0,
+    "stars": 1.46,
+    "outside": 1.9,
     "kind": 1.5,
     "wanted": 0.0,
     "repro": 0.0,
@@ -604,7 +413,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 52.9,
+   "age_hours": 60.0,
    "stars": 1951,
    "lang": "TypeScript",
    "license": "Apache-2.0",
@@ -614,8 +423,8 @@
    "has_repro": false,
    "body_len": 4890,
    "strict": false,
-   "outside_share": 0.75,
-   "outside_authors": 4,
+   "outside_share": 0.625,
+   "outside_authors": 3,
    "score": 8.79,
    "score_parts": {
     "fresh": 2.0,
@@ -651,7 +460,7 @@
     "coming in 0.1.35"
    ],
    "comments": 0,
-   "age_hours": 55.7,
+   "age_hours": 62.8,
    "stars": 1299,
    "lang": "C++",
    "license": "AGPL-3.0",
@@ -691,75 +500,6 @@
    ]
   },
   {
-   "repo_name": "storytold/cadcraft",
-   "number": 3671,
-   "title": "[Feature Request] Support importing Siemens NX (.prt) and CATIA (.CATPart/.CATProduct) files",
-   "labels": [
-    "enhancement",
-    "file-compat"
-   ],
-   "comments": 0,
-   "age_hours": 438.1,
-   "stars": 9066,
-   "lang": "Rust",
-   "license": "Apache-2.0",
-   "author": "shuyueW1991",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 1553,
-   "strict": false,
-   "outside_share": 0.375,
-   "outside_authors": 10,
-   "score": 8.46,
-   "score_parts": {
-    "fresh": 1.5,
-    "quiet": 2.0,
-    "stars": 1.46,
-    "outside": 1.5,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0
-   },
-   "topics": []
-  },
-  {
-   "repo_name": "storytold/cadcraft",
-   "number": 278,
-   "title": "Green energy blocks: solar panels, EV charger, home battery",
-   "labels": [
-    "enhancement"
-   ],
-   "comments": 0,
-   "age_hours": 1649.3,
-   "stars": 9066,
-   "lang": "Rust",
-   "license": "Apache-2.0",
-   "author": "Vey27",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 423,
-   "strict": false,
-   "outside_share": 0.375,
-   "outside_authors": 10,
-   "score": 8.46,
-   "score_parts": {
-    "fresh": 1.5,
-    "quiet": 2.0,
-    "stars": 1.46,
-    "outside": 1.5,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0
-   },
-   "topics": []
-  },
-  {
    "repo_name": "gelenmedya/rustyfiles",
    "number": 3240,
    "title": "Windows Open/Save file dialogs fail to open after manually deleting app files",
@@ -767,7 +507,7 @@
     "bug"
    ],
    "comments": 3,
-   "age_hours": 49.3,
+   "age_hours": 56.4,
    "stars": 13012,
    "lang": "Rust",
    "license": "MIT",
@@ -778,7 +518,7 @@
    "body_len": 1482,
    "strict": false,
    "outside_share": 1.0,
-   "outside_authors": 16,
+   "outside_authors": 15,
    "score": 7.61,
    "score_parts": {
     "fresh": 2.0,
@@ -814,7 +554,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 51.4,
+   "age_hours": 58.4,
    "stars": 8579,
    "lang": "Dart",
    "license": "LGPL-3.0",
@@ -824,8 +564,8 @@
    "has_repro": false,
    "body_len": 938,
    "strict": false,
-   "outside_share": 0.8,
-   "outside_authors": 16,
+   "outside_share": 0.825,
+   "outside_authors": 17,
    "score": 6.93,
    "score_parts": {
     "fresh": 2.0,
@@ -851,44 +591,6 @@
    ]
   },
   {
-   "repo_name": "MorpheApp/morphe-patches",
-   "number": 6500,
-   "title": "feat(YouTube): Show a description preview under the video title",
-   "labels": [
-    "feature"
-   ],
-   "comments": 0,
-   "age_hours": 67.1,
-   "stars": 5650,
-   "lang": "Java",
-   "license": "GPL-3.0",
-   "author": "moyshiginzburg",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 1306,
-   "strict": false,
-   "outside_share": 1.0,
-   "outside_authors": 14,
-   "score": 6.75,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.25,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "consumer_topic": -2.5
-   },
-   "topics": [
-    "android",
-    "morphe"
-   ]
-  },
-  {
    "repo_name": "Stremio/stremio-web",
    "number": 340,
    "title": "Add toggle to disable Chromecast",
@@ -898,7 +600,7 @@
     "ui"
    ],
    "comments": 0,
-   "age_hours": 38009.7,
+   "age_hours": 38016.8,
    "stars": 15971,
    "lang": "TypeScript",
    "license": "GPL-2.0",
@@ -935,7 +637,7 @@
     "bug"
    ],
    "comments": 1,
-   "age_hours": 49.7,
+   "age_hours": 56.8,
    "stars": 12761,
    "lang": "HLSL",
    "license": "GPL-3.0",
@@ -970,7 +672,7 @@
     "bug"
    ],
    "comments": 0,
-   "age_hours": 56.7,
+   "age_hours": 63.7,
    "stars": 11985,
    "lang": "TypeScript",
    "license": "MIT",
@@ -1005,7 +707,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 54.0,
+   "age_hours": 61.1,
    "stars": 2171,
    "lang": "Kotlin",
    "license": "GPL-3.0",
@@ -1046,53 +748,6 @@
    ]
   },
   {
-   "repo_name": "sonorahq/sonora",
-   "number": 2380,
-   "title": "feat: Support UPnP/DLNA output for network streamers and renderers",
-   "labels": [
-    "enhancement",
-    "playback"
-   ],
-   "comments": 0,
-   "age_hours": 67.2,
-   "stars": 3850,
-   "lang": "Rust",
-   "license": "GPL-3.0",
-   "author": "abalajiksh",
-   "author_assoc": "CONTRIBUTOR",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 1545,
-   "strict": false,
-   "outside_share": 0.425,
-   "outside_authors": 11,
-   "score": 6.29,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.09,
-    "outside": 1.7,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "consumer_topic": -2.5
-   },
-   "topics": [
-    "gpui",
-    "music-player",
-    "spotify",
-    "streaming",
-    "youtube",
-    "applemusic",
-    "deezer",
-    "navidrome-client",
-    "subsonic-client",
-    "rust"
-   ]
-  },
-  {
    "repo_name": "skuza-oss/vodka",
    "number": 3360,
    "title": "LINUX PERFORMANCE DROP",
@@ -1100,7 +755,7 @@
     "bug"
    ],
    "comments": 2,
-   "age_hours": 52.5,
+   "age_hours": 59.6,
    "stars": 12761,
    "lang": "HLSL",
    "license": "GPL-3.0",
@@ -1128,45 +783,88 @@
    "topics": []
   },
   {
-   "repo_name": "PCSX2/pcsx2",
-   "number": 15334,
-   "title": "[BUG]: Graphical glitches in Harry Potter and the Half-Blood Prince when using hardware renderer",
+   "repo_name": "Fei-Craft/DS-Bot",
+   "number": 4019,
+   "title": "[Bug] npm \u5305 ds-bot@0.4.12 \u7f3a src/host/prompt-overrides.js\uff0c\u4f5c\u4e3a DSH \u63d2\u4ef6\u52a0\u8f7d\u65f6 ERR_MODULE_NOT_FOUND",
    "labels": [
-    "Bug",
-    "GS: Hardware"
+    "bug",
+    "P0",
+    "area/build"
    ],
-   "comments": 4,
-   "age_hours": 68.1,
-   "stars": 16283,
-   "lang": "C++",
-   "license": "GPL-3.0",
-   "author": "Heightoflight",
+   "comments": 1,
+   "age_hours": 86.4,
+   "stars": 10461,
+   "lang": "JavaScript",
+   "license": "Apache-2.0",
+   "author": "Hovitesalyn-Luoe",
+   "author_assoc": "NONE",
+   "lane_hint": "kind",
+   "has_repro": true,
+   "body_len": 1787,
+   "strict": false,
+   "outside_share": 0.175,
+   "outside_authors": 6,
+   "score": 5.72,
+   "score_parts": {
+    "fresh": 1.5,
+    "quiet": 1.0,
+    "stars": 1.52,
+    "outside": 0.7,
+    "kind": 1.5,
+    "wanted": 0.0,
+    "repro": 1.0,
+    "body": 0.5,
+    "fit": 0.0,
+    "young_hype": -2.0
+   },
+   "topics": [
+    "bot",
+    "deepseek-harness",
+    "dsh-plugin",
+    "multi-agent"
+   ]
+  },
+  {
+   "repo_name": "Fei-Craft/DS-Bot",
+   "number": 4066,
+   "title": "\u5b8c\u5168\u6743\u9650\u7684bot\u4e0d\u80fd\u8c03\u7528\u5de5\u5177\uff0c\u4f1a\u7533\u8bf7\u8ba9\u6211\u6362\u56de\u5ba1\u6279\u6a21\u5f0f",
+   "labels": [
+    "bug",
+    "P1",
+    "needs-info"
+   ],
+   "comments": 1,
+   "age_hours": 65.5,
+   "stars": 10461,
+   "lang": "JavaScript",
+   "license": "Apache-2.0",
+   "author": "jykhy123-cmd",
    "author_assoc": "NONE",
    "lane_hint": "kind",
    "has_repro": false,
-   "body_len": 788,
+   "body_len": 755,
    "strict": false,
-   "outside_share": 0.425,
-   "outside_authors": 7,
-   "score": 4.91,
+   "outside_share": 0.175,
+   "outside_authors": 6,
+   "score": 2.22,
    "score_parts": {
     "fresh": 2.0,
-    "quiet": 0.0,
-    "stars": 1.71,
-    "outside": 1.7,
+    "quiet": 1.0,
+    "stars": 1.52,
+    "outside": 0.7,
     "kind": 1.5,
     "wanted": 0.0,
     "repro": 0.0,
     "body": 0.5,
     "fit": 0.0,
-    "consumer_topic": -2.5
+    "young_hype": -2.0,
+    "non_english": -3.0
    },
    "topics": [
-    "emulation",
-    "emulator",
-    "cpp",
-    "ps2",
-    "pcsx2"
+    "bot",
+    "deepseek-harness",
+    "dsh-plugin",
+    "multi-agent"
    ]
   }
  ]
