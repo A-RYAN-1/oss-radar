@@ -1,65 +1,15 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T14:58:32Z",
+ "generated_at": "2026-12-19T19:06:39Z",
  "params_version": "2026-12-03",
  "window_hours": 72,
  "dataset_latest": "2026-12-16 14:59:56",
  "funnel": {
-  "dataset": 964,
-  "repo_ok_stars_license": 45,
-  "checked": 45,
-  "no_assignee_no_pr_quiet": 1,
-  "final": 1
+  "dataset": 921,
+  "repo_ok_stars_license": 39,
+  "checked": 39,
+  "no_assignee_no_pr_quiet": 0,
+  "final": 0
  },
- "leads": [
-  {
-   "repo_name": "ChurchCRM/CRM",
-   "number": 13145,
-   "title": "Sign-in and password wording: one whole password-rule sentence counted in characters, first-login greeting, one name per concept on these surfaces",
-   "labels": [
-    "good first issue",
-    "help wanted"
-   ],
-   "comments": 0,
-   "age_hours": 166.4,
-   "stars": 1020,
-   "lang": "PHP",
-   "license": "MIT",
-   "author": "churchcrm-hazel",
-   "author_assoc": "CONTRIBUTOR",
-   "lane_hint": "wanted",
-   "has_repro": false,
-   "body_len": 2716,
-   "strict": false,
-   "outside_share": 0.875,
-   "outside_authors": 7,
-   "score": 10.01,
-   "score_parts": {
-    "fresh": 1.5,
-    "quiet": 2.0,
-    "stars": 0.51,
-    "outside": 2.0,
-    "kind": 0.0,
-    "wanted": 1.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "dev_topic": 2.5
-   },
-   "topics": [
-    "church",
-    "crm",
-    "calendar",
-    "church-management",
-    "churchcrm",
-    "church-crm",
-    "membership-management",
-    "open-source",
-    "volunteer-management",
-    "docker",
-    "hacktoberfest",
-    "javascript"
-   ]
-  }
- ]
+ "leads": []
 }
