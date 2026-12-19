@@ -27,14 +27,12 @@
 | 130863 | shadcn-ui/ui | [#7736](https://github.com/shadcn-ui/ui/issues/7736) [bug]: Components are exporting constants and functions causing Fast R | bug | AGED | 8.3 |
 | 124386 | electron/electron | [#39633](https://github.com/electron/electron/issues/39633) [Enhancement]: support new documentPictureInPicture M116 Feature | feature | AGED | 8.5 |
 | 121468 | mrdoob/three.js | [#26673](https://github.com/mrdoob/three.js/issues/26673) WebGPURenderer: Increase performance | feature | AGED | 8.5 |
-| 112565 | nexu-io/open-design | [#6568](https://github.com/nexu-io/open-design/issues/6568) Why did you change to light mode only? | feature | AGED | 8.3 |
 | 105678 | microsoft/terminal | [#18691](https://github.com/microsoft/terminal/issues/18691) Alt+tab switching windows will make the input method abnormal | bug | CONFIRMED-BUG | 8.4 |
 | 99500 | mui/material-ui | [#29345](https://github.com/mui/material-ui/issues/29345) Adopt Material Design 3 / Material You | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#2389](https://github.com/louislam/uptime-kuma/issues/2389) Ability to show "upcoming" scheduled maintenance on status pages prior | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#3387](https://github.com/louislam/uptime-kuma/issues/3387) [groups] Boolean OR operand to get notification for total failure of r | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#5433](https://github.com/louislam/uptime-kuma/issues/5433) Group monitors by tag for maintenance | feature | AGED | 8.2 |
 | 91788 | syncthing/syncthing | [#4309](https://github.com/syncthing/syncthing/issues/4309) Editable Folder Paths | feature | AGED | 8.5 |
-| 91788 | syncthing/syncthing | [#8914](https://github.com/syncthing/syncthing/issues/8914) Always syncing 95% for encrypted devices and removed files | bug | AGED | 8.5 |
 | 91551 | mermaid-js/mermaid | [#2807](https://github.com/mermaid-js/mermaid/issues/2807) ER graphs tend to get REALLY wide | bug | CONFIRMED-BUG | 9.4 |
 | 91551 | mermaid-js/mermaid | [#2623](https://github.com/mermaid-js/mermaid/issues/2623) BPMN support | feature | AGED | 8.5 |
 | 91551 | mermaid-js/mermaid | [#2567](https://github.com/mermaid-js/mermaid/issues/2567) Share nodes between subgraphs | feature | AGED | 8.2 |
@@ -62,3 +60,5 @@
 | 55718 | herdrdev/herdr | [#4511](https://github.com/herdrdev/herdr/issues/4511) OpenCode V2 pane reports idle while a background subagent is still run | bug | CONFIRMED-BUG | 9.2 |
 | 52818 | ionic-team/ionic-framework | [#30466](https://github.com/ionic-team/ionic-framework/issues/30466) feat: ios 26 style support | feature | AGED | 8.5 |
 | 52818 | ionic-team/ionic-framework | [#28628](https://github.com/ionic-team/ionic-framework/issues/28628) feat: add optgroup to select option | feature | AGED | 8.5 |
+| 52818 | ionic-team/ionic-framework | [#24282](https://github.com/ionic-team/ionic-framework/issues/24282) feat: Add Material Design 3 (Material You) support | feature | AGED | 8.5 |
+| 52818 | prettier/prettier | [#6517](https://github.com/prettier/prettier/issues/6517) Support Helm’s template + yaml language | feature | AGED | 8.5 |
