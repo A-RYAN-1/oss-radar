@@ -1,63 +1,17 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T00:28:19Z",
+ "generated_at": "2026-12-19T09:09:52Z",
  "params_version": "2026-12-03",
  "window_hours": 72,
  "dataset_latest": "2026-12-16 14:59:56",
  "funnel": {
-  "dataset": 2379,
-  "repo_ok_stars_license": 147,
-  "checked": 147,
-  "no_assignee_no_pr_quiet": 29,
-  "final": 17
+  "dataset": 1612,
+  "repo_ok_stars_license": 95,
+  "checked": 95,
+  "no_assignee_no_pr_quiet": 16,
+  "final": 9
  },
  "leads": [
-  {
-   "repo_name": "spiceai/spiceai",
-   "number": 17558,
-   "title": "OpenTelemetry ingestion errors link to the observability page, which does not describe the fix",
-   "labels": [
-    "kind/bug",
-    "area/observability"
-   ],
-   "comments": 0,
-   "age_hours": 64.4,
-   "stars": 3145,
-   "lang": "Rust",
-   "license": "Apache-2.0",
-   "author": "phillipleblanc",
-   "author_assoc": "CONTRIBUTOR",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 2170,
-   "strict": false,
-   "outside_share": 1.0,
-   "outside_authors": 9,
-   "score": 12.5,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.0,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "dev_topic": 2.5
-   },
-   "topics": [
-    "artificial-intelligence",
-    "developers",
-    "machine-learning",
-    "data",
-    "sql",
-    "infrastructure",
-    "data-federation",
-    "full-text-search",
-    "llm-inference"
-   ]
-  },
   {
    "repo_name": "ChurchCRM/CRM",
    "number": 13145,
@@ -67,7 +21,7 @@
     "help wanted"
    ],
    "comments": 0,
-   "age_hours": 151.9,
+   "age_hours": 160.6,
    "stars": 1020,
    "lang": "PHP",
    "license": "MIT",
@@ -78,7 +32,7 @@
    "body_len": 2716,
    "strict": false,
    "outside_share": 0.875,
-   "outside_authors": 8,
+   "outside_authors": 7,
    "score": 10.01,
    "score_parts": {
     "fresh": 1.5,
@@ -108,52 +62,6 @@
    ]
   },
   {
-   "repo_name": "open5gs/open5gs",
-   "number": 5320,
-   "title": "[Bug]: timer callback self-deletion causes use-after-free in ogs_timer_mgr_expire",
-   "labels": [
-    "Bug",
-    "Housekeeping:ToClose"
-   ],
-   "comments": 0,
-   "age_hours": 182.6,
-   "stars": 2843,
-   "lang": "C",
-   "license": "AGPL-3.0",
-   "author": "zeetee1235",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 3280,
-   "strict": false,
-   "outside_share": 0.725,
-   "outside_authors": 9,
-   "score": 9.45,
-   "score_parts": {
-    "fresh": 1.5,
-    "quiet": 2.0,
-    "stars": 0.95,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0
-   },
-   "topics": [
-    "5g",
-    "5gc",
-    "4g",
-    "epc",
-    "lte",
-    "core",
-    "network",
-    "open5gs",
-    "nr",
-    "3gpp"
-   ]
-  },
-  {
    "repo_name": "rukamori/ArchiveTune",
    "number": 1688,
    "title": "Feature Request: Add Audio Effects (Reverb, Echo, Bass Boost, etc.)",
@@ -161,7 +69,7 @@
     "ENHANCEMENT"
    ],
    "comments": 0,
-   "age_hours": 59.2,
+   "age_hours": 67.9,
    "stars": 9510,
    "lang": "Kotlin",
    "license": "GPL-3.0",
@@ -209,7 +117,7 @@
     "file-compat"
    ],
    "comments": 0,
-   "age_hours": 449.9,
+   "age_hours": 458.6,
    "stars": 9066,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -219,14 +127,14 @@
    "has_repro": false,
    "body_len": 1553,
    "strict": false,
-   "outside_share": 0.475,
-   "outside_authors": 10,
-   "score": 8.86,
+   "outside_share": 0.575,
+   "outside_authors": 13,
+   "score": 8.96,
    "score_parts": {
     "fresh": 1.5,
     "quiet": 2.0,
     "stars": 1.46,
-    "outside": 1.9,
+    "outside": 2.0,
     "kind": 1.5,
     "wanted": 0.0,
     "repro": 0.0,
@@ -243,7 +151,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 1661.1,
+   "age_hours": 1669.8,
    "stars": 9066,
    "lang": "Rust",
    "license": "Apache-2.0",
@@ -253,47 +161,13 @@
    "has_repro": false,
    "body_len": 423,
    "strict": false,
-   "outside_share": 0.475,
-   "outside_authors": 10,
-   "score": 8.86,
+   "outside_share": 0.575,
+   "outside_authors": 13,
+   "score": 8.96,
    "score_parts": {
     "fresh": 1.5,
     "quiet": 2.0,
     "stars": 1.46,
-    "outside": 1.9,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0
-   },
-   "topics": []
-  },
-  {
-   "repo_name": "LodyAI/Lody",
-   "number": 4568,
-   "title": "[Feature Request] Allow switching personal GitHub accounts and reauthorizing after authorization is revoked on GitHub",
-   "labels": [
-    "enhancement"
-   ],
-   "comments": 0,
-   "age_hours": 64.7,
-   "stars": 1951,
-   "lang": "TypeScript",
-   "license": "Apache-2.0",
-   "author": "Jackey-Z",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 4890,
-   "strict": false,
-   "outside_share": 0.625,
-   "outside_authors": 4,
-   "score": 8.79,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 0.79,
     "outside": 2.0,
     "kind": 1.5,
     "wanted": 0.0,
@@ -301,19 +175,7 @@
     "body": 0.5,
     "fit": 0.0
    },
-   "topics": [
-    "agent",
-    "agentic-workflow",
-    "coding-agent",
-    "collaboration",
-    "local-first",
-    "multi-agent",
-    "multiplayer",
-    "orchestration",
-    "vibe-coding",
-    "ade",
-    "dsh"
-   ]
+   "topics": []
   },
   {
    "repo_name": "Ka1-S/LYNX-SHARE",
@@ -324,7 +186,7 @@
     "coming in 0.1.35"
    ],
    "comments": 0,
-   "age_hours": 67.5,
+   "age_hours": 76.2,
    "stars": 1299,
    "lang": "C++",
    "license": "AGPL-3.0",
@@ -336,9 +198,9 @@
    "strict": false,
    "outside_share": 0.9666666666666667,
    "outside_authors": 9,
-   "score": 8.61,
+   "score": 8.11,
    "score_parts": {
-    "fresh": 2.0,
+    "fresh": 1.5,
     "quiet": 2.0,
     "stars": 0.61,
     "outside": 2.0,
@@ -364,57 +226,6 @@
    ]
   },
   {
-   "repo_name": "l0ng-ai/openidea",
-   "number": 10596,
-   "title": "AI\u65e0\u6cd5\u770b\u5230\u548c\u64cd\u4f5c\u5df2\u5728OpenIDEA\u4e2d\u914d\u7f6e\u7684SSH\u8fde\u63a5",
-   "labels": [
-    "enhancement",
-    "needs-decision"
-   ],
-   "comments": 0,
-   "age_hours": 69.4,
-   "stars": 15111,
-   "lang": "TypeScript",
-   "license": "Apache-2.0",
-   "author": "PassingByThs",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 768,
-   "strict": false,
-   "outside_share": 0.625,
-   "outside_authors": 4,
-   "score": 8.18,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.68,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "dev_topic": 2.5,
-    "young_hype": -2.0,
-    "non_english": -3.0
-   },
-   "topics": [
-    "code-editor",
-    "cross-platform",
-    "dap",
-    "database-client",
-    "debugger",
-    "desktop-app",
-    "developer-tools",
-    "git",
-    "http-client",
-    "ide",
-    "intellij",
-    "lsp"
-   ]
-  },
-  {
    "repo_name": "gelenmedya/rustyfiles",
    "number": 3240,
    "title": "Windows Open/Save file dialogs fail to open after manually deleting app files",
@@ -422,7 +233,7 @@
     "bug"
    ],
    "comments": 3,
-   "age_hours": 61.1,
+   "age_hours": 69.8,
    "stars": 13012,
    "lang": "Rust",
    "license": "MIT",
@@ -432,8 +243,8 @@
    "has_repro": false,
    "body_len": 1482,
    "strict": false,
-   "outside_share": 0.925,
-   "outside_authors": 15,
+   "outside_share": 0.775,
+   "outside_authors": 8,
    "score": 7.61,
    "score_parts": {
     "fresh": 2.0,
@@ -462,50 +273,6 @@
    ]
   },
   {
-   "repo_name": "mornyeapp/Mornye",
-   "number": 1154,
-   "title": "[Feature]: Local API support and Global Hotkeys",
-   "labels": [
-    "enhancement"
-   ],
-   "comments": 0,
-   "age_hours": 63.2,
-   "stars": 8579,
-   "lang": "Dart",
-   "license": "LGPL-3.0",
-   "author": "5t46",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 938,
-   "strict": false,
-   "outside_share": 0.825,
-   "outside_authors": 17,
-   "score": 6.93,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.43,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "consumer_topic": -2.5
-   },
-   "topics": [
-    "android",
-    "flac",
-    "flutter",
-    "lossless",
-    "ios",
-    "music-management",
-    "rust",
-    "rust-lang"
-   ]
-  },
-  {
    "repo_name": "skuza-oss/vodka",
    "number": 3436,
    "title": "[Linux/Proton] Access violation leaving motel at 0xc50c03",
@@ -513,7 +280,7 @@
     "bug"
    ],
    "comments": 1,
-   "age_hours": 61.5,
+   "age_hours": 70.2,
    "stars": 12761,
    "lang": "HLSL",
    "license": "GPL-3.0",
@@ -541,39 +308,48 @@
    "topics": []
   },
   {
-   "repo_name": "AnInsomniacy/rayburst",
-   "number": 882,
-   "title": "[BUG]: \u6bcf\u6b21\u6253\u5f00\u90fd\u6709\u4e00\u4e2aerror\u4efb\u52a1",
+   "repo_name": "mornyeapp/Mornye",
+   "number": 1154,
+   "title": "[Feature]: Local API support and Global Hotkeys",
    "labels": [
-    "bug"
+    "enhancement"
    ],
-   "comments": 0,
-   "age_hours": 68.5,
-   "stars": 11985,
-   "lang": "TypeScript",
-   "license": "MIT",
-   "author": "ColinYYCC",
+   "comments": 1,
+   "age_hours": 71.9,
+   "stars": 8579,
+   "lang": "Dart",
+   "license": "LGPL-3.0",
+   "author": "5t46",
    "author_assoc": "NONE",
    "lane_hint": "kind",
    "has_repro": false,
-   "body_len": 1122,
+   "body_len": 938,
    "strict": false,
-   "outside_share": 1.0,
-   "outside_authors": 7,
-   "score": 6.58,
+   "outside_share": 0.825,
+   "outside_authors": 17,
+   "score": 5.93,
    "score_parts": {
     "fresh": 2.0,
-    "quiet": 2.0,
-    "stars": 1.58,
+    "quiet": 1.0,
+    "stars": 1.43,
     "outside": 2.0,
     "kind": 1.5,
     "wanted": 0.0,
     "repro": 0.0,
     "body": 0.5,
     "fit": 0.0,
-    "non_english": -3.0
+    "consumer_topic": -2.5
    },
-   "topics": []
+   "topics": [
+    "android",
+    "flac",
+    "flutter",
+    "lossless",
+    "ios",
+    "music-management",
+    "rust",
+    "rust-lang"
+   ]
   },
   {
    "repo_name": "Akshayykadam/PixelBoard",
@@ -583,7 +359,7 @@
     "enhancement"
    ],
    "comments": 0,
-   "age_hours": 65.8,
+   "age_hours": 74.5,
    "stars": 2171,
    "lang": "Kotlin",
    "license": "GPL-3.0",
@@ -595,9 +371,9 @@
    "strict": false,
    "outside_share": 1.0,
    "outside_authors": 6,
-   "score": 6.34,
+   "score": 5.84,
    "score_parts": {
-    "fresh": 2.0,
+    "fresh": 1.5,
     "quiet": 2.0,
     "stars": 0.84,
     "outside": 2.0,
@@ -621,126 +397,6 @@
     "keyboard",
     "no-root",
     "rambler"
-   ]
-  },
-  {
-   "repo_name": "skuza-oss/vodka",
-   "number": 3360,
-   "title": "LINUX PERFORMANCE DROP",
-   "labels": [
-    "bug"
-   ],
-   "comments": 2,
-   "age_hours": 64.3,
-   "stars": 12761,
-   "lang": "HLSL",
-   "license": "GPL-3.0",
-   "author": "Daddy900",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 2613,
-   "strict": false,
-   "outside_share": 1.0,
-   "outside_authors": 7,
-   "score": 6.11,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 0.5,
-    "stars": 1.61,
-    "outside": 2.0,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "young_hype": -2.0
-   },
-   "topics": []
-  },
-  {
-   "repo_name": "Fei-Craft/DS-Bot",
-   "number": 4019,
-   "title": "[Bug] npm \u5305 ds-bot@0.4.12 \u7f3a src/host/prompt-overrides.js\uff0c\u4f5c\u4e3a DSH \u63d2\u4ef6\u52a0\u8f7d\u65f6 ERR_MODULE_NOT_FOUND",
-   "labels": [
-    "bug",
-    "P0",
-    "area/build"
-   ],
-   "comments": 1,
-   "age_hours": 91.1,
-   "stars": 10461,
-   "lang": "JavaScript",
-   "license": "Apache-2.0",
-   "author": "Hovitesalyn-Luoe",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": true,
-   "body_len": 1787,
-   "strict": false,
-   "outside_share": 0.15,
-   "outside_authors": 5,
-   "score": 5.62,
-   "score_parts": {
-    "fresh": 1.5,
-    "quiet": 1.0,
-    "stars": 1.52,
-    "outside": 0.6,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 1.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "young_hype": -2.0
-   },
-   "topics": [
-    "bot",
-    "deepseek-harness",
-    "dsh-plugin",
-    "multi-agent"
-   ]
-  },
-  {
-   "repo_name": "Fei-Craft/DS-Bot",
-   "number": 4066,
-   "title": "\u5b8c\u5168\u6743\u9650\u7684bot\u4e0d\u80fd\u8c03\u7528\u5de5\u5177\uff0c\u4f1a\u7533\u8bf7\u8ba9\u6211\u6362\u56de\u5ba1\u6279\u6a21\u5f0f",
-   "labels": [
-    "bug",
-    "P1",
-    "needs-info"
-   ],
-   "comments": 1,
-   "age_hours": 70.2,
-   "stars": 10461,
-   "lang": "JavaScript",
-   "license": "Apache-2.0",
-   "author": "jykhy123-cmd",
-   "author_assoc": "NONE",
-   "lane_hint": "kind",
-   "has_repro": false,
-   "body_len": 755,
-   "strict": false,
-   "outside_share": 0.15,
-   "outside_authors": 5,
-   "score": 2.12,
-   "score_parts": {
-    "fresh": 2.0,
-    "quiet": 1.0,
-    "stars": 1.52,
-    "outside": 0.6,
-    "kind": 1.5,
-    "wanted": 0.0,
-    "repro": 0.0,
-    "body": 0.5,
-    "fit": 0.0,
-    "young_hype": -2.0,
-    "non_english": -3.0
-   },
-   "topics": [
-    "bot",
-    "deepseek-harness",
-    "dsh-plugin",
-    "multi-agent"
    ]
   }
  ]
