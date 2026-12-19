@@ -1,4 +1,4 @@
-# Backlog top 60 (coverage 1215/1215 universe repos, 2026-12-18)
+# Backlog top 60 (coverage 1215/1215 universe repos, 2026-12-19)
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
@@ -8,6 +8,7 @@
 | 66344 | warpdotdev/warp | [#6391](https://github.com/warpdotdev/warp/issues/6391) iPhone (iOS) support | feature | FEATURE | 10.0 |
 | 60606 | jellyfin/jellyfin | [#2547](https://github.com/jellyfin/jellyfin/issues/2547) Subtitles load after a while and can be out of sync when resuming | bug | CONFIRMED-BUG | 10.0 |
 | 41463 | TeamNewPipe/NewPipe | [#11139](https://github.com/TeamNewPipe/NewPipe/issues/11139) [YouTube] "Sign in to confirm..."/"Watch on the latest version..." | bug | WANTED | 10.0 |
+| 40994 | tailscale/tailscale | [#1013](https://github.com/tailscale/tailscale/issues/1013) Support mDNS for name and service resolution | feature | FEATURE | 10.0 |
 | 40994 | tailscale/tailscale | [#7824](https://github.com/tailscale/tailscale/issues/7824) Tailscale does not autostart after AndroidTV system restart | bug | CONFIRMED-BUG | 10.0 |
 | 33536 | podman-container-tools/podman | [#28291](https://github.com/podman-container-tools/podman/issues/28291) Feature Request: Support Sandbox Isolation (similar to Docker Sandboxe | feature | FEATURE | 10.4 |
 | 31866 | influxdata/influxdb | [#6878](https://github.com/influxdata/influxdb/issues/6878) fill(previous) should find most recent value, even if outside query ti | feature | FEATURE | 10.0 |
@@ -44,6 +45,7 @@
 | 77513 | ocornut/imgui | [#4227](https://github.com/ocornut/imgui/issues/4227) Implement text shaping and bi-di (Rendering RTL and other CTL text) | feature | AGED | 8.5 |
 | 77513 | ocornut/imgui | [#9122](https://github.com/ocornut/imgui/issues/9122) Converging toward a principal Unreal Engine backend/binding for Dear I | other | WANTED | 8.0 |
 | 72955 | nektos/act | [#2090](https://github.com/nektos/act/issues/2090) Add an additional argument `--shell` to open an act generated docker c | feature | AGED | 8.2 |
+| 72391 | moby/moby | [#37965](https://github.com/moby/moby/issues/37965) COPY fail in multistage build: layer does not exist | bug | AGED | 8.5 |
 | 67869 | chartjs/Chart.js | [#1976](https://github.com/chartjs/Chart.js/issues/1976) Accessibility support: keyboard navigation | feature | AGED | 8.5 |
 | 65247 | ghostty-org/ghostty | [#10333](https://github.com/ghostty-org/ghostty/issues/10333) Implement the Text Sizing Protocol (OSC 66) | feature | AGED | 8.7 |
 | 61188 | starship/starship | [#811](https://github.com/starship/starship/issues/811) Per-repo and per-directory config file? | feature | AGED | 8.5 |
@@ -60,5 +62,3 @@
 | 52818 | ionic-team/ionic-framework | [#28628](https://github.com/ionic-team/ionic-framework/issues/28628) feat: add optgroup to select option | feature | AGED | 8.5 |
 | 52818 | ionic-team/ionic-framework | [#24282](https://github.com/ionic-team/ionic-framework/issues/24282) feat: Add Material Design 3 (Material You) support | feature | AGED | 8.5 |
 | 52818 | prettier/prettier | [#6517](https://github.com/prettier/prettier/issues/6517) Support Helm’s template + yaml language | feature | AGED | 8.5 |
-| 52818 | prettier/prettier | [#265](https://github.com/prettier/prettier/issues/265) Wrap comments | other | WANTED | 8.0 |
-| 52419 | apple/container | [#1511](https://github.com/apple/container/issues/1511) [Request] Add --gpus GPU passthrough support to container run/create | feature | AGED | 9.2 |
