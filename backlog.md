@@ -6,7 +6,6 @@
 | 72781 | dani-garcia/vaultwarden | [#246](https://github.com/dani-garcia/vaultwarden/issues/246) [META] Feature Requests | feature | WANTED | 10.0 |
 | 66344 | warpdotdev/warp | [#9024](https://github.com/warpdotdev/warp/issues/9024) [Feature Request] Richer markdown rendering in Warp — Mermaid diagrams | feature | FEATURE | 10.1 |
 | 66344 | warpdotdev/warp | [#6391](https://github.com/warpdotdev/warp/issues/6391) iPhone (iOS) support | feature | FEATURE | 10.0 |
-| 60606 | jellyfin/jellyfin | [#2547](https://github.com/jellyfin/jellyfin/issues/2547) Subtitles load after a while and can be out of sync when resuming | bug | CONFIRMED-BUG | 10.0 |
 | 41463 | TeamNewPipe/NewPipe | [#11139](https://github.com/TeamNewPipe/NewPipe/issues/11139) [YouTube] "Sign in to confirm..."/"Watch on the latest version..." | bug | WANTED | 10.0 |
 | 40994 | tailscale/tailscale | [#1634](https://github.com/tailscale/tailscale/issues/1634) Better support captive portals in Hotels, Airports, etc | feature | FEATURE | 10.0 |
 | 40994 | tailscale/tailscale | [#1013](https://github.com/tailscale/tailscale/issues/1013) Support mDNS for name and service resolution | feature | FEATURE | 10.0 |
@@ -31,6 +30,7 @@
 | 95656 | louislam/uptime-kuma | [#3387](https://github.com/louislam/uptime-kuma/issues/3387) [groups] Boolean OR operand to get notification for total failure of r | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#5433](https://github.com/louislam/uptime-kuma/issues/5433) Group monitors by tag for maintenance | feature | AGED | 8.2 |
 | 91788 | syncthing/syncthing | [#4309](https://github.com/syncthing/syncthing/issues/4309) Editable Folder Paths | feature | AGED | 8.5 |
+| 91788 | syncthing/syncthing | [#8914](https://github.com/syncthing/syncthing/issues/8914) Always syncing 95% for encrypted devices and removed files | bug | AGED | 8.5 |
 | 91551 | mermaid-js/mermaid | [#2807](https://github.com/mermaid-js/mermaid/issues/2807) ER graphs tend to get REALLY wide | bug | CONFIRMED-BUG | 9.4 |
 | 91551 | mermaid-js/mermaid | [#2623](https://github.com/mermaid-js/mermaid/issues/2623) BPMN support | feature | AGED | 8.5 |
 | 91551 | mermaid-js/mermaid | [#2567](https://github.com/mermaid-js/mermaid/issues/2567) Share nodes between subgraphs | feature | AGED | 8.2 |
