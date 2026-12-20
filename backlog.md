@@ -1,4 +1,4 @@
-# Backlog top 60 (coverage 1215/1215 universe repos, 2026-12-19)
+# Backlog top 60 (coverage 1215/1215 universe repos, 2026-12-20)
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
@@ -8,13 +8,12 @@
 | 66344 | warpdotdev/warp | [#6391](https://github.com/warpdotdev/warp/issues/6391) iPhone (iOS) support | feature | FEATURE | 10.0 |
 | 60606 | jellyfin/jellyfin | [#2547](https://github.com/jellyfin/jellyfin/issues/2547) Subtitles load after a while and can be out of sync when resuming | bug | CONFIRMED-BUG | 10.0 |
 | 41463 | TeamNewPipe/NewPipe | [#11139](https://github.com/TeamNewPipe/NewPipe/issues/11139) [YouTube] "Sign in to confirm..."/"Watch on the latest version..." | bug | WANTED | 10.0 |
+| 40994 | tailscale/tailscale | [#1634](https://github.com/tailscale/tailscale/issues/1634) Better support captive portals in Hotels, Airports, etc | feature | FEATURE | 10.0 |
 | 40994 | tailscale/tailscale | [#1013](https://github.com/tailscale/tailscale/issues/1013) Support mDNS for name and service resolution | feature | FEATURE | 10.0 |
-| 40994 | tailscale/tailscale | [#7824](https://github.com/tailscale/tailscale/issues/7824) Tailscale does not autostart after AndroidTV system restart | bug | CONFIRMED-BUG | 10.0 |
 | 33536 | podman-container-tools/podman | [#28291](https://github.com/podman-container-tools/podman/issues/28291) Feature Request: Support Sandbox Isolation (similar to Docker Sandboxe | feature | FEATURE | 10.4 |
 | 31866 | influxdata/influxdb | [#6878](https://github.com/influxdata/influxdb/issues/6878) fill(previous) should find most recent value, even if outside query ti | feature | FEATURE | 10.0 |
 | 31317 | parallax/jsPDF | [#3161](https://github.com/parallax/jsPDF/issues/3161) Add support for svg element wen using jspdf html method | feature | WANTED | 10.0 |
 | 31093 | microsoft/calculator | [#163](https://github.com/microsoft/calculator/issues/163) Bring back history editing | feature | WANTED | 10.0 |
-| 30449 | Genesis-Embodied-AI/genesis-world | [#55](https://github.com/Genesis-Embodied-AI/genesis-world/issues/55) [feature] Integration with ROS framework. | feature | FEATURE | 10.0 |
 | 27020 | angular/angular-cli | [#28994](https://github.com/angular/angular-cli/issues/28994) WebWorkers problem in Angular related to Vite `optimizeDeps` | bug | CONFIRMED-BUG | 10.0 |
 | 26063 | Redocly/redoc | [#367](https://github.com/Redocly/redoc/issues/367) Add the ability to change the display language | feature | WANTED | 10.0 |
 | 25720 | NativeScript/NativeScript | [#59](https://github.com/NativeScript/NativeScript/issues/59) Add multipart/form-data support to http module | feature | FEATURE | 10.0 |
@@ -62,3 +61,4 @@
 | 52818 | ionic-team/ionic-framework | [#28628](https://github.com/ionic-team/ionic-framework/issues/28628) feat: add optgroup to select option | feature | AGED | 8.5 |
 | 52818 | ionic-team/ionic-framework | [#24282](https://github.com/ionic-team/ionic-framework/issues/24282) feat: Add Material Design 3 (Material You) support | feature | AGED | 8.5 |
 | 52818 | prettier/prettier | [#6517](https://github.com/prettier/prettier/issues/6517) Support Helm’s template + yaml language | feature | AGED | 8.5 |
+| 52818 | prettier/prettier | [#265](https://github.com/prettier/prettier/issues/265) Wrap comments | other | WANTED | 8.0 |
