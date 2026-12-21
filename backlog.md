@@ -1,4 +1,4 @@
-# Backlog top 60 (coverage 1215/1215 universe repos, 2026-12-20)
+# Backlog top 60 (coverage 1215/1215 universe repos, 2026-12-21)
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
@@ -8,7 +8,6 @@
 | 66344 | warpdotdev/warp | [#6391](https://github.com/warpdotdev/warp/issues/6391) iPhone (iOS) support | feature | FEATURE | 10.0 |
 | 41463 | TeamNewPipe/NewPipe | [#11139](https://github.com/TeamNewPipe/NewPipe/issues/11139) [YouTube] "Sign in to confirm..."/"Watch on the latest version..." | bug | WANTED | 10.0 |
 | 40994 | tailscale/tailscale | [#1634](https://github.com/tailscale/tailscale/issues/1634) Better support captive portals in Hotels, Airports, etc | feature | FEATURE | 10.0 |
-| 40994 | tailscale/tailscale | [#1013](https://github.com/tailscale/tailscale/issues/1013) Support mDNS for name and service resolution | feature | FEATURE | 10.0 |
 | 33536 | podman-container-tools/podman | [#28291](https://github.com/podman-container-tools/podman/issues/28291) Feature Request: Support Sandbox Isolation (similar to Docker Sandboxe | feature | FEATURE | 10.4 |
 | 31866 | influxdata/influxdb | [#6878](https://github.com/influxdata/influxdb/issues/6878) fill(previous) should find most recent value, even if outside query ti | feature | FEATURE | 10.0 |
 | 31317 | parallax/jsPDF | [#3161](https://github.com/parallax/jsPDF/issues/3161) Add support for svg element wen using jspdf html method | feature | WANTED | 10.0 |
@@ -25,6 +24,7 @@
 | 124386 | electron/electron | [#39633](https://github.com/electron/electron/issues/39633) [Enhancement]: support new documentPictureInPicture M116 Feature | feature | AGED | 8.5 |
 | 121468 | mrdoob/three.js | [#26673](https://github.com/mrdoob/three.js/issues/26673) WebGPURenderer: Increase performance | feature | AGED | 8.5 |
 | 105678 | microsoft/terminal | [#18691](https://github.com/microsoft/terminal/issues/18691) Alt+tab switching windows will make the input method abnormal | bug | CONFIRMED-BUG | 8.4 |
+| 105678 | microsoft/terminal | [#5366](https://github.com/microsoft/terminal/issues/5366) Media and other keys autoscroll the terminal | bug | WANTED | 8.0 |
 | 99500 | mui/material-ui | [#29345](https://github.com/mui/material-ui/issues/29345) Adopt Material Design 3 / Material You | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#2389](https://github.com/louislam/uptime-kuma/issues/2389) Ability to show "upcoming" scheduled maintenance on status pages prior | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#3387](https://github.com/louislam/uptime-kuma/issues/3387) [groups] Boolean OR operand to get notification for total failure of r | feature | AGED | 8.5 |
