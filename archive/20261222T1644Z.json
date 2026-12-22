@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-22T16:44:05Z",
+ "params_version": "2026-12-03",
+ "window_hours": 72,
+ "dataset_latest": "2026-12-16 14:59:56",
+ "funnel": {
+  "dataset": 297,
+  "repo_ok_stars_license": 6,
+  "checked": 6,
+  "no_assignee_no_pr_quiet": 0,
+  "final": 0
+ },
+ "leads": []
+}
