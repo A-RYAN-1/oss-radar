@@ -1,4 +1,4 @@
-# Backlog top 60 (coverage 909/1222 universe repos, 2026-12-22)
+# Backlog top 60 (coverage 915/1222 universe repos, 2026-12-22)
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
@@ -16,7 +16,6 @@
 | 121875 | mrdoob/three.js | [#26673](https://github.com/mrdoob/three.js/issues/26673) WebGPURenderer: Increase performance | feature | AGED | 8.5 |
 | 99500 | mui/material-ui | [#29345](https://github.com/mui/material-ui/issues/29345) Adopt Material Design 3 / Material You | feature | AGED | 8.5 |
 | 95770 | louislam/uptime-kuma | [#3387](https://github.com/louislam/uptime-kuma/issues/3387) [groups] Boolean OR operand to get notification for total failure of r | feature | AGED | 8.5 |
-| 95770 | louislam/uptime-kuma | [#2389](https://github.com/louislam/uptime-kuma/issues/2389) Ability to show "upcoming" scheduled maintenance on status pages prior | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#2389](https://github.com/louislam/uptime-kuma/issues/2389) Ability to show "upcoming" scheduled maintenance on status pages prior | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#3387](https://github.com/louislam/uptime-kuma/issues/3387) [groups] Boolean OR operand to get notification for total failure of r | feature | AGED | 8.5 |
 | 95656 | louislam/uptime-kuma | [#5433](https://github.com/louislam/uptime-kuma/issues/5433) Group monitors by tag for maintenance | feature | AGED | 8.2 |
@@ -44,7 +43,6 @@
 | 52102 | astral-sh/ruff | [#1149](https://github.com/astral-sh/ruff/issues/1149) Support baselines, i.e., ignore existing errors for incremental adopti | feature | AGED | 8.5 |
 | 52102 | astral-sh/ruff | [#6140](https://github.com/astral-sh/ruff/issues/6140) Add support for Quarto notebooks  | feature | AGED | 8.5 |
 | 50762 | mastodon/mastodon | [#8632](https://github.com/mastodon/mastodon/issues/8632) Allow resizing columns | feature | AGED | 8.5 |
-| 48836 | omacom/omarchy | [#17025](https://github.com/omacom/omarchy/issues/17025) Native screensaver: matrix effect renders halfwidth katakana as tofu b | bug | CONFIRMED-BUG | 9.6 |
 | 47830 | prisma/orm | [#30888](https://github.com/prisma/orm/issues/30888) please finally release prisma 8 its been months!!! | feature | AGED | 8.6 |
 | 47830 | prisma/orm | [#1708](https://github.com/prisma/orm/issues/1708) Table Partitioning | feature | AGED | 8.5 |
 | 47621 | iina/iina | [#681](https://github.com/iina/iina/issues/681) Bookmark feature | feature | AGED | 8.5 |
@@ -62,3 +60,5 @@
 | 38814 | blakeblackshear/frigate | [#20231](https://github.com/blakeblackshear/frigate/issues/20231) [GenAI] Implement FastAPI MCP for LLMs so Frigate can provide context  | feature | AGED | 8.5 |
 | 38814 | blakeblackshear/frigate | [#3673](https://github.com/blakeblackshear/frigate/issues/3673) archive storage | feature | AGED | 8.5 |
 | 38739 | glanceapp/glance | [#1016](https://github.com/glanceapp/glance/issues/1016) Reddit widget 403 | bug | AGED | 9.5 |
+| 38696 | blakeblackshear/frigate | [#20231](https://github.com/blakeblackshear/frigate/issues/20231) [GenAI] Implement FastAPI MCP for LLMs so Frigate can provide context  | feature | AGED | 8.5 |
+| 38696 | blakeblackshear/frigate | [#3673](https://github.com/blakeblackshear/frigate/issues/3673) archive storage | feature | AGED | 8.5 |
