@@ -52,6 +52,7 @@
 | 47621 | iina/iina | [#3816](https://github.com/iina/iina/issues/3816) Support Quick Look macOS extensions for video/audio | feature | AGED | 8.1 |
 | 45460 | jestjs/jest | [#7631](https://github.com/jestjs/jest/issues/7631) Jest is 3x slower on all windows machines (Windows 10 and lower) | bug | AGED | 8.5 |
 | 44524 | lyogavin/airllm | [#199](https://github.com/lyogavin/airllm/issues/199) Integration with ollama server | feature | AGED | 8.0 |
+| 44258 | gitroomhq/postiz-app | [#1074](https://github.com/gitroomhq/postiz-app/issues/1074) Support ENV Variables for Custom OpenAI Base URL & Model | feature | AGED | 8.5 |
 | 43476 | ziglang/zig | [#16270](https://github.com/ziglang/zig/issues/16270) make the main zig executable no longer depend on LLVM, LLD, and Clang  | feature | AGED | 8.5 |
 | 41348 | nushell/nushell | [#6469](https://github.com/nushell/nushell/issues/6469) Compile-to-binary for nu scripts | feature | AGED | 8.5 |
 | 41237 | schollz/croc | [#1269](https://github.com/schollz/croc/issues/1269) croc needs your help | other | WANTED | 8.8 |
@@ -61,4 +62,3 @@
 | 40516 | koalaman/shellcheck | [#809](https://github.com/koalaman/shellcheck/issues/809) Support zsh | feature | AGED | 8.5 |
 | 40223 | Kong/insomnia | [#7083](https://github.com/Kong/insomnia/issues/7083) WSDL URL import: "Error while scanning for resources to import:No impo | bug | CONFIRMED-BUG | 9.2 |
 | 38814 | blakeblackshear/frigate | [#20231](https://github.com/blakeblackshear/frigate/issues/20231) [GenAI] Implement FastAPI MCP for LLMs so Frigate can provide context  | feature | AGED | 8.5 |
-| 38814 | blakeblackshear/frigate | [#3673](https://github.com/blakeblackshear/frigate/issues/3673) archive storage | feature | AGED | 8.5 |
