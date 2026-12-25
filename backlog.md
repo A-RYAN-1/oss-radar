@@ -25,7 +25,6 @@
 | 60755 | jellyfin/jellyfin | [#17989](https://github.com/jellyfin/jellyfin/issues/17989) Dashboard fails to load with "r.map is not a function" error | bug | AGED | 8.1 |
 | 56311 | ggml-org/whisper.cpp | [#427](https://github.com/ggml-org/whisper.cpp/issues/427) Add option to extend Confidence color-coding to CSV or some other outp | feature | WANTED | 9.0 |
 | 52102 | astral-sh/ruff | [#1149](https://github.com/astral-sh/ruff/issues/1149) Support baselines, i.e., ignore existing errors for incremental adopti | feature | AGED | 8.5 |
-| 52102 | astral-sh/ruff | [#6140](https://github.com/astral-sh/ruff/issues/6140) Add support for Quarto notebooks  | feature | AGED | 8.5 |
 | 50762 | mastodon/mastodon | [#8632](https://github.com/mastodon/mastodon/issues/8632) Allow resizing columns | feature | AGED | 8.5 |
 | 47621 | iina/iina | [#681](https://github.com/iina/iina/issues/681) Bookmark feature | feature | AGED | 8.5 |
 | 47621 | iina/iina | [#3816](https://github.com/iina/iina/issues/3816) Support Quick Look macOS extensions for video/audio | feature | AGED | 8.1 |
@@ -60,5 +59,6 @@
 | 31405 | GoogleChrome/lighthouse | [#11049](https://github.com/GoogleChrome/lighthouse/issues/11049) Request for metrics that are inclusive to Assistive Technology | feature | AGED | 8.5 |
 | 31096 | microsoft/calculator | [#2485](https://github.com/microsoft/calculator/issues/2485) Migrate codebase to Electron Web interface | feature | AGED | 8.8 |
 | 31096 | microsoft/calculator | [#215](https://github.com/microsoft/calculator/issues/215) Single calc instance and window vs. Multiple calc windows | feature | WANTED | 8.6 |
-| 30458 | jitsi/jitsi-meet | [#8148](https://github.com/jitsi/jitsi-meet/issues/8148) Supports E2EE for android and ios | feature | FEATURE | 9.0 |
 | 30458 | jitsi/jitsi-meet | [#3464](https://github.com/jitsi/jitsi-meet/issues/3464) [Feature Request] Ability to change Push To Talk/PTT shortcut | feature | FEATURE | 8.4 |
+| 30221 | sipeed/picoclaw | [#295](https://github.com/sipeed/picoclaw/issues/295) Feature: Intelligent Model Routing for Cost & Performance Optimization | feature | FEATURE | 8.2 |
+| 29923 | asmvik/yabai | [#259](https://github.com/asmvik/yabai/issues/259) Preserve layout after coming back from sleep | bug | WANTED | 9.2 |
