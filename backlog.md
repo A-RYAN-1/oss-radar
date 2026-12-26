@@ -27,7 +27,6 @@
 | 52102 | astral-sh/ruff | [#1149](https://github.com/astral-sh/ruff/issues/1149) Support baselines, i.e., ignore existing errors for incremental adopti | feature | AGED | 8.5 |
 | 50762 | mastodon/mastodon | [#8632](https://github.com/mastodon/mastodon/issues/8632) Allow resizing columns | feature | AGED | 8.5 |
 | 47621 | iina/iina | [#681](https://github.com/iina/iina/issues/681) Bookmark feature | feature | AGED | 8.5 |
-| 47621 | iina/iina | [#3816](https://github.com/iina/iina/issues/3816) Support Quick Look macOS extensions for video/audio | feature | AGED | 8.1 |
 | 47356 | helix-editor/helix | [#1840](https://github.com/helix-editor/helix/issues/1840) Add Code Folding | feature | AGED | 8.5 |
 | 45460 | jestjs/jest | [#7631](https://github.com/jestjs/jest/issues/7631) Jest is 3x slower on all windows machines (Windows 10 and lower) | bug | AGED | 8.5 |
 | 45460 | jestjs/jest | [#10555](https://github.com/jestjs/jest/issues/10555) Provide a way to find out whether fake timers have been enabled. | feature | AGED | 8.5 |
@@ -62,3 +61,4 @@
 | 31096 | microsoft/calculator | [#215](https://github.com/microsoft/calculator/issues/215) Single calc instance and window vs. Multiple calc windows | feature | WANTED | 8.6 |
 | 30458 | jitsi/jitsi-meet | [#3464](https://github.com/jitsi/jitsi-meet/issues/3464) [Feature Request] Ability to change Push To Talk/PTT shortcut | feature | FEATURE | 8.4 |
 | 30221 | sipeed/picoclaw | [#295](https://github.com/sipeed/picoclaw/issues/295) Feature: Intelligent Model Routing for Cost & Performance Optimization | feature | FEATURE | 8.2 |
+| 29923 | asmvik/yabai | [#259](https://github.com/asmvik/yabai/issues/259) Preserve layout after coming back from sleep | bug | WANTED | 9.2 |
