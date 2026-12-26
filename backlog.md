@@ -36,7 +36,9 @@
 | 44524 | lyogavin/airllm | [#199](https://github.com/lyogavin/airllm/issues/199) Integration with ollama server | feature | AGED | 8.0 |
 | 44258 | gitroomhq/postiz-app | [#1074](https://github.com/gitroomhq/postiz-app/issues/1074) Support ENV Variables for Custom OpenAI Base URL & Model | feature | AGED | 8.5 |
 | 43476 | ziglang/zig | [#16270](https://github.com/ziglang/zig/issues/16270) make the main zig executable no longer depend on LLVM, LLD, and Clang  | feature | AGED | 8.5 |
+| 41348 | nushell/nushell | [#10610](https://github.com/nushell/nushell/issues/10610) Process substitution/`<(expr)`-like syntax | feature | AGED | 8.5 |
 | 41348 | nushell/nushell | [#6469](https://github.com/nushell/nushell/issues/6469) Compile-to-binary for nu scripts | feature | AGED | 8.5 |
+| 41237 | schollz/croc | [#1269](https://github.com/schollz/croc/issues/1269) croc needs your help | other | WANTED | 8.8 |
 | 40710 | searxng/searxng | [#6967](https://github.com/searxng/searxng/issues/6967) Brave-web: results from engine have URL cloaking scheme | bug | AGED | 9.5 |
 | 40710 | searxng/searxng | [#2163](https://github.com/searxng/searxng/issues/2163) Integrating LLMs into search (link prediction, top-site summarization, | feature | AGED | 8.5 |
 | 40516 | koalaman/shellcheck | [#1838](https://github.com/koalaman/shellcheck/issues/1838) Request for more frequent releases | feature | FEATURE | 8.7 |
@@ -60,5 +62,3 @@
 | 31096 | microsoft/calculator | [#215](https://github.com/microsoft/calculator/issues/215) Single calc instance and window vs. Multiple calc windows | feature | WANTED | 8.6 |
 | 30458 | jitsi/jitsi-meet | [#3464](https://github.com/jitsi/jitsi-meet/issues/3464) [Feature Request] Ability to change Push To Talk/PTT shortcut | feature | FEATURE | 8.4 |
 | 30221 | sipeed/picoclaw | [#295](https://github.com/sipeed/picoclaw/issues/295) Feature: Intelligent Model Routing for Cost & Performance Optimization | feature | FEATURE | 8.2 |
-| 29923 | asmvik/yabai | [#259](https://github.com/asmvik/yabai/issues/259) Preserve layout after coming back from sleep | bug | WANTED | 9.2 |
-| 29923 | asmvik/yabai | [#68](https://github.com/asmvik/yabai/issues/68) Handle native tabs properly | bug | AGED | 8.5 |
