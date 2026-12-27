@@ -2,7 +2,6 @@
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
-| 66065 | traefik/traefik | [#4640](https://github.com/traefik/traefik/issues/4640) Add support for Correlation IDs | feature | FEATURE | 10.0 |
 | 59734 | go-gitea/gitea | [#2280](https://github.com/go-gitea/gitea/issues/2280) Bidirectional Mirroring e.g. GitLab Mirroring | feature | FEATURE | 10.0 |
 | 45460 | jestjs/jest | [#11644](https://github.com/jestjs/jest/issues/11644) globalSetup, globalTeardown and testEnvironment does not recognize mod | feature | WANTED | 10.0 |
 | 31318 | parallax/jsPDF | [#3161](https://github.com/parallax/jsPDF/issues/3161) Add support for svg element wen using jspdf html method | feature | WANTED | 10.0 |
@@ -61,4 +60,5 @@
 | 31405 | GoogleChrome/lighthouse | [#11049](https://github.com/GoogleChrome/lighthouse/issues/11049) Request for metrics that are inclusive to Assistive Technology | feature | AGED | 8.5 |
 | 31096 | microsoft/calculator | [#2485](https://github.com/microsoft/calculator/issues/2485) Migrate codebase to Electron Web interface | feature | AGED | 8.8 |
 | 31096 | microsoft/calculator | [#215](https://github.com/microsoft/calculator/issues/215) Single calc instance and window vs. Multiple calc windows | feature | WANTED | 8.6 |
+| 30458 | jitsi/jitsi-meet | [#8148](https://github.com/jitsi/jitsi-meet/issues/8148) Supports E2EE for android and ios | feature | FEATURE | 9.0 |
 | 30458 | jitsi/jitsi-meet | [#3464](https://github.com/jitsi/jitsi-meet/issues/3464) [Feature Request] Ability to change Push To Talk/PTT shortcut | feature | FEATURE | 8.4 |
