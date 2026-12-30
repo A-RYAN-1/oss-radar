@@ -1,10 +1,8 @@
-# Backlog top 60 (coverage 614/1233 universe repos, 2026-12-29)
+# Backlog top 60 (coverage 608/1233 universe repos, 2026-12-30)
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
 | 59734 | go-gitea/gitea | [#2280](https://github.com/go-gitea/gitea/issues/2280) Bidirectional Mirroring e.g. GitLab Mirroring | feature | FEATURE | 10.0 |
-| 45473 | jestjs/jest | [#9543](https://github.com/jestjs/jest/issues/9543) Allow mocking `require.resolve` | feature | WANTED | 10.0 |
-| 45473 | jestjs/jest | [#11167](https://github.com/jestjs/jest/issues/11167) Support ESM versions of all pluggable modules | feature | WANTED | 10.0 |
 | 45460 | jestjs/jest | [#11644](https://github.com/jestjs/jest/issues/11644) globalSetup, globalTeardown and testEnvironment does not recognize mod | feature | WANTED | 10.0 |
 | 31096 | microsoft/calculator | [#163](https://github.com/microsoft/calculator/issues/163) Bring back history editing | feature | WANTED | 10.0 |
 | 27020 | angular/angular-cli | [#28994](https://github.com/angular/angular-cli/issues/28994) WebWorkers problem in Angular related to Vite `optimizeDeps` | bug | CONFIRMED-BUG | 10.0 |
@@ -24,22 +22,18 @@
 | 65151 | marktext/marktext | [#5480](https://github.com/marktext/marktext/issues/5480) [Bug] Can't install marktext by brew, will it fixed? | bug | WANTED | 8.1 |
 | 56534 | ggml-org/whisper.cpp | [#427](https://github.com/ggml-org/whisper.cpp/issues/427) Add option to extend Confidence color-coding to CSV or some other outp | feature | WANTED | 9.0 |
 | 56311 | ggml-org/whisper.cpp | [#427](https://github.com/ggml-org/whisper.cpp/issues/427) Add option to extend Confidence color-coding to CSV or some other outp | feature | WANTED | 9.0 |
-| 52273 | astral-sh/ruff | [#1149](https://github.com/astral-sh/ruff/issues/1149) Support baselines, i.e., ignore existing errors for incremental adopti | feature | AGED | 8.5 |
 | 50931 | bevyengine/bevy | [#10261](https://github.com/bevyengine/bevy/issues/10261) Very high CPU usage on MacOS | bug | AGED | 8.5 |
 | 50762 | mastodon/mastodon | [#8632](https://github.com/mastodon/mastodon/issues/8632) Allow resizing columns | feature | AGED | 8.5 |
-| 47872 | cli/cli | [#1740](https://github.com/cli/cli/issues/1740) Provide non-admin mode from the Windows installer | feature | AGED | 8.5 |
 | 47872 | cli/cli | [#359](https://github.com/cli/cli/issues/359) Fine Grained Code Review Support | feature | AGED | 8.5 |
+| 47872 | cli/cli | [#1740](https://github.com/cli/cli/issues/1740) Provide non-admin mode from the Windows installer | feature | AGED | 8.5 |
 | 47742 | iina/iina | [#681](https://github.com/iina/iina/issues/681) Bookmark feature | feature | AGED | 8.5 |
-| 45473 | jestjs/jest | [#10555](https://github.com/jestjs/jest/issues/10555) Provide a way to find out whether fake timers have been enabled. | feature | AGED | 8.5 |
-| 45473 | jestjs/jest | [#10419](https://github.com/jestjs/jest/issues/10419) jest.resetAllMocks also resets manual mocks | bug | AGED | 8.5 |
-| 45473 | jestjs/jest | [#3710](https://github.com/jestjs/jest/issues/3710) feature request: automatically raise coverage? | feature | AGED | 8.5 |
 | 45460 | jestjs/jest | [#8475](https://github.com/jestjs/jest/issues/8475) "Received: serializes to the same string" on object equality checking | bug | AGED | 8.5 |
 | 45460 | jestjs/jest | [#7631](https://github.com/jestjs/jest/issues/7631) Jest is 3x slower on all windows machines (Windows 10 and lower) | bug | AGED | 8.5 |
 | 45460 | jestjs/jest | [#10555](https://github.com/jestjs/jest/issues/10555) Provide a way to find out whether fake timers have been enabled. | feature | AGED | 8.5 |
 | 45460 | jestjs/jest | [#10419](https://github.com/jestjs/jest/issues/10419) jest.resetAllMocks also resets manual mocks | bug | AGED | 8.5 |
 | 43934 | lysine-dev/retrofit | [#951](https://github.com/lysine-dev/retrofit/issues/951) Allow specifying default @Field values. | feature | AGED | 8.5 |
 | 43387 | ziglang/zig | [#16270](https://github.com/ziglang/zig/issues/16270) make the main zig executable no longer depend on LLVM, LLD, and Clang  | feature | AGED | 8.5 |
-| 40903 | pingcap/tidb | [#7968](https://github.com/pingcap/tidb/issues/7968) MySQL 8.0 Compatibility | feature | AGED | 8.5 |
+| 41464 | nushell/nushell | [#6469](https://github.com/nushell/nushell/issues/6469) Compile-to-binary for nu scripts | feature | AGED | 8.5 |
 | 40710 | searxng/searxng | [#6967](https://github.com/searxng/searxng/issues/6967) Brave-web: results from engine have URL cloaking scheme | bug | AGED | 9.5 |
 | 40710 | searxng/searxng | [#2163](https://github.com/searxng/searxng/issues/2163) Integrating LLMs into search (link prediction, top-site summarization, | feature | AGED | 8.5 |
 | 38814 | blakeblackshear/frigate | [#20231](https://github.com/blakeblackshear/frigate/issues/20231) [GenAI] Implement FastAPI MCP for LLMs so Frigate can provide context  | feature | AGED | 8.5 |
@@ -62,3 +56,9 @@
 | 29116 | swagger-api/swagger-ui | [#1369](https://github.com/swagger-api/swagger-ui/issues/1369) Deep linking for models | feature | AGED | 8.5 |
 | 29065 | BloopAI/vibe-kanban | [#1697](https://github.com/BloopAI/vibe-kanban/issues/1697) Feature request: Add self-hosted Gitlab support | feature | AGED | 9.4 |
 | 28267 | henrygd/beszel | [#3028](https://github.com/henrygd/beszel/issues/3028) [Bug]: 1m realtime charts frozen, "EventSource connect took too long"  | bug | CONFIRMED-BUG | 8.5 |
+| 28267 | henrygd/beszel | [#2091](https://github.com/henrygd/beszel/issues/2091) [Bug]: FreeBSD agent install fails on user creation: gid 10003 has alr | bug | CONFIRMED-BUG | 8.4 |
+| 28267 | henrygd/beszel | [#737](https://github.com/henrygd/beszel/issues/737) [Feature]: `rocm-smi` is deprecated --> add `amdsmi` support | feature | FEATURE | 8.3 |
+| 28267 | henrygd/beszel | [#2929](https://github.com/henrygd/beszel/issues/2929) [Enhancement]: consolidate Intel GPU information across GPU collectors | feature | FEATURE | 8.2 |
+| 28267 | henrygd/beszel | [#3054](https://github.com/henrygd/beszel/issues/3054) [Feature]: Show each point's total RAM on the memory chart when capaci | feature | FEATURE | 8.0 |
+| 28105 | caolan/async | [#1831](https://github.com/caolan/async/issues/1831) Add Type Definitions | feature | WANTED | 9.3 |
+| 27982 | recharts/recharts | [#710](https://github.com/recharts/recharts/issues/710) Zoom and pan | feature | AGED | 8.5 |
