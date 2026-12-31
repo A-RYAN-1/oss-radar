@@ -1,64 +1,64 @@
-# Backlog top 60 (coverage 608/1233 universe repos, 2026-12-30)
+# Backlog top 60 (coverage 308/1233 universe repos, 2026-12-31)
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
-| 59734 | go-gitea/gitea | [#2280](https://github.com/go-gitea/gitea/issues/2280) Bidirectional Mirroring e.g. GitLab Mirroring | feature | FEATURE | 10.0 |
-| 45460 | jestjs/jest | [#11644](https://github.com/jestjs/jest/issues/11644) globalSetup, globalTeardown and testEnvironment does not recognize mod | feature | WANTED | 10.0 |
-| 31096 | microsoft/calculator | [#163](https://github.com/microsoft/calculator/issues/163) Bring back history editing | feature | WANTED | 10.0 |
-| 27020 | angular/angular-cli | [#28994](https://github.com/angular/angular-cli/issues/28994) WebWorkers problem in Angular related to Vite `optimizeDeps` | bug | CONFIRMED-BUG | 10.0 |
+| 45473 | jestjs/jest | [#5274](https://github.com/jestjs/jest/issues/5274) jest coverage misses subprocesses | feature | WANTED | 10.0 |
+| 45473 | jestjs/jest | [#9543](https://github.com/jestjs/jest/issues/9543) Allow mocking `require.resolve` | feature | WANTED | 10.0 |
+| 45473 | jestjs/jest | [#11167](https://github.com/jestjs/jest/issues/11167) Support ESM versions of all pluggable modules | feature | WANTED | 10.0 |
 | 24242 | google/gson | [#232](https://github.com/google/gson/issues/232) Read and write Json properties using methods (ie. getters & setters) | feature | FEATURE | 10.0 |
 | 24242 | google/gson | [#61](https://github.com/google/gson/issues/61) Provide an @Required annotation to indicate that a field must be prese | feature | FEATURE | 10.0 |
-| 22897 | ImranR98/Obtainium | [#102](https://github.com/ImranR98/Obtainium/issues/102) Github Actions support | feature | FEATURE | 10.0 |
-| 20735 | linkwarden/linkwarden | [#135](https://github.com/linkwarden/linkwarden/issues/135) Add env var for db type so docker compose can pass | feature | FEATURE | 10.5 |
 | 99602 | mui/material-ui | [#29345](https://github.com/mui/material-ui/issues/29345) Adopt Material Design 3 / Material You | feature | AGED | 8.5 |
 | 81011 | AppFlowy-IO/AppFlowy | [#487](https://github.com/AppFlowy-IO/AppFlowy/issues/487) [FR] Caldav Support | feature | AGED | 8.5 |
 | 81011 | AppFlowy-IO/AppFlowy | [#3392](https://github.com/AppFlowy-IO/AppFlowy/issues/3392) [FR] Gantt board support | feature | AGED | 8.5 |
-| 80727 | AppFlowy-IO/AppFlowy | [#487](https://github.com/AppFlowy-IO/AppFlowy/issues/487) [FR] Caldav Support | feature | AGED | 8.5 |
-| 80727 | AppFlowy-IO/AppFlowy | [#3392](https://github.com/AppFlowy-IO/AppFlowy/issues/3392) [FR] Gantt board support | feature | AGED | 8.5 |
-| 79842 | anuraghazra/github-readme-stats | [#4829](https://github.com/anuraghazra/github-readme-stats/issues/4829) It's not working | bug | AGED | 9.5 |
-| 79842 | anuraghazra/github-readme-stats | [#4871](https://github.com/anuraghazra/github-readme-stats/issues/4871) Card not showing | bug | AGED | 8.5 |
 | 65518 | ghostty-org/ghostty | [#10333](https://github.com/ghostty-org/ghostty/issues/10333) Implement the Text Sizing Protocol (OSC 66) | feature | AGED | 8.7 |
-| 65151 | marktext/marktext | [#1275](https://github.com/marktext/marktext/issues/1275) [FEATURE REQUEST]: Numbered headings | feature | AGED | 8.5 |
-| 65151 | marktext/marktext | [#5480](https://github.com/marktext/marktext/issues/5480) [Bug] Can't install marktext by brew, will it fixed? | bug | WANTED | 8.1 |
 | 56534 | ggml-org/whisper.cpp | [#427](https://github.com/ggml-org/whisper.cpp/issues/427) Add option to extend Confidence color-coding to CSV or some other outp | feature | WANTED | 9.0 |
-| 56311 | ggml-org/whisper.cpp | [#427](https://github.com/ggml-org/whisper.cpp/issues/427) Add option to extend Confidence color-coding to CSV or some other outp | feature | WANTED | 9.0 |
 | 50931 | bevyengine/bevy | [#10261](https://github.com/bevyengine/bevy/issues/10261) Very high CPU usage on MacOS | bug | AGED | 8.5 |
-| 50762 | mastodon/mastodon | [#8632](https://github.com/mastodon/mastodon/issues/8632) Allow resizing columns | feature | AGED | 8.5 |
 | 47872 | cli/cli | [#359](https://github.com/cli/cli/issues/359) Fine Grained Code Review Support | feature | AGED | 8.5 |
 | 47872 | cli/cli | [#1740](https://github.com/cli/cli/issues/1740) Provide non-admin mode from the Windows installer | feature | AGED | 8.5 |
 | 47742 | iina/iina | [#681](https://github.com/iina/iina/issues/681) Bookmark feature | feature | AGED | 8.5 |
-| 45460 | jestjs/jest | [#8475](https://github.com/jestjs/jest/issues/8475) "Received: serializes to the same string" on object equality checking | bug | AGED | 8.5 |
-| 45460 | jestjs/jest | [#7631](https://github.com/jestjs/jest/issues/7631) Jest is 3x slower on all windows machines (Windows 10 and lower) | bug | AGED | 8.5 |
-| 45460 | jestjs/jest | [#10555](https://github.com/jestjs/jest/issues/10555) Provide a way to find out whether fake timers have been enabled. | feature | AGED | 8.5 |
-| 45460 | jestjs/jest | [#10419](https://github.com/jestjs/jest/issues/10419) jest.resetAllMocks also resets manual mocks | bug | AGED | 8.5 |
+| 45473 | jestjs/jest | [#10025](https://github.com/jestjs/jest/issues/10025) jest.mock does not mock an ES module without Babel | feature | AGED | 8.5 |
 | 43934 | lysine-dev/retrofit | [#951](https://github.com/lysine-dev/retrofit/issues/951) Allow specifying default @Field values. | feature | AGED | 8.5 |
 | 43387 | ziglang/zig | [#16270](https://github.com/ziglang/zig/issues/16270) make the main zig executable no longer depend on LLVM, LLD, and Clang  | feature | AGED | 8.5 |
 | 41464 | nushell/nushell | [#6469](https://github.com/nushell/nushell/issues/6469) Compile-to-binary for nu scripts | feature | AGED | 8.5 |
-| 40710 | searxng/searxng | [#6967](https://github.com/searxng/searxng/issues/6967) Brave-web: results from engine have URL cloaking scheme | bug | AGED | 9.5 |
-| 40710 | searxng/searxng | [#2163](https://github.com/searxng/searxng/issues/2163) Integrating LLMs into search (link prediction, top-site summarization, | feature | AGED | 8.5 |
-| 38814 | blakeblackshear/frigate | [#20231](https://github.com/blakeblackshear/frigate/issues/20231) [GenAI] Implement FastAPI MCP for LLMs so Frigate can provide context  | feature | AGED | 8.5 |
-| 38814 | blakeblackshear/frigate | [#3673](https://github.com/blakeblackshear/frigate/issues/3673) archive storage | feature | AGED | 8.5 |
 | 37663 | alibaba/arthas | [#111](https://github.com/alibaba/arthas/issues/111) Wanted: who's using Arthas/您在使用Arthas吗？ | other | WANTED | 8.0 |
-| 35085 | NginxProxyManager/nginx-proxy-manager | [#4682](https://github.com/NginxProxyManager/nginx-proxy-manager/issues/4682) Add Anubis integration | feature | AGED | 8.5 |
-| 35085 | NginxProxyManager/nginx-proxy-manager | [#3497](https://github.com/NginxProxyManager/nginx-proxy-manager/issues/3497) basically the application is broken. | bug | AGED | 8.5 |
-| 35085 | NginxProxyManager/nginx-proxy-manager | [#168](https://github.com/NginxProxyManager/nginx-proxy-manager/issues/168) Backup from WebGui | feature | AGED | 8.5 |
-| 35085 | NginxProxyManager/nginx-proxy-manager | [#4080](https://github.com/NginxProxyManager/nginx-proxy-manager/issues/4080) Unable to setup any Redirection Host | bug | AGED | 8.5 |
 | 34273 | tokio-rs/tokio | [#4827](https://github.com/tokio-rs/tokio/issues/4827) meta: Stabilize WASI support | feature | AGED | 8.5 |
-| 33064 | atuinsh/atuin | [#798](https://github.com/atuinsh/atuin/issues/798) Replace native up arrow more seamlessly | feature | AGED | 8.5 |
-| 32663 | refined-github/refined-github | [#10381](https://github.com/refined-github/refined-github/issues/10381) ⚠️ Features broken by new PR Overview Page | bug | CONFIRMED-BUG | 9.2 |
 | 31759 | ReactiveX/rxjs | [#4416](https://github.com/ReactiveX/rxjs/issues/4416) Standard compliant ES Modules format | feature | AGED | 8.5 |
-| 31447 | openai/openai-agents-python | [#6845](https://github.com/openai/openai-agents-python/issues/6845) ChatCmplConverter: flush_assistant_message(clear_pending_reasoning=Fal | feature | FEATURE | 8.2 |
-| 31096 | microsoft/calculator | [#2485](https://github.com/microsoft/calculator/issues/2485) Migrate codebase to Electron Web interface | feature | AGED | 8.8 |
-| 31096 | microsoft/calculator | [#215](https://github.com/microsoft/calculator/issues/215) Single calc instance and window vs. Multiple calc windows | feature | WANTED | 8.6 |
 | 30233 | sipeed/picoclaw | [#295](https://github.com/sipeed/picoclaw/issues/295) Feature: Intelligent Model Routing for Cost & Performance Optimization | feature | FEATURE | 8.2 |
-| 30221 | sipeed/picoclaw | [#295](https://github.com/sipeed/picoclaw/issues/295) Feature: Intelligent Model Routing for Cost & Performance Optimization | feature | FEATURE | 8.2 |
-| 29116 | swagger-api/swagger-ui | [#5776](https://github.com/swagger-api/swagger-ui/issues/5776) Render query param examples as placeholders | feature | AGED | 8.5 |
-| 29116 | swagger-api/swagger-ui | [#1369](https://github.com/swagger-api/swagger-ui/issues/1369) Deep linking for models | feature | AGED | 8.5 |
-| 29065 | BloopAI/vibe-kanban | [#1697](https://github.com/BloopAI/vibe-kanban/issues/1697) Feature request: Add self-hosted Gitlab support | feature | AGED | 9.4 |
-| 28267 | henrygd/beszel | [#3028](https://github.com/henrygd/beszel/issues/3028) [Bug]: 1m realtime charts frozen, "EventSource connect took too long"  | bug | CONFIRMED-BUG | 8.5 |
-| 28267 | henrygd/beszel | [#2091](https://github.com/henrygd/beszel/issues/2091) [Bug]: FreeBSD agent install fails on user creation: gid 10003 has alr | bug | CONFIRMED-BUG | 8.4 |
-| 28267 | henrygd/beszel | [#737](https://github.com/henrygd/beszel/issues/737) [Feature]: `rocm-smi` is deprecated --> add `amdsmi` support | feature | FEATURE | 8.3 |
-| 28267 | henrygd/beszel | [#2929](https://github.com/henrygd/beszel/issues/2929) [Enhancement]: consolidate Intel GPU information across GPU collectors | feature | FEATURE | 8.2 |
-| 28267 | henrygd/beszel | [#3054](https://github.com/henrygd/beszel/issues/3054) [Feature]: Show each point's total RAM on the memory chart when capaci | feature | FEATURE | 8.0 |
 | 28105 | caolan/async | [#1831](https://github.com/caolan/async/issues/1831) Add Type Definitions | feature | WANTED | 9.3 |
 | 27982 | recharts/recharts | [#710](https://github.com/recharts/recharts/issues/710) Zoom and pan | feature | AGED | 8.5 |
+| 27306 | typesense/typesense | [#1657](https://github.com/typesense/typesense/issues/1657) [Feature Request] Support querying joined fields | feature | AGED | 8.5 |
+| 27200 | quasarframework/quasar | [#5115](https://github.com/quasarframework/quasar/issues/5115) Q-Table support to columns drag resizing | feature | AGED | 8.5 |
+| 27200 | quasarframework/quasar | [#11139](https://github.com/quasarframework/quasar/issues/11139) Adopt Material Design 3 specs | feature | AGED | 8.5 |
+| 27200 | quasarframework/quasar | [#3262](https://github.com/quasarframework/quasar/issues/3262) Update Outlined Inputs & Controls to match latest Material Design Comp | feature | AGED | 8.3 |
+| 25664 | responsively-org/responsively-app | [#215](https://github.com/responsively-org/responsively-app/issues/215) Add tabs to browser multiple sites at the same time | feature | WANTED | 8.3 |
+| 25620 | gocolly/colly | [#4](https://github.com/gocolly/colly/issues/4) Feature Request: JavaScript execution | feature | AGED | 8.5 |
+| 25508 | zloirock/core-js | [#365](https://github.com/zloirock/core-js/issues/365) Temporal implementation in core-js | feature | WANTED | 8.2 |
+| 24242 | google/gson | [#1102](https://github.com/google/gson/issues/1102) Support for java.util.Optional | feature | AGED | 8.5 |
+| 24166 | getsops/sops | [#945](https://github.com/getsops/sops/issues/945) Feature request: Support decrypting multiple files at a time | feature | AGED | 8.5 |
+| 24166 | getsops/sops | [#52](https://github.com/getsops/sops/issues/52) Question: How to manage merge conflicts with MAC signature | other | WANTED | 8.0 |
+| 23881 | copy/v86 | [#133](https://github.com/copy/v86/issues/133) x86_64 support | feature | AGED | 8.5 |
+| 23382 | GoogleContainerTools/distroless | [#1703](https://github.com/GoogleContainerTools/distroless/issues/1703) support different python versions (3.12, 3.13) | feature | AGED | 8.5 |
+| 22755 | lima-vm/lima | [#3788](https://github.com/lima-vm/lima/issues/3788) Lima driver for Apple Container virtual machines | feature | AGED | 8.5 |
+| 22706 | twpayne/chezmoi | [#2162](https://github.com/twpayne/chezmoi/issues/2162) Inverse of "overwrite" (i.e. "accept") option for `chezmoi apply` | feature | AGED | 8.3 |
+| 22305 | desktop/desktop | [#9452](https://github.com/desktop/desktop/issues/9452) History Graph in comparison view | feature | AGED | 8.5 |
+| 21248 | monkeytypegame/monkeytype | [#255](https://github.com/monkeytypegame/monkeytype/issues/255) Multiplayer | feature | AGED | 8.5 |
+| 92224 | opencv/opencv | [#20696](https://github.com/opencv/opencv/issues/20696) the speed of converting data from UMat to Mat is much slower than Mat  | bug | CONFIRMED-BUG | 6.0 |
+| 81011 | AppFlowy-IO/AppFlowy | [#3437](https://github.com/AppFlowy-IO/AppFlowy/issues/3437) [FR] Recurrant dates | feature | AGED | 6.0 |
+| 69948 | expressjs/express | [#2414](https://github.com/expressjs/express/issues/2414) route() should handle 405 Method not allowed | feature | WANTED | 6.0 |
+| 56695 | PowerShell/PowerShell | [#26832](https://github.com/PowerShell/PowerShell/issues/26832) The system clipboard silently fails to be read, via all Wayland compos | feature | WANTED | 7.6 |
+| 56695 | PowerShell/PowerShell | [#28384](https://github.com/PowerShell/PowerShell/issues/28384) Add a `-UICulture` parameter to Get-Help to view help in a chosen lang | feature | AGED | 6.6 |
+| 56695 | PowerShell/PowerShell | [#6801](https://github.com/PowerShell/PowerShell/issues/6801) Extend support for the file-system recycle bin / trash | feature | WANTED | 6.6 |
+| 55783 | BaaRai/ARTEX | [#2588](https://github.com/BaaRai/ARTEX/issues/2588) Intercept regexes match raw tool input, so built-in delete rules block | bug | CONFIRMED-BUG | 6.7 |
+| 55783 | BaaRai/ARTEX | [#1331](https://github.com/BaaRai/ARTEX/issues/1331) [Bug] Docker tasks repeatedly fail with cgroup OOM kills during file s | bug | CONFIRMED-BUG | 6.6 |
+| 55783 | BaaRai/ARTEX | [#2651](https://github.com/BaaRai/ARTEX/issues/2651) installation on nas | bug | CONFIRMED-BUG | 6.5 |
+| 55783 | BaaRai/ARTEX | [#2718](https://github.com/BaaRai/ARTEX/issues/2718) MCP tools cannot access service backends in sandbox mode | bug | CONFIRMED-BUG | 6.3 |
+| 55121 | upscayl/upscayl | [#1137](https://github.com/upscayl/upscayl/issues/1137) Support JPEG XL | feature | WANTED | 6.7 |
+| 52649 | moeru-ai/airi | [#2751](https://github.com/moeru-ai/airi/issues/2751) bug: Responses requests interrupted with ERR_QUIC_PROTOCOL_ERROR | bug | CONFIRMED-BUG | 6.1 |
+| 50593 | AlistGo/alist | [#9499](https://github.com/AlistGo/alist/issues/9499) specify different bandwith and concurrent file upload limit PER (cloud | feature | WANTED | 6.0 |
+| 49971 | slidevjs/slidev | [#2124](https://github.com/slidevjs/slidev/issues/2124) Allow for more refined (non-syntax) highlighting in code | feature | FEATURE | 6.3 |
+| 49136 | omacom/omarchy | [#22300](https://github.com/omacom/omarchy/issues/22300) Share picker aborts when an output has no physical size (headless outp | bug | CONFIRMED-BUG | 6.9 |
+| 48110 | apache/airflow | [#45227](https://github.com/apache/airflow/issues/45227) DAG Import Errors message is dangling in web-interface | bug | WANTED | 6.0 |
+| 47872 | cli/cli | [#14929](https://github.com/cli/cli/issues/14929) Preserve literal Unicode escape text in JSON string values | bug | CONFIRMED-BUG | 7.2 |
+| 47872 | cli/cli | [#12458](https://github.com/cli/cli/issues/12458) Help for `gh run rerun` is stale -- suggesting convoluted steps to get | feature | WANTED | 6.5 |
+| 47872 | cli/cli | [#15493](https://github.com/cli/cli/issues/15493) macOS: a keyring read can leave its child process running after the ca | bug | CONFIRMED-BUG | 6.1 |
+| 47742 | iina/iina | [#4083](https://github.com/iina/iina/issues/4083) Fill entire screen when fullscreen on MacBook with Notch? | feature | AGED | 6.3 |
