@@ -1,8 +1,7 @@
-# Backlog top 60 (coverage 308/1233 universe repos, 2026-12-31)
+# Backlog top 60 (coverage 308/1233 universe repos, 2027-01-01)
 
 | stars | repo | issue | type | lane | score |
 |---|---|---|---|---|---|
-| 45473 | jestjs/jest | [#5274](https://github.com/jestjs/jest/issues/5274) jest coverage misses subprocesses | feature | WANTED | 10.0 |
 | 45473 | jestjs/jest | [#9543](https://github.com/jestjs/jest/issues/9543) Allow mocking `require.resolve` | feature | WANTED | 10.0 |
 | 45473 | jestjs/jest | [#11167](https://github.com/jestjs/jest/issues/11167) Support ESM versions of all pluggable modules | feature | WANTED | 10.0 |
 | 24242 | google/gson | [#232](https://github.com/google/gson/issues/232) Read and write Json properties using methods (ie. getters & setters) | feature | FEATURE | 10.0 |
@@ -21,11 +20,9 @@
 | 43387 | ziglang/zig | [#16270](https://github.com/ziglang/zig/issues/16270) make the main zig executable no longer depend on LLVM, LLD, and Clang  | feature | AGED | 8.5 |
 | 41464 | nushell/nushell | [#6469](https://github.com/nushell/nushell/issues/6469) Compile-to-binary for nu scripts | feature | AGED | 8.5 |
 | 37663 | alibaba/arthas | [#111](https://github.com/alibaba/arthas/issues/111) Wanted: who's using Arthas/您在使用Arthas吗？ | other | WANTED | 8.0 |
-| 34273 | tokio-rs/tokio | [#4827](https://github.com/tokio-rs/tokio/issues/4827) meta: Stabilize WASI support | feature | AGED | 8.5 |
 | 31759 | ReactiveX/rxjs | [#4416](https://github.com/ReactiveX/rxjs/issues/4416) Standard compliant ES Modules format | feature | AGED | 8.5 |
 | 30233 | sipeed/picoclaw | [#295](https://github.com/sipeed/picoclaw/issues/295) Feature: Intelligent Model Routing for Cost & Performance Optimization | feature | FEATURE | 8.2 |
 | 28105 | caolan/async | [#1831](https://github.com/caolan/async/issues/1831) Add Type Definitions | feature | WANTED | 9.3 |
-| 27982 | recharts/recharts | [#710](https://github.com/recharts/recharts/issues/710) Zoom and pan | feature | AGED | 8.5 |
 | 27306 | typesense/typesense | [#1657](https://github.com/typesense/typesense/issues/1657) [Feature Request] Support querying joined fields | feature | AGED | 8.5 |
 | 27200 | quasarframework/quasar | [#5115](https://github.com/quasarframework/quasar/issues/5115) Q-Table support to columns drag resizing | feature | AGED | 8.5 |
 | 27200 | quasarframework/quasar | [#11139](https://github.com/quasarframework/quasar/issues/11139) Adopt Material Design 3 specs | feature | AGED | 8.5 |
@@ -45,20 +42,23 @@
 | 92224 | opencv/opencv | [#20696](https://github.com/opencv/opencv/issues/20696) the speed of converting data from UMat to Mat is much slower than Mat  | bug | CONFIRMED-BUG | 6.0 |
 | 81011 | AppFlowy-IO/AppFlowy | [#3437](https://github.com/AppFlowy-IO/AppFlowy/issues/3437) [FR] Recurrant dates | feature | AGED | 6.0 |
 | 69948 | expressjs/express | [#2414](https://github.com/expressjs/express/issues/2414) route() should handle 405 Method not allowed | feature | WANTED | 6.0 |
+| 68494 | prometheus/prometheus | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | feature | WANTED | 6.3 |
 | 56695 | PowerShell/PowerShell | [#26832](https://github.com/PowerShell/PowerShell/issues/26832) The system clipboard silently fails to be read, via all Wayland compos | feature | WANTED | 7.6 |
 | 56695 | PowerShell/PowerShell | [#28384](https://github.com/PowerShell/PowerShell/issues/28384) Add a `-UICulture` parameter to Get-Help to view help in a chosen lang | feature | AGED | 6.6 |
 | 56695 | PowerShell/PowerShell | [#6801](https://github.com/PowerShell/PowerShell/issues/6801) Extend support for the file-system recycle bin / trash | feature | WANTED | 6.6 |
 | 55783 | BaaRai/ARTEX | [#2588](https://github.com/BaaRai/ARTEX/issues/2588) Intercept regexes match raw tool input, so built-in delete rules block | bug | CONFIRMED-BUG | 6.7 |
 | 55783 | BaaRai/ARTEX | [#1331](https://github.com/BaaRai/ARTEX/issues/1331) [Bug] Docker tasks repeatedly fail with cgroup OOM kills during file s | bug | CONFIRMED-BUG | 6.6 |
 | 55783 | BaaRai/ARTEX | [#2651](https://github.com/BaaRai/ARTEX/issues/2651) installation on nas | bug | CONFIRMED-BUG | 6.5 |
+| 55783 | BaaRai/ARTEX | [#2791](https://github.com/BaaRai/ARTEX/issues/2791) Deepseek blocks connection | bug | CONFIRMED-BUG | 6.3 |
 | 55783 | BaaRai/ARTEX | [#2718](https://github.com/BaaRai/ARTEX/issues/2718) MCP tools cannot access service backends in sandbox mode | bug | CONFIRMED-BUG | 6.3 |
 | 55121 | upscayl/upscayl | [#1137](https://github.com/upscayl/upscayl/issues/1137) Support JPEG XL | feature | WANTED | 6.7 |
+| 55121 | upscayl/upscayl | [#1104](https://github.com/upscayl/upscayl/issues/1104) Output image format setting should persist | feature | WANTED | 6.4 |
 | 52649 | moeru-ai/airi | [#2751](https://github.com/moeru-ai/airi/issues/2751) bug: Responses requests interrupted with ERR_QUIC_PROTOCOL_ERROR | bug | CONFIRMED-BUG | 6.1 |
 | 50593 | AlistGo/alist | [#9499](https://github.com/AlistGo/alist/issues/9499) specify different bandwith and concurrent file upload limit PER (cloud | feature | WANTED | 6.0 |
 | 49971 | slidevjs/slidev | [#2124](https://github.com/slidevjs/slidev/issues/2124) Allow for more refined (non-syntax) highlighting in code | feature | FEATURE | 6.3 |
-| 49136 | omacom/omarchy | [#22300](https://github.com/omacom/omarchy/issues/22300) Share picker aborts when an output has no physical size (headless outp | bug | CONFIRMED-BUG | 6.9 |
-| 48110 | apache/airflow | [#45227](https://github.com/apache/airflow/issues/45227) DAG Import Errors message is dangling in web-interface | bug | WANTED | 6.0 |
 | 47872 | cli/cli | [#14929](https://github.com/cli/cli/issues/14929) Preserve literal Unicode escape text in JSON string values | bug | CONFIRMED-BUG | 7.2 |
 | 47872 | cli/cli | [#12458](https://github.com/cli/cli/issues/12458) Help for `gh run rerun` is stale -- suggesting convoluted steps to get | feature | WANTED | 6.5 |
 | 47872 | cli/cli | [#15493](https://github.com/cli/cli/issues/15493) macOS: a keyring read can leave its child process running after the ca | bug | CONFIRMED-BUG | 6.1 |
 | 47742 | iina/iina | [#4083](https://github.com/iina/iina/issues/4083) Fill entire screen when fullscreen on MacBook with Notch? | feature | AGED | 6.3 |
+| 47465 | helix-editor/helix | [#16614](https://github.com/helix-editor/helix/issues/16614) Request for a new release | feature | OPEN | 7.2 |
+| 46299 | charmbracelet/bubbletea | [#162](https://github.com/charmbracelet/bubbletea/issues/162) Allow both native text selection and mouse wheel scrolling | feature | AGED | 7.8 |
